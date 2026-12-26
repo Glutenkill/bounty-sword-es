@@ -1,0 +1,641 @@
+@0x258b6a
+{ff12}¡Ocho puertas unidas! ¡Formación de las ocho!
+
+@0x258ba8
+{ff12}…Cinco elementos, ocho sellos, mil demonios…
+¡Venid… espíritus guardianes!
+
+@0x258c1e
+{ff12}…Arte inmortal de las puertas… ¡Transferencia!
+
+@0x258c72
+{ff12}…Filo que corta el mal… ¡Arte del inmortal maligno!
+
+@0x258cc2
+!{ff12}「¡El Cubo de Hielo!」
+!<NEXT>
+!<SPK>○○○○
+!「¡Entendido! ¡Magia
+! y espada a la vez!」
+!<NEXT>
+!<SPK>××××
+!「¡Colmillo de hielo!
+! ¡Despierta y únete
+! a la hoja blanca!」
+!<NEXT>
+!<SPK>○○○○
+!「¡Ataque combinado!」
+!<NEXT>
+!<SPK>××××
+!「¡CUBO DE HIELO!」
+!<SPK>○○○○
+!「¡CUBO DE HIELO!」
+
+@0x258e16
+!{ff12}「…¡El Agujero
+! Gravitatorio!」
+!<NEXT>
+!<SPK>○○○○
+!「…¡Entendido!」
+!<NEXT>
+!「…¡Vamos!」
+!<NEXT>
+!<SPK>××××
+!「…¡Puerta oscura!
+! ¡Sombra! ¡Luz!
+! ¡Giro tres llaves!」
+!<NEXT>
+!<SPK>○○○○
+!「¡Ataque combinado!」
+!<NEXT>
+!「¡AGUJERO
+! GRAVITATORIO!」
+
+@0x258f2e
+!<SPK>{ff1f}
+!「…Vamos, Roger,
+! Miranda.」
+!<NEXT>
+!<SPK>Roger
+!「¡Entendido!」
+!<NEXT>
+!<SPK>Mirand
+!「¡¿Usaremos eso?!」
+!<NEXT>
+!<SPK>{ff1f}
+!「¡En formación!」
+!<SPK>{ff1f}
+!「¡Ataque combinado!」
+!<NEXT>
+!「¡GIGA SMASHER!」
+
+@0x259006
+!<SPK>Robun
+!「¡Fausto, su poder!」
+!<SPK>Fausto
+!「…Entendido. ¡Unamos
+! la geomancia y la
+! magia occidental!」
+!<NEXT>
+!<SPK>Robun
+!「¡Allá vamos!」
+!<SPK>Fausto
+!「¡Ataque combinado!」
+!<SPK>Robun
+!「¡MORTAL RING!」
+!<SPK>Fausto
+!「¡MORTAL RING!」
+
+@0x259132
+!{ff12}「¡Bien, vamos!」
+!<SPK>××××
+!「…¡Sí!」
+!「…¡Entendido!」
+!<SPK>○○○○
+!「¡Adelanteee!」
+!<SPK>××××
+!「¡Ataque combinado!」
+!「¡OTRA
+! DIMENSIÓN!」
+
+@0x2591fa
+!<SPK>{ff1f}
+!「…¿Vamos, Ajax?」
+!<SPK>Ajax
+!「¡Sí! ¡Como antes!」
+!<SPK>{ff1f}
+!「…¡No te quedes
+! atrás, Ajax!」
+!<SPK>Ajax
+!「¡Ni tú, <NAME>!」
+!<SPK>{ff1f}
+!「¡Ataque combinado!」
+!<SPK>{ff1f}
+!「¡DOBLE SÓNICO!」
+!<SPK>Ajax
+!「¡DOBLE SÓNICO!」
+
+@0x259316
+Así irrumpimos en el castillo de Ordoba…
+
+@0x25936a
+Un campo de batalla cerrado
+
+@0x25937e
+>{ff28}
+Este es el castillo enemigo…
+
+@0x25939e
+>Roger
+¡El duelo final! ¡Por los caídos, ganaremos!
+¡Aunque acabe teñido de sangre!
+
+@0x259442
+>Mirand
+Dios, danos la victoria por todos los pueblos…
+Concede otro milagro a los rebeldes.
+
+@0x2594d8
+>Robun
+De este castillo nacieron todas las desgracias.
+La historia se hace de pequeñas casualidades…
+
+@0x2595b0
+>Mauser
+¡Vamos, salid! ¡Machacaré a quien sea!
+¡Un luchador de Oceanus no se acobarda ante nada!
+
+@0x259634
+>Steyr
+¡Vengaré al pueblo de Romulus!
+¡Hoy acabo la guerra que mató a Rossi!
+
+@0x2596e2
+>Atenea
+Con esto acabará esta lucha vana.
+¡Mi mejor espada! ¡Por el Caballero de Plata!
+
+@0x259786
+>Ryubi
+Ha llegado el momento…
+
+@0x2597aa
+>Tsuki
+…¡Jejeje! ¡Me hierve la sangre! ¡Esto mola!
+<NAME>, me alegro de haberme unido a ti.
+
+@0x259864
+>Rune
+¡Por la diosa de la guerra, acabaré con esto!
+
+@0x2598b6
+>Fausto
+Qué silencio… Solo intención asesina.
+¿Un destino que nos lleva a la muerte…?
+
+@0x259942
+>Ajax
+¡La princesa está en la sala del altar! ¡Deprisa!
+¡El dios de la destrucción va a resucitar!
+
+@0x2599e2
+>{ff1f}
+…Vamos.
+
+@0x2599f8
+>{ff28}
+…¡¿Un titán?! ¡¿Dentro del castillo?!
+
+@0x259a2e
+>Ajax
+…El Titán 7. ¡Puede deformar el espacio!
+
+@0x259a96
+>{ff28}
+¡¿Ese titán puede desaparecer cuando quiera?!
+
+@0x259ace
+>Robun
+¡Tecnología antigua que deforma espacio y luz!
+
+@0x259b16
+>{ff28}
+¡¿Teletransporte?! ¡¿También los titanes?!
+
+@0x259b58
+>Fausto
+No es magia. Deforma el propio espacio.
+
+@0x259bc4
+>{ff1f}
+¡Estorbas, desaparece!
+
+@0x259be2
+Cruzamos el vestíbulo hacia el interior…
+
+@0x259c1e
+Interrogamos a un soldado rezagado.
+{ff31} estaba arriba, en la sala del altar…
+Cruzamos el castillo hasta la sala del altar.
+…Pero…
+
+@0x259cee
+Lucha a muerte
+
+@0x259cf8
+>{ff28}
+¡Lo que pensaba, <NAME>! ¡Una emboscada!
+
+@0x259d34
+>Rune
+La guardia del emperador. Ni yo los había visto…
+
+@0x259da0
+>Ajax
+La guardia del emperador, siempre en secreto.
+
+@0x259e0a
+>Atenea
+¡Sean quienes sean, caerán!
+
+@0x259e50
+>Fausto
+Con otro destino, quizá serían compañeros…
+
+@0x259eca
+>Tsuki
+…Jejeje. Parecen duros. Así tiene gracia.
+
+@0x259f30
+>{ff1f}
+…¡No hay tiempo, vamos!
+
+@0x259f54
+>Necro
+¡Rebeldes! ¡La antigua Ordoba debe reinar!
+
+@0x259fc8
+>Fausto
+…Morid aquí. Es vuestro destino.
+Creí en los ideales federales. Os equivocáis.
+
+@0x25a08c
+>B.Amo
+¡Vuestros países atacaron Ordoba hace eras!
+¡Esta guerra es nuestra venganza!
+
+@0x25a11c
+>Mauser
+¡Vosotros sois el origen de todo el mal!
+¡Os aplastaré con mis puños, rebeldes!
+
+@0x25a1d0
+>Shikai
+¡Hace diez años igual! ¡Siempre hay guerra!
+¡Si reinamos, habrá paz eterna!
+
+@0x25a298
+>Robun
+¡Maravilloso! ¡Las armas divinas serán nuestras!
+¡¿Por qué no lo entendéis?!
+
+@0x25a35e
+>Robun
+Cuánto tiempo, señor <NAME>.
+¡He visto el maravilloso poder oscuro!
+Quizá vine de oriente solo para verlo…
+¡¿Por qué no lo entendéis?!
+¡Morid!
+¡Quien no lo entienda no merece vivir!
+
+@0x25a51e
+>Palad.
+¡Hay guerras porque hay países! ¡Uníos!
+
+@0x25a592
+>Atenea
+¡Os odio! ¡Matasteis a mi hermana Rune!
+¡Los federales también tienen familia!
+¡Morid! ¡Por el Caballero de Plata!
+
+@0x25a6aa
+>S.Amo
+Federales y rebeldes matáis igual. ¿O no?
+
+@0x25a716
+>Tsuki
+…¡Jejeje, otra vez! ¡Luchar contigo es divertido!
+¡Por eso volví a servir a la Federación!
+…¡Escalofríos! ¡Me pones a mil!
+
+@0x25a820
+>Fausto
+Es… el destino… …Ni vosotros… escaparéis…
+
+@0x25a88c
+>Mauser
+¡¿Guoaaah?! ¡¿Yo… morir?!
+
+@0x25a8f0
+>Robun
+Ugh… Con el poder… del Shikaisen… no moriría…
+
+@0x25a956
+>Atenea
+…Ah… hermana… ahora… voy… a tu lado…
+
+@0x25a99e
+>Tsuki
+Je… jeje… ¿Morir… también da… escalofríos…?
+…Mola… tío…
+
+@0x25aa2e
+>{ff28}
+¡Mira, <NAME>! ¡¿La puerta de la sala del altar?!
+
+@0x25aa6c
+La puerta de hierro chirría. ¿Infierno o demonios?
+En ese momento no dudé.
+
+@0x25aaf6
+Elisio, el Sagrado Emperador
+
+@0x25ab10
+>{ff28}
+<NAME>, es {ff31}…
+
+@0x25ab32
+>Elisio
+Has venido… supuesto elegido de los dioses.
+
+@0x25ab64
+>{ff1f}
+He venido a por ella…
+
+@0x25ab82
+>Elisio
+…………
+Necio…
+Escoria…
+Tarde. Todo llega tarde…
+Con la sangre de mi hija, la oscuridad volverá.
+Su nombre es… el supertitán…
+Mirad cómo se unen las doce tinieblas…
+Y desesperad. Los doce dioses son débiles…
+
+@0x25ad48
+>{ff1f}
+¿Ese es tu sueño?
+Incendiaste países y hundiste a inocentes.
+¿Ese es tu sueño?
+
+@0x25add6
+>Elisio
+No es mío. Es el ideal milenario de Ordoba…
+Unir la tierra bajo la Federación para siempre…
+El sueño milenario de Ordoba…
+
+@0x25aec4
+>{ff1f}
+Pero ese sueño se ha acabado.
+
+@0x25aee8
+>Elisio
+¿Tú… crees…?
+
+@0x25af18
+>{ff28}
+¡¿Un titán, <NAME>?! ¡Parece una persona!
+
+@0x25af76
+>Elisio
+Y además…
+
+@0x25af96
+>{ff28}
+¡<NAME>! ¡Cuidado con las técnicas de Elisio!
+
+@0x25afd8
+>Roger
+¡Ugh! ¡¿Qué es esto?! ¡¿No puedo moverme?!
+
+@0x25b024
+>Mirand
+¿Esta es… la magia… del emperador…?
+
+@0x25b056
+>Fausto
+Algo más grande refuerza al emperador…
+
+@0x25b0c4
+>Steyr
+…¡No puedo moverme! ¡Maldita sea!
+
+@0x25b114
+>Mauser
+¡Uooooooooh! …¡Ugh! ¡Ni con mi fuerza se mueve un pelo!
+
+@0x25b17a
+>Atenea
+Maldito… emperador… usa… técnicas extrañas…
+
+@0x25b1c4
+>Robun
+¡Cuidado! ¡Es el titán más fuerte, matatitanes!
+
+@0x25b23c
+>Tsuki
+…¡Jejeje! ¡La muerte! ¡Échala a un lado, <NAME>!
+
+@0x25b2a6
+>Ryubi
+…¡Qué técnica más ruin!
+
+@0x25b2d2
+>Rune
+…¡¿He estado sirviendo a alguien tan malvado?!
+
+@0x25b322
+>Ajax
+…¡L-lucha, <NAME>! ¡Puedes ganar! ¡Tú puedes!
+
+@0x25b374
+>Elisio
+El Titán 12, el más fuerte… Muéstrame tu poder…
+Vuestra sangre también despertará al supertitán…
+
+@0x25b446
+>{ff1f}
+¿Eso es todo…?
+
+@0x25b468
+>Elisio
+Lo haces bien, elegido…
+Enviado de Rheinmetal…
+¡¿Tú destruirás mi sueño milenario?!
+
+@0x25b528
+>{ff1f}
+No me importan países ni dioses. Salvaré a tu hija.
+
+@0x25b592
+>Elisio
+…………
+¿Eliges a una chica antes que a país y dioses…?
+
+@0x25b628
+>{ff1f}
+¿Y qué si es así…?
+
+@0x25b644
+>Elisio
+¡Entonces muere aquí!
+
+@0x25b670
+>{ff28}
+¡Luchad! ¡Junto a <NAME>!
+
+@0x25b6a0
+>Roger
+…¡Esto… esto no es nada!
+
+@0x25b6d0
+>Mirand
+…¡Dios, danos tu poder ahora!
+
+@0x25b6fc
+>Fausto
+…Una barrera insignificante…
+
+@0x25b72c
+>Steyr
+…¡Espera, <NAME>!
+
+@0x25b760
+>Mauser
+…¡Uh… oryaaaah!
+
+@0x25b792
+>Atenea
+…¡Aunque este cuerpo se pudra!
+
+@0x25b7c6
+>Robun
+…¡Energía de cielo y tierra, dame fuerza!
+
+@0x25b7f6
+>Tsuki
+…¡Una lucha así no es para mirarla!
+
+@0x25b842
+>Ryubi
+…¡Hmph!
+
+@0x25b864
+>Rune
+…¡Fuera, aura malvada!
+
+@0x25b892
+>Ajax
+…¡Amigo, allá voy!
+
+@0x25b8bc
+>{ff28}
+¡Mira, <NAME>! ¡Han roto la barrera ellos solos!
+
+@0x25b90c
+>{ff1f}
+¡Vamos! ¡Acabemos con esta guerra!
+
+@0x25b95e
+>Elisio
+Llevo eras esperando. No lo estropearéis…
+
+@0x25b9ca
+>Elisio
+…Con el cuerpo… del emperador… resucité…
+…Hace mil años… fracasé… …Esta vez… seguro…
+
+@0x25ba86
+>{ff1f}
+¡No eres el emperador! ¡Eres un espectro milenario!
+
+@0x25baf0
+>Elisio
+¡¿Y qué… si lo soy…?! …¡Simples… humanos… necios!
+
+@0x25bb42
+>Elisio
+…¡¿Por qué no despierta el supertitán?!
+
+@0x25bbae
+>Elisio
+Este cuerpo… muere… …Mi mundo… ¡¿por qué…?!
+…
+¡¿Por… qué…?!
+
+@0x25bc4a
+>{ff1f}
+¡Desaparece, espectro antiguo!
+
+@0x25bc6e
+>{ff28}
+…Se acabó, <NAME>.
+
+@0x25bc98
+>{ff1f}
+Sí, todo…
+
+@0x25bcba
+>{ff28}
+Ni supertitán ni emperador. El espectro se ha ido…
+
+@0x25bd2a
+>{ff1f}
+¿Lo poseyó, o el emperador lo acogió?
+Nunca lo sabremos…
+
+@0x25bdb8
+>{ff31}
+…No. Mi padre lo quiso por voluntad propia.
+
+@0x25be20
+>{ff28}
+¡¿{ff31}, has despertado?!
+
+@0x25be42
+>{ff31}
+Gracias, <NAME>… por vencer a mi padre.
+Y además…
+por venir a buscarme.
+
+@0x25bec8
+>{ff1f}
+¿Ha estado bien así?
+
+@0x25beea
+>{ff31}
+Claro que sí… claro…
+
+@0x25bf1a
+>{ff1f}
+…………
+
+@0x25bf2e
+>{ff28}
+Vámonos, <NAME>.
+
+@0x25bf5a
+>{ff1f}
+…¡¿Este temblor?!
+
+@0x25bf7c
+>{ff28}
+¡¿Una voz?! ¡¿Dentro de mi cabeza?!
+
+@0x25bfb8
+>Voz
+Ya veo… La sangre de la hija no bastaba.
+Hacía falta la del emperador al morir…
+Y ahora… el supertitán…
+
+@0x25c094
+>{ff1f}
+¡Atrás! ¡Aquí es peligroso!
+
+@0x25c0b8
+>{ff1f}
+¡¿E-esto… es el supertitán?!
+¡¿Por qué?! ¡Ya no queda nadie que lo maneje!
+
+@0x25c148
+>{ff28}
+¡La voz, <NAME>! ¡La voz de antes!
+
+@0x25c176
+>Voz
+Por fin ha resucitado. La gran destrucción…
+
+@0x25c1e8
+>{ff1f}
+¡¿Quién eres?! ¡¿Qué harás con este monstruo?!

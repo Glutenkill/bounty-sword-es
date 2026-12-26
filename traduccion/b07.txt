@@ -1,0 +1,649 @@
+@0x271b54
+>Mauser
+¿Y esa Federación es alguien malo?
+
+@0x271b9e
+>{ff31}
+Sí, muy malo.
+
+@0x271bce
+>Mauser
+¡¿Más que un dragón feroz?!
+
+@0x271c04
+>{ff31}
+La Federación usa dragones. Es peor que uno.
+
+@0x271c74
+>Mauser
+¡Bien! "Al gran mal, los puños": dicho de Oceanus.
+¡Me llamo Mauser! ¡Me uno a vosotros!
+¡Encantado!
+
+@0x271d36
+>{ff1f}
+Vaya, vaya, ya lo ha decidido ella sola…
+
+@0x271d6c
+>{ff31}
+Así es como se maneja a la gente.
+
+@0x271e0a
+>{ff1f}
+<NAME>… Cazarrecompensas.
+
+@0x271e3e
+>Mauser
+El dragón ha muerto. Vuelvo al pueblo.
+¡Debo decir a los padres que su hijo está vengado!
+
+@0x271ecc
+>{ff28}
+¿Y ese? Qué tipo más raro…
+
+@0x271ef2
+>Hammer
+No es un simple paleto. Tenía un aire un poco sucio.
+
+@0x271f40
+>{ff1f}
+…Mauser. Qué pena. Tenía buen brazo.
+
+@0x271f82
+Un nuevo compañero: Mauser, el matadragones.
+"Al gran mal, los puños". ¿Cuál será ese gran mal?
+No lo sé. Pero no creo que fuera casualidad.
+
+@0x2720a0
+La nieve nos pesaba en los pies.
+Aun así, él luchó solo contra un dragón por un niño…
+Sentí envidia de aquel hombre de paso.
+
+@0x272b7c
+En la Tierra Helada estaba aquella fortaleza…
+Último refugio del pueblo silka, que no se rindió.
+Dos siglos después, resisten los rebeldes…
+¿Se repite la historia o empieza una nueva era?
+
+@0x272cd6
+El levantamiento
+
+@0x272ce0
+>{ff28}
+¡<NAME>, los federales rodean la fortaleza!
+
+@0x272d24
+>{ff31}
+¡<NAME>, haz algo!
+
+@0x272d56
+>{ff1f}
+Lo sé.
+
+@0x272d6e
+>Colts
+Esto pinta mal. Solo queda pillarlos por sorpresa…
+
+@0x272dde
+>{ff1f}
+¡Vamos!
+
+@0x272df2
+>Mago
+¡¿Q-qué?! ¡La fortaleza luego! ¡Aplastad a estos!
+
+@0x272e5a
+>Mago
+¡Ugh! ¡Me dijeron que era un trabajo fácil!
+…¡Guh! ¡M… maldito…! ¡¿Morir… así…?!
+¡Ven… monstruo míooooo!
+
+@0x272f40
+>{ff28}
+¡Un dragón! ¡Un arma de ataque pesado federal!
+
+@0x272f74
+>Mauser
+¡El dragón! ¡<NAME>, este es mío!
+
+@0x272fdc
+>{ff31}
+¡Todos, soy yo, {ff31}! ¡He venido a ayudaros!
+
+@0x273026
+>Roger
+¡La princesa {ff31}! ¡Supimos lo del barco!
+
+@0x27308e
+>Mirand
+Princesa, qué alegría. Gracias a Dios…
+
+@0x2730dc
+>Roger
+Princesa {ff31}, ¿quiénes son estos?
+
+@0x273106
+>{ff31}
+Es <NAME>, el cazarrecompensas que me escoltó.
+
+@0x273164
+>Mirand
+¿<NAME>…? Ese nombre… ¿acaso…?
+
+@0x2731aa
+>Roger
+…¡Claro! ¡La invencible XVII Orden!
+¡Su líder, el Maestro de la Espada!
+
+@0x27327c
+>Mirand
+Se lo ruego, <NAME>: ¿será nuestro líder?
+
+@0x2732ee
+>Roger
+El veterano que nos guiaba ha muerto.
+Solo sobrevive la mitad de los nuestros.
+Necesitamos un líder fuerte en quien confiar…
+¡Se lo rogamos! ¡Sea nuestro líder!
+
+@0x273442
+>{ff1f}
+Ya puestos… En el reino tampoco tengo trabajo.
+
+@0x27349e
+>Roger
+¡M-muchísimas gracias!
+¡Con usted, se unirán los rebeldes dispersos!
+Soy Roger, guerrero, aprendiz de caballero.
+
+@0x273594
+>Mirand
+Soy Miranda, sacerdotisa. Huí con Roger.
+
+@0x2735f4
+>Roger
+Toda la rebelión luchará a su lado, señor <NAME>.
+Primero, a Midgard, nuestra base.
+Allí nos reorganizaremos e iremos al sur…
+¡Al origen de todo mal: la Federación de Ordoba!
+
+@0x273722
+>Mauser
+¿Federación y rebeldes? ¡Mejor que cazar dragones!
+
+@0x27378c
+>{ff1f}
+Lo siento, soy cazarrecompensas. No sirvo de líder.
+
+@0x2737f0
+>Mirand
+Ya veo. Es una pena…
+Nos ocultaremos un tiempo en Midgard.
+Si cambia de idea, venga a la taberna de Midgard…
+
+@0x2738f6
+>{ff31}
+¿Te vas, <NAME>?
+
+@0x273922
+>{ff1f}
+Lo siento, princesa. Mi trabajo termina aquí.
+
+@0x27395e
+>{ff31}
+…Claro, eres un cazarrecompensas. Qué tonta fui…
+Aquí tienes el dinero prometido.
+
+@0x2739f0
+>{ff31}
+Adiós, señor cazarrecompensas.
+
+@0x273a22
+>{ff28}
+Oye, <NAME>, ¿vamos a ver a los rebeldes?
+
+@0x273a72
+>Roger
+¡Sea quien sea, atacaremos a quien se acerque!
+
+@0x273ab2
+>{ff28}
+No hay manera. Parece que nos toman por enemigos.
+
+@0x273ae6
+>{ff1f}
+No hay más remedio. Volvamos.
+
+@0x273b0c
+Ni yo lo entendía. ¿Por qué acepté ser líder?
+Quizá, sin saberlo, lo intuía.
+La corriente del destino, a la que nadie se resiste…
+
+@0x273c14
+Dejamos la fortaleza. Venir fue un error…
+Las luchas rebeldes no van conmigo.
+
+@0x273cba
+>{ff28}
+En esta fortaleza ya no queda nadie.
+
+@0x273cf0
+>Viejo
+¡N-no sé nada! ¡Yo no avisé a la Federación!
+……………
+¡Largaos! ¡No sé nada! ¡De verdad!
+
+@0x273db8
+>Viejo
+¡N-no sé nada! ¡Yo no avisé a la Federación!
+……………
+……………
+……………
+…L-lo siento. Temía por mi vida…
+Tomad esto y perdonad a este viejo.
+
+@0x273edc
+>Viejo
+La Federación hasta en esta tierra olvidada…
+Ya no hay sitio tranquilo para un viejo.
+
+@0x273f98
+>Colts
+Lo siento, <NAME>, pero vuelvo a Rheinmetal.
+Seré mercenario, pero amo Rheinmetal…
+Allí nací y crecí. No dejaré que caiga.
+Lo siento, <NAME>. Entiéndelo.
+
+@0x2740fa
+>{ff1f}
+Sí, no pasa nada.
+
+@0x274112
+>Colts
+Dejo aquí mis objetos y armas. Úsalos.
+
+@0x274162
+>Hammer
+Lo siento, <NAME>. No puedo seguir más con vosotros…
+
+@0x2741c8
+>{ff1f}
+Ya veo. Perdona.
+
+@0x2741ea
+>Hammer
+Esto se pone feo. Prefiero morir en mi tierra.
+Vuelvo a Rheinmetal. Os dejo mis armas…
+Si sobrevivimos, tenemos una cita, ¿eh?
+
+@0x2742fc
+>{ff28}
+Se han ido, <NAME>.
+
+@0x274324
+>{ff1f}
+Cada uno tiene su propio camino…
+
+@0x27435c
+>{ff28}
+Mira, <NAME>, la puerta de la ciudad está cerrada.
+
+@0x274396
+>Hombre
+Sin permiso no se entra. ¿Tienes permiso?
+
+@0x2743ec
+>{ff28}
+Esta zona es toda federal.
+Volvamos, <NAME>.
+
+@0x274458
+>{ff28}
+En esta taberna suena una música preciosa.
+
+@0x274498
+>Dueño
+¡Bienvenidos! Aquí amamos la paz y la música.
+
+@0x274504
+>{ff28}
+Pero no parece haber información útil…
+
+@0x274540
+>{ff28}
+No hay información nueva.
+
+@0x2745d0
+>Fausto
+Qué alegre. Permítanme tocar algo…
+
+@0x27462e
+>Dueño
+¡Oh, adelante, adelante!
+
+@0x27465a
+>Dueño
+¡Maravilloso! ¡Es maravilloso!
+¡Hacía años que no oía una música tan bella!
+Acepte este detalle de parte de la casa.
+
+@0x27475a
+>Soplón
+¿Sobre qué quieres saber?
+!La Federación
+!Objetos
+!Secretos
+!{ff14}3{ff00}
+
+@0x2747be
+>Soplón
+…Han encontrado a la princesa. ¡La capital arde!
+En luna nueva rezará y despertará a un dios antiguo.
+No sé si es verdad.
+
+@0x2748c6
+>Soplón
+¿Los titanes…? Esconden un secreto.
+Si se unen doce, despierta algo peor.
+Ya cuesta creer en titanes, conque imagina…
+
+@0x274a18
+>Soplón
+Dicen que hay un poder mayor aún que los titanes.
+¿Cómo era…? Los doce… dioses… del zodiaco…
+Pero eso no va con gente como nosotros.
+
+@0x274b1e
+>Soplón
+Ya no tengo más información.
+
+@0x274b4c
+>Soplón
+¡Que quede entre nosotros!
+¡Un laúd de maestro artesano, solo 5000G!
+¡El laúd legendario que todo bardo desea, jefe!
+
+@0x274c38
+>Soplón
+Muchas gracias.
+>Soplón
+No te llega el dinero.
+
+@0x274c8c
+>Soplón
+Una ganga así no volverá, te lo digo yo.
+
+@0x274cd8
+>Soplón
+¡Hay un bardo misterioso que toca de maravilla!
+Tiene mucha magia; la Federación lo busca.
+¿Su nombre…? …Esto… Fau… algo así.
+
+@0x274e0c
+>Soplón
+¡La Federación contrató a un ninja tremendo!
+¡Hace lo que sea por dinero y adora luchar!
+
+@0x274eee
+>Soplón
+Un gran espadachín de Romulus vaga por aquí.
+Aunque no sé si seguirá vivo…
+
+@0x274fe6
+>Soplón
+¿Sobre qué quieres saber?
+!La Federación
+!Secretos
+!{ff14}2{ff00}
+
+@0x275038
+El este del Atlas. Nos acercábamos a la capital…
+¿Qué nos esperará aquí…?
+
+@0x2750c8
+La guerra y la verdad
+
+@0x2750d8
+>{ff28}
+¡Ya está aquí el enemigo! ¡¿Qué hacemos, <NAME>?!
+
+@0x275112
+>{ff1f}
+Hay que mermar a los federales. ¡A por ellos!
+
+@0x275154
+>Gauche
+Os habéis hecho fuertes, Miranda, Roger.
+
+@0x27518a
+>Gauche
+Te has hecho fuerte, Roger.
+
+@0x2751b6
+>Gauche
+Te has hecho fuerte, Miranda.
+
+@0x2751e2
+>Roger
+¡¿U-usted es…?!
+¡¿Capitán?! ¡¿Capitán Gauche?!
+
+@0x275230
+>Mirand
+¡¿Capitán Gauche?!
+…¡¿Encontrarle en un sitio así?!
+
+@0x275292
+>Gauche
+Me alegra que os acordéis de vuestro comandante…
+Parece ayer cuando luchábamos juntos.
+¿Qué tal con los rebeldes…?
+
+@0x27537c
+>Roger
+…………
+
+@0x27539a
+>Mirand
+…………
+
+@0x2753b8
+>Gauche
+¿No queréis volver a la Federación?
+¡Habéis visto los titanes! ¡Somos los más fuertes!
+¡Y solo son una pizca de nuestro poder!
+¡Así es!
+¡Ordoba es la única con derecho a gobernar el mundo!
+¡Volved! ¡Aún estáis a tiempo!
+
+@0x27555c
+>Roger
+…¡Me niego! ¡Con <NAME> lo he visto claro!
+¡Por la gente, hay que vencer a la Federación!
+
+@0x275600
+>Mirand
+…No volveré. La Federación pisotea el mundo.
+Lo hemos visto con nuestros propios ojos.
+
+@0x2756ae
+>Gauche
+Jeje… Ya sabéis hablar…
+¡Pero las palabras no bastan! ¡Mostradme fuerza!
+¡Un duelo! ¡¿Aceptáis?!
+
+@0x27576c
+>Roger
+¡Ya no soy el de antes! ¡Mi justicia con la fuerza!
+¡Contra usted, capitán Gauche!
+
+@0x2757fe
+>Gauche
+¡Muy bien, allá voy!
+
+@0x275826
+>Mirand
+No quiero luchar, pero si acaba la guerra, lucharé.
+¡Contra usted, capitán Gauche!
+
+@0x2758ea
+>Gauche
+Eso también está bien…
+¡Pero saldaré cuentas con los rebeldes!
+
+@0x275952
+>Gauche
+Ugh… guh…
+Te has hecho fuerte, Roger.
+Lucha por aquello en lo que crees.
+Ahora sois capaces…
+Me alegro… de haber tenido… subordinados así…
+…Haberos… tenido…
+
+@0x275a76
+>Gauche
+Ugh… guh…
+Te has hecho fuerte, Miranda.
+Lucha por aquello en lo que crees.
+Ahora sois capaces…
+Me alegro… de haber tenido… subordinados así…
+…Haberos… tenido…
+
+@0x275b9a
+>Roger
+Capitán… gracias…
+
+@0x275bc6
+>Mirand
+Vamos… a la capital, centro de las desgracias.
+
+@0x275c10
+>{ff28}
+Hemos ganado, <NAME>.
+
+@0x275c34
+>{ff1f}
+…Sí…
+
+@0x275c4c
+Cada cual tiene su forma de vivir.
+Pero quien lucha por lo que cree es afortunado…
+Yo también lo fui. Aquel día, hace diez años…
+
+@0x275d18
+Seguimos hacia la capital federal…
+
+@0x275d76
+>Chica
+¡Los soldados de aquí son buena gente!
+¡Porque el capitán Gauche es muy formal!
+
+@0x275e00
+>{ff28}
+…Lo siento… pero…
+
+@0x275e24
+>Chica
+¡¿Habéis matado al capitán Gauche?!
+…¡Idiotas! ¡Asesinos sedientos de sangre!
+
+@0x275e9c
+>Chica
+…¡Marchaos!
+¡No volváis nunca más!
+
+@0x275ee6
+>Bruja
+Cruzando el mar está la Isla Cerrada.
+Allí duermen los dioses. Está prohibido ir.
+
+@0x275f92
+>{ff1f}
+¡Déjamelo a mí!
+
+@0x275fae
+Al sur del Atlas había un pequeño valle.
+Cerca de la capital, pero entre montañas: nadie va.
+Un valle olvidado por la gente.
+
+@0x27606e
+El valle olvidado
+
+@0x276080
+>{ff28}
+¡Qué horror, <NAME>! ¡Un gigante ataca la cabaña!
+
+@0x2760c0
+>Roger
+¡Maldito ejército federal! ¡Si es su propio país!
+
+@0x276104
+>Mirand
+¡Vamos a ayudarles!
+
+@0x27612e
+>Fausto
+Hay federales que ya son simples asesinos.
+
+@0x276192
+>Mauser
+¡¿Un gigante?! ¡Perfecto! ¡Echemos un pulso!
+
+@0x2761e4
+>Atenea
+Pasar de largo va contra mis principios…
+
+@0x27622e
+>{ff1f}
+Bien, vamos a ayudar.
+
+@0x276248
+>Vecino
+Muchísimas gracias. Qué tiempos tan peligrosos…
+Yo era guardián de la Tumba Sellada, al norte…
+Pero aparecieron zombis y me mudé aquí…
+
+@0x276376
+>{ff1f}
+El extremo norte de Rheinmetal… La Tumba Sellada…
+
+@0x2763b0
+Hasta en la Federación hay matanzas.
+Los enemigos serán cada vez más feroces…
+¿Lograremos rescatar a {ff31}?
+Si pudiera abrir mi destino con la espada…
+Por primera vez lo pensé.
+
+@0x27650e
+>Vecino
+Muchísimas gracias. Qué tiempos tan peligrosos…
+
+@0x276578
+>Vecino
+¿Convertís esas estatuas en anillos?
+En la Tumba Sellada, al norte, había una igual.
+En agradecimiento, os doy la llave.
+Con ella entraréis y saldréis cuando queráis.
+
+@0x2766f2
+>{ff28}
+¡Con esto podremos entrar en la Tumba Sellada, <NAME>!
+
+@0x27711a
+La Tumba Sellada, antiguo cementerio del norte.
+Fuimos allí por una estatua de los dioses.
+
+@0x2771d8
+El maestro ninja
+
+@0x2771ee
+>{ff28}
+¡<NAME>, ya nos reciben los no muertos!
+
+@0x27722e
+>{ff1f}
+¡Barrámoslos!
+
+@0x277246
+>{ff1f}
+…¿Quién eres?

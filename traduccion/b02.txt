@@ -1,0 +1,344 @@
+@0x1e6780
+>Jefe
+¡Muchísimas gracias! ¡No sé cómo pagároslo!
+¿Conocéis la Isla Cerrada? Está al norte.
+Dicen que allí vive un sabio que lo sabe todo.
+Seguro que él os indicará el camino.
+Prepararé un barco. ¡Volved luego a la taberna!
+
+@0x1e6936
+>{ff28}
+¡Esto sí que es llegar y besar el santo!
+
+@0x1e696c
+Mi vida de cazarrecompensas ya queda lejos…
+Iba a la isla volcánica a matar a un dragón.
+No por dinero. Sentí que tenía que ir.
+¿Qué me espera en esa isla perdida…?
+
+@0x1e6af6
+Salamandra, el dragón de fuego
+
+@0x1e6b0c
+>{ff28}
+¡Es un dragón de fuego enorme, tal como decían!
+
+@0x1e6b48
+>{ff1f}
+Así que es Salamandra…
+
+@0x1e6b6c
+>Mauser
+¡Dejádmelo! ¡Yo, el gran matadragones, lo mataré!
+
+@0x1e6bd4
+>Roger
+Este cráter… Solo de estar aquí, el calor tumba…
+
+@0x1e6c32
+>Mirand
+Ten cuidado, Roger.
+
+@0x1e6c5e
+>Roger
+Cuídate, Miranda. Siempre fuiste delicada…
+
+@0x1e6cbe
+>Mirand
+Tranquilo, Roger. Me protegen los dioses.
+
+@0x1e6d0a
+>Ryubi
+¡Su arma será el fuego! No os acerquéis sin más…
+
+@0x1e6d58
+>Steyr
+Estoy contigo, Ryubi. ¿Recuerdas la frontera?
+
+@0x1e6dca
+>Ryubi
+Claro. Tú detrás, yo delante: la mejor pareja.
+
+@0x1e6e2c
+>Steyr
+Hoy igual. Con nuestras mejores técnicas.
+
+@0x1e6e76
+>{ff28}
+¿Ese dragón no puede salir del cráter?
+…Y el cráter quema demasiado para bajar…
+¡Hay que atacar desde el borde!
+
+@0x1e6f5a
+>{ff1f}
+¡Bien, todos! ¡Atacad con técnicas y magia de golpe!
+¡Ataque a distancia!
+
+@0x1e6fa8
+>{ff1f}
+¡Tsk! ¡¿Más fuego que la hidra de Tartessos?!
+
+@0x1e6fea
+>Fausto
+Solo lo venceremos con técnicas y magia de lejos.
+
+@0x1e704c
+>Tsuki
+Jejeje… ¡Fuego infernal! ¡Me quemará los huesos!
+
+@0x1e70b4
+>Atenea
+¡No caeré aquí! ¡No sin acabar con Rune!
+
+@0x1e7106
+>{ff28}
+¡Lo conseguimos, <NAME>!
+
+@0x1e712a
+>{ff28}
+¡Mira, <NAME>! ¡Una estatua en el cráter!
+
+@0x1e7b52
+Con pocas fuerzas vencimos a un dragón peor que la hidra…
+Con ellos, vencer a la Federación es posible.
+
+@0x1e7c0e
+En Accra nos dieron un barco rumbo a la Isla Cerrada.
+Pero nos atacaron en el barco, sin salida…
+
+@0x1e7cc0
+El enemigo bajo las olas
+
+@0x1e7cce
+>{ff28}
+¡El enemigo, <NAME>! ¡Y viene del mar!
+
+@0x1e7d06
+>{ff1f}
+Los marines de la Federación…
+
+@0x1e7d2a
+>Atenea
+¡Quien se interponga ante mi venganza, caerá!
+¡Contemplad el brillo de mi espada!
+
+@0x1e7da2
+>Steyr
+¡Qué amables, venir al barco a que los venzamos!
+¡No hay escapatoria! ¡Os acribillaré!
+
+@0x1e7e46
+>Tsuki
+Je… Como polillas a la luz… Jejeje…
+…Son marines expertos. Me divertiré un poco…
+
+@0x1e7ed2
+>Mirand
+Odio las luchas sin sentido… pero no hay elección.
+
+@0x1e7f3a
+>{ff1f}
+¡Todos, a por ellos!
+
+@0x1e7f56
+>{ff28}
+¡Lo conseguimos, <NAME>!
+
+@0x1e7f7a
+>{ff1f}
+Ya no están a nuestra altura.
+
+@0x1e7fa0
+…Al fin, el barco llegó a la Isla Cerrada…
+
+@0x1e7fd2
+>{ff1f}
+Así que esta es la Isla Cerrada.
+
+@0x1e7ff4
+>Robun
+Nada extraño. No hay enemigos ocultos.
+
+@0x1e8044
+>Fausto
+…Qué silencio. Como si aquí no pasara el tiempo.
+
+@0x1e809e
+>{ff28}
+Hay una cabaña, <NAME>. ¿Vivirá alguien?
+
+@0x1e80de
+>Mirand
+Vivir aquí… Qué vida tan solitaria.
+
+@0x1e814e
+>{ff1f}
+En cualquier caso, vamos.
+
+@0x1e8170
+La Isla Cerrada
+
+@0x1e8182
+>Chico
+Bienvenido, representante de los dioses.
+
+@0x1e81ae
+>{ff28}
+¡P-pero si es un niño!
+¡¿Qué hace un niño tan pequeño solo en la isla?!
+
+@0x1e8206
+>Chico
+Hada, cumplo cien mil años. No juzgues por el aspecto…
+
+@0x1e8272
+>{ff28}
+¡¿C-cien… cien mil años?!
+
+@0x1e8298
+>Chico
+Seré breve. ¿Cuántos anillos de los dioses tienes?
+
+@0x1e8304
+>{ff1f}
+Los anillos son…
+
+@0x1e831a
+>Chico
+No hace falta que lo digas… Los anillos que tienes son…
+={ff2f}Anillo de Ares
+={ff2f}Anillo de Venus
+={ff2f}Anillo de Hermes
+={ff2f}Anillo de Selene
+={ff2f}Anillo de Apolo
+={ff2f}Anillo de Mercurio
+={ff2f}Anillo de Afrodita
+={ff2f}Anillo de Plutón
+={ff2f}Anillo de Zeus
+={ff2f}Anillo de Cronos
+={ff2f}Anillo de Urano
+={ff2f}Anillo de Poseidón
+!{ff00}
+
+@0x1e8494
+>Chico
+Hmm… Solo tienes {ff2b} anillos de los doce dioses…
+El último lo tengo yo. Trae los otros once.
+Todo empezará entonces.
+
+@0x1e8578
+>Chico
+…Vaya, has reunido los once anillos del mundo.
+Te entrego el último: el Anillo de Poseidón.
+Ya tienes todos los anillos de los doce dioses.
+Has superado penurias y probado ser el elegido.
+Pero la verdadera prueba te espera ahora.
+Ve a la Aldea de los Sabios, en los Rifeos…
+Sus cuatro sabios te mostrarán el camino.
+¡Queda poco tiempo! ¡Date prisa, elegido!
+El destino del mundo está en tus manos…
+
+@0x1e8832
+>Chico
+¡Queda poco tiempo! ¡Date prisa, elegido!
+Yo seguiré aquí, viendo pasar el tiempo.
+
+@0x1e88cc
+>Marino
+¿Ya habéis terminado?
+Aquí me atacarán los federales. ¡Me vuelvo!
+¿Eh? …¡Tranquilos! ¡Mirad el mapa del campamento!
+¡Podréis volver aquí cuando queráis!
+Seáis lo que seáis, me caéis bien. ¡No os muráis!
+¡Hasta otra, mucho ánimo!
+
+@0x1e8a7c
+Un niño milenario, los anillos… Qué misterio.
+Y sin saberlo, soy el elegido de los dioses.
+Yo, un cazarrecompensas de tres al cuarto…
+
+@0x214606
+Un páramo que rodea la capital… ¿Qué nos espera…?
+No hay vuelta atrás. Solo podemos avanzar…
+
+@0x2146d6
+Un viaje sin fin
+
+@0x2146ee
+>{ff28}
+Parece que aquí no hay enemigos.
+
+@0x214716
+>Rune
+…Raro. Tan cerca de la capital y ni un soldado.
+
+@0x214776
+>Mirand
+Tengo un mal presentimiento…
+
+@0x2147aa
+>Atenea
+Aquí no sopla el viento… Solo sed de sangre…
+
+@0x2147f6
+>Joven
+La península del sur es terrible… No vayáis.
+
+@0x21486a
+>Vecino
+¿Que parezco un soldado federal? Os equivocáis…
+¡No es que lo parezca! ¡Es que lo soy!
+¡Enemigos! ¡Unidad aérea, al ataque!
+
+@0x214950
+>{ff28}
+¡<NAME>! ¡El enemigo!
+
+@0x214972
+>{ff1f}
+Ya veo…
+
+@0x21498c
+>Roger
+¡Qué cobardía, atacar a traición!
+
+@0x2149c0
+>Steyr
+¡Tsk! ¡Típico de la Federación!
+
+@0x214a04
+>Tsuki
+Je… ¡La Federación se las ingenia de mil maneras!
+
+@0x214a62
+>Ryubi
+Una táctica vil, indigna de un guerrero…
+
+@0x214aaa
+>{ff1f}
+¡Confiad! Luchando como siempre, ganaremos.
+
+@0x214b0e
+>Aéreo
+…¡Malditos… rebeldes! …¡Pronto… moriréis!
+
+@0x214b74
+Superamos la trampa. Una batalla más…
+Una más… Ya nos hemos hecho a la guerra…
+¿Somos, como ellos, ejércitos sedientos de sangre?
+Si el enemigo es un lobo, seremos lobos también.
+Hasta que acabe este viaje sin fin.
+
+@0x214d12
+>Tropa
+¡Si vas a matarme, hazlo! No creo haber hecho nada malo.
+¡¿Qué pasa?!
+
+@0x214d8a
+>{ff28}
+¡No, <NAME>!
+¡A {ff31} seguro que no le gustaría!
+
+@0x214dfc
+>{ff1f}
+Tienes razón…

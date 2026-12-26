@@ -1,0 +1,497 @@
+@0x1e0000
+>{ff28}
+Esta es la capital del Reino de Rheinmetal.
+Aquí hay una taberna y una armería.
+
+@0x1e0056
+>{ff28}
+Esto es East End. Aún no está completado.
+Pero… ¿hicimos bien en huir?
+…Es un encargo del reino. Hay que echar a los bandidos.
+
+@0x1e011c
+>{ff28}
+Esto es East End.
+¡Aquí luchamos contra los bandidos!
+¡Ah! Da órdenes al equipo en el campamento.
+
+@0x1e01e0
+>{ff28}
+Montañas de Blackburn. Aún no están completadas.
+Dicen que ahora son la guarida de los bandidos…
+Aun siendo tú, sin dos compañeros, ¡sufrirás!
+
+@0x1e02ea
+>{ff28}
+Las montañas de Blackburn.
+¡Aquí vencimos al jefe de los bandidos!
+
+@0x1e0350
+>{ff28}
+El puesto fronterizo. Aún no está completado.
+Protege la capital de bandidos y monstruos.
+Por cierto, es zona pantanosa y cuesta caminar.
+
+@0x1e043a
+>{ff28}
+El puesto fronterizo.
+¡Aquí vencimos a los no muertos que lo arrasaron!
+
+@0x1e04ac
+>{ff28}
+El nido de no muertos. Aún no está completado.
+Nadie se acerca aquí. Dicen que lo habitan no muertos.
+Todo pantanos. Si no tienes motivo, mejor no ir…
+
+@0x1e059e
+>{ff28}
+Este es el nido de no muertos.
+¡Aquí luchamos contra muchísimos no muertos!
+
+@0x1e0604
+>{ff28}
+Dicen que este bosque es tan espeso que no ves nada…
+Si vas, compra agua espiritual en la tienda.
+Aunque tengas muchos, ¡cada uno lleva solo cuatro!
+¡Si no eliges bien, luego lo pasarás fatal!
+
+@0x1e0778
+>{ff28}
+Este es el Bosque del Lobo.
+Por cierto, aquí luchamos contra el ejército federal.
+
+@0x1e07cc
+>{ff28}
+La Cala de Cristal. Aún no está completada.
+Antes había muchos cristales; ahora no queda ni uno.
+Ojalá no sea el presagio de algo malo…
+
+@0x1e08b0
+>{ff28}
+Esta es la Cala de Cristal.
+¡Aquí conocimos a {ff31}!
+¡Por cierto, aquí debería haber una casa!
+Si aún no has ido, visítala. Quizá te den información…
+
+@0x1e0994
+>{ff28}
+¡Es la única salida de Rheinmetal al continente!
+…Pero, en plena guerra, ¿saldrán barcos…?
+
+@0x1e0a3e
+>{ff28}
+¡Este es el puerto de Rheinmetal!
+¡A la entrada luchamos contra soldados federales!
+…Solo cuento batallitas. Parezco una abuela.
+Ay… En tantos años de hada pasan muchas cosas…
+…¡Así sí que parezco una abuela!
+
+@0x1e0b72
+>{ff28}
+¡Con la llave de la Tumba Sellada podemos ir allí!
+
+@0x1e0bb4
+>{ff28}
+Esta es la Tumba Sellada.
+Aquí luchamos por primera vez contra Tsukikage.
+
+@0x1e0c10
+>{ff28}
+Esto es Highland. Aún no lo hemos completado.
+
+@0x1e0c54
+>{ff28}
+Esto es Highland…
+¡Ah, sí! Aquí luchaste contra tu impostor.
+Y así conseguiste la Bounty Sword…
+Los tres titanes de aquí eran muy fuertes.
+
+@0x1e0d38
+>{ff28}
+El Bosque de Arden. Aún no está completado.
+Todo es bosque. ¡Cuidado con los enemigos ocultos!
+¡Hay que llevar agua espiritual!
+
+@0x1e0e0a
+>{ff28}
+Este es el Bosque de Arden.
+Por cierto, aquí luchamos contra el ejército federal.
+
+@0x1e0e62
+>{ff28}
+Esta es la aldea maldita. Aún no la hemos completado.
+Dicen que la Federación arrasó esta aldea…
+
+@0x1e0ee6
+>{ff28}
+Esta es la aldea maldita.
+¡Por cierto, aquí había una casa!
+
+@0x1e0f3c
+>{ff28}
+La Tierra Helada. Aún no está completada.
+Los rebeldes resisten en un viejo fuerte.
+Habrá un gran batallón federal. ¡Lleva buen equipo!
+
+@0x1e1038
+>{ff28}
+Esta es la Tierra Helada.
+¡Aquí conocimos a Roger y Miranda, los rebeldes!
+
+@0x1e10b6
+>{ff28}
+Esta es la Tierra Helada.
+
+@0x1e10d6
+>{ff28}
+La Gran Llanura de Erz. Aún no está completada.
+Una llanura vacía, pero creo que estuve aquí hace mucho…
+
+@0x1e1176
+>{ff28}
+La Gran Llanura de Erz.
+Aquí yacen los recuerdos de <NAME>…
+
+@0x1e11e0
+>{ff28}
+Los Montes Rifeos. Aún no están completados.
+Los Montes Rifeos, en el confín del mundo…
+Aquí no hay nada. ¡Ni la Federación vendrá!
+
+@0x1e1298
+>{ff28}
+Estos son los Montes Rifeos.
+Si no recuerdo mal, aquí conocimos a Mauser.
+
+@0x1e12f2
+>{ff28}
+La Aldea de los Sabios. Aún no está completada.
+Dicen que aquí viven grandes sabios…
+
+@0x1e1374
+>{ff28}
+¡Esta es la Aldea de los Sabios!
+¿Cuando reunamos los doce anillos hay que traerlos aquí?
+
+@0x1e13d4
+>{ff28}
+Este es el Cabo de Iberia. Aún no lo hemos completado.
+Por ahora no sabemos qué hay aquí…
+Dicen que alguien vio una unidad federal por aquí.
+
+@0x1e14a0
+>{ff28}
+Este es el Cabo de Iberia.
+¡Aquí había estatuas de los doce dioses!
+
+@0x1e1502
+>{ff28}
+El Río Erídano. Aún no está completado.
+Cruza Arden. Desde antiguo, hogar de no muertos.
+
+@0x1e15b0
+>{ff28}
+Este es el Río Erídano.
+Raggadol ya fue tu enemigo hace diez años.
+Diez años… Poco después de conocernos.
+Desde entonces estoy aún más mona, ¿eh? ¿Eh? ¿Eh?
+¡¿Q-qué pasa?! ¡¿Qué es esa mirada?!
+
+@0x1e1700
+>{ff28}
+Esta es la región de Padua. Aún no la hemos completado.
+Dicen que se ha convertido en un nido de monstruos.
+
+@0x1e1786
+>{ff28}
+Esta es la región de Padua.
+Por cierto, parece que aquí había una casa…
+
+@0x1e17e8
+>{ff28}
+La isla volcánica. Aún no está completada.
+…Por ahora no sabemos qué hay aquí…
+
+@0x1e1870
+>{ff28}
+Esta es la isla volcánica fronteriza.
+¡El general mago enemigo era terrible!
+
+@0x1e18ce
+>{ff28}
+La Fortaleza Carmesí. Aún no está completada.
+Teñida de rojo… Solo se oyen rumores horribles…
+
+@0x1e1956
+>{ff28}
+Esta es la Fortaleza Carmesí.
+¡Aquí vencimos al esqueleto que guardaba el anillo!
+En vida debió de ser un caballero famoso.
+
+@0x1e1a04
+>{ff28}
+Esta es la Fortaleza Carmesí.
+¡Aquí salieron montones de no muertos!
+¿No crees que aún esconde algún misterio…?
+
+@0x1e1aa0
+>{ff28}
+Esta es la Llanura Oeste. Aún no la hemos completado.
+Según el mapa, aquí hay un pueblecito…
+
+@0x1e1b38
+>{ff28}
+Esta es la Llanura Oeste.
+Si no recuerdo mal, aquí había muchas casas.
+
+@0x1e1b92
+>{ff28}
+La Meseta de Spania. Aún no está completada.
+¡Es un páramo donde cuesta muchísimo caminar!
+¡Mejor lleva compañeros rápidos!
+¿Qué tal? Lo sé todo, ¿eh?
+
+@0x1e1ca0
+>{ff28}
+Esta es la Meseta de Spania.
+Aquí había un gran batallón aéreo federal…
+Con compañeros que volaran, todo sería más fácil.
+
+@0x1e1d60
+>{ff28}
+La capital Romulus. Aún no está completada.
+Tras la guerra se alió con Rheinmetal.
+Por eso la Federación la arrasó la primera.
+Y su capital… Dicen que ahora es nido de monstruos.
+
+@0x1e1eb4
+>{ff28}
+Esta es la capital Romulus.
+Arrasar así una ciudad… ¡Qué crueldad!
+
+@0x1e1f40
+>{ff28}
+El Cabo de la Espada. Aún no está completado.
+Dicen que de aquí sale un barco a la isla volcánica…
+
+@0x1e1fbc
+>{ff28}
+Este es el Cabo de la Espada.
+Aquí… creo… ¿Eh? Esto… …¿Qué pasó aquí?
+…¡N-no te rías! ¡Yo también me despisto!
+
+@0x1e2074
+>{ff28}
+Esta es la Puerta de Tartessos.
+El estrecho que une el norte con el sur de Ordoba…
+¡Sin cruzarla no llegaremos a Ordoba!
+
+@0x1e2170
+>{ff28}
+Esta es la Puerta de Tartessos.
+¡La hidra de este lugar era un monstruo terrible!
+
+@0x1e21d4
+>{ff28}
+Estrecho de Gibraltar. Aún no está completado.
+Es la entrada al sur. ¡Nos espera un gran ejército!
+¡Prepara equipo y objetos en la ciudad cercana!
+
+@0x1e22ce
+>{ff28}
+Este es el Estrecho de Gibraltar.
+Donde vimos al Señor Oscuro y raptaron a {ff31}…
+
+@0x1e234a
+>{ff28}
+Este es el Desierto del Atlas. Aún no lo hemos completado.
+Solo sabemos que es un desierto infinito. Nada más…
+
+@0x1e23f4
+>{ff28}
+¡Este es el Desierto del Atlas!
+Aún no sé cómo vencimos a aquel titán…
+
+@0x1e245a
+>{ff28}
+Este es el Desierto Oeste. Aún no lo hemos completado.
+Parece que aquí hay un oasis…
+
+@0x1e24d2
+>{ff28}
+Este es el Desierto Oeste.
+¡En este oasis conocimos a mucha gente del desierto!
+
+@0x1e2536
+>{ff28}
+Este es el Desierto Sur. Aún no lo hemos completado.
+…Por ahora no sabemos qué hay aquí…
+En el mapa solo pone "desierto"…
+
+@0x1e25fe
+>{ff28}
+Este es el Desierto Sur.
+Dicen que pasan mercaderes ambulantes.
+
+@0x1e265a
+>{ff28}
+Este es el Río Abadán. Aún no lo hemos completado.
+Dicen que aquí hay un enemigo temible…
+
+@0x1e26e4
+>{ff28}
+Este es el Río Abadán.
+Si no recuerdo mal, aquí luchamos contra el Shikaisen.
+
+@0x1e273a
+>{ff28}
+La Cordillera del Atlas. Aún no está completada.
+Una inmensa cordillera de montañas altísimas…
+Si nos emboscan aquí, ¿cómo vamos a luchar…?
+
+@0x1e2824
+>{ff28}
+Esta es la Cordillera del Atlas.
+¡Por cierto, aquí luchamos contra un titán terrible!
+
+@0x1e2886
+>{ff28}
+El este del Atlas. Aún sin completar.
+Dicen que hay un gran batallón federal…
+Es el sur… Puede haber tropas en cualquier parte.
+
+@0x1e2970
+>{ff28}
+¡Este es el este del Atlas!
+Rondan soldados. ¡Ideal para probar tu fuerza!
+
+@0x1e29e6
+>{ff28}
+Esta es la Isla Cerrada.
+Está en el mapa, pero nadie la ha pisado…
+
+@0x1e2a6e
+>{ff28}
+Esta es la Isla Cerrada.
+Vive aquí un sabio con cara de niño… ¡y cien mil años!
+Cien mil años…
+Entonces, ¿viene de la era de los dioses…?
+…No, no puede ser. Porque yo también…
+…¡Ah, nada! ¡No preguntes tanto!
+
+@0x1e2bd6
+>{ff28}
+Este es el sur del Atlas. Aún no lo hemos completado.
+Dicen que es un valle profundo y que cuesta caminar…
+
+@0x1e2c68
+>{ff28}
+Este es el sur del Atlas.
+La verdad, el Atlas es enorme…
+
+@0x1e2cd2
+>{ff28}
+La Grieta del Dragón. Aún sin completar.
+¡La entrada a Ordoba, corazón de la Federación!
+
+@0x1e2d56
+>{ff28}
+Esta es la Grieta del Dragón.
+¡Desde aquí iremos a la capital de Ordoba!
+
+@0x1e2dce
+>{ff28}
+Esta es la Tierra Gris. Aún no la hemos completado.
+Es una tierra vasta y vacía… Mmm, no sé nada más.
+
+@0x1e2e58
+>{ff28}
+Esta es la Tierra Gris.
+¡Aquí la Federación nos tendió una trampa rastrera!
+
+@0x1e2ebc
+>{ff28}
+Este es el Islote Oeste. Aún no lo hemos completado.
+¿Parece que a esta isla se puede ir andando, sin barco?
+
+@0x1e2f44
+>{ff28}
+Este es el Islote Oeste.
+Por cierto, aquí había muchas casas.
+
+@0x1e2fa0
+>{ff28}
+Fortaleza de la Desesperación. Sin completar.
+Pantanos y bosques alrededor. ¡Será duro luchar!
+Dicen que hay francotiradores federales…
+
+@0x1e308a
+>{ff28}
+¡La Fortaleza de la Desesperación!
+¡Aquí también vencimos a un titán enemigo!
+
+@0x1e30e8
+>{ff28}
+Sur de la Fortaleza. Aún sin completar.
+¡Dicen que aquí se oculta una unidad temible!
+
+@0x1e3198
+>{ff28}
+El sur de la Fortaleza de la Desesperación.
+¿Aquí no vencimos a la unidad Bloodshield?
+
+@0x1e3214
+>{ff28}
+La Península Maldita. Aún sin completar.
+Más allá solo hay tierras malditas. Es inútil ir…
+…Aunque seguro que tú tienes algún plan.
+
+@0x1e330a
+>{ff28}
+Esta es la Península Maldita.
+Esto… aquí… ¿Eh? Mmm, mmm…
+¡A-a ver si te acuerdas tú alguna vez!
+
+@0x1e33a4
+>{ff28}
+¡Este es el volcán de la Isla Aldabra!
+Dicen que su salamandra escupe un fuego terrible.
+¡¿Tenemos alguna posibilidad?!
+
+@0x1e3452
+>{ff28}
+Este es el volcán de la Isla Aldabra.
+No sé cómo vencimos a esa salamandra terrible…
+
+@0x1e34c2
+>{ff28}
+¡El camino a la capital de Ordoba!
+¡No sé qué enemigos habrá! ¡Cuidado, <NAME>!
+Desde aquí, al completar un mapa, elige este lugar
+¡y avanzarás hacia el interior de Ordoba!
+
+@0x1e35e8
+>{ff28}
+¡La entrada al castillo real!
+¡Supérala y asaltaremos el castillo de Furis!
+
+@0x1e3660
+>{ff28}
+¡La primera planta del castillo!
+¡Ánimo, <NAME>! ¡Furis está en lo más alto!
+
+@0x1e36da
+>{ff28}
+¡La entrada a la sala del trono!
+¡Si la completamos, por fin llegaremos hasta Furis!
+
+@0x1e374c
+>{ff28}
+¡Por fin hemos llegado!
+La sala del trono, donde está el emperador…
+¡La batalla final! ¡Elige bien a tu equipo!
+¡Y prepara bien armas y objetos!
+>{ff28}
+¡Deprisa, <NAME>!
+¡Ese terrible supertitán viene hacia aquí!
+O la capital… ¡no, el mundo entero caerá!

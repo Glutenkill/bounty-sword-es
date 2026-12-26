@@ -1,0 +1,677 @@
+@0x2721f6
+>{ff28}
+Dioses olvidados que regían las estrellas.
+Distintos de la reliquia federal…
+Un libro antiguo dice así:
+=Oscura la tierra, maligno el cielo. Huyó el sol.
+=¡Mas mirad! Sin sol, ¡aún nos quedan las estrellas!
+=Oyeron los ruegos y bajaron como doce estatuas…
+=Son los doce dioses del zodiaco.
+!{ff04}{ff00}
+
+@0x27725e
+>Tsuki
+Jejeje…
+…Eres fuerte, Maestro de la Espada. Como dicen…
+¡Qué gozada! ¡Qué fuerza!
+Nada personal, es mi trabajo. Morirás aquí…
+
+@0x277366
+>{ff1f}
+¿Te ha contratado la Federación?
+
+@0x277388
+>Tsuki
+No diré quién me paga. Pero sí mi nombre…
+…Tsukikage. Tsukikage, el maestro ninja.
+
+@0x277430
+>Roger
+…¡¿Tsukikage?! ¡¿El asesino silencioso?!
+…¡N-no! ¡Ni siquiera usted, señor <NAME>!
+
+@0x2774e2
+>Atenea
+Un maestro ninja… Vive y muere en las sombras.
+
+@0x277544
+>Steyr
+¿Un asesino? ¡Uno contra uno, <NAME> lo tiene mal!
+
+@0x2775b0
+>Robun
+Algún día estudiaré de dónde viene ese arte.
+
+@0x277622
+>Tsuki
+¡Allá voy, <NAME>! ¡Uno contra uno, a muerte!
+
+@0x277690
+>{ff1f}
+Ya veo…
+
+@0x2776a8
+>Tsuki
+…Jejeje, me gusta. ¡Qué respuesta! ¡Allá voy, <NAME>!
+
+@0x27770a
+>Tsuki
+Es inútil negarse… ¡Voy yo, <NAME>!
+
+@0x27775c
+>Tsuki
+¡Eres fuerte! ¡Quizá viví para luchar contigo!
+
+@0x2777c6
+>Tsuki
+¿Qué pasa? ¿Solo tienes fama, Maestro?
+
+@0x277812
+>Tsuki
+Jejeje… ¡Escalofríos! ¡Esto es lo que buscaba!
+
+@0x277884
+>Tsuki
+Jejeje… ¡Fuerte! ¡Vencerías a la Federación!
+Me da igual quién, si es fuerte. ¿Me contratas?
+¿Qué te parecen 5000G?
+
+@0x277966
+>Tsuki
+…¡Trato hecho! Cumpliré con lo que me pagas.
+
+@0x2779c6
+>Tsuki
+Sin dinero no trabajo. ¡Me largo!
+…¡Nos veremos, Maestro de la Espada!
+
+@0x277a66
+>Tsuki
+Fuerte, pero idiota… ¡Me largo!
+
+@0x277ab2
+Dejamos la tumba rumbo al corazón federal.
+Rheinmetal caerá pronto; la ofensiva llega.
+Pero solo podemos seguir avanzando…
+Es lo único que podemos hacer.
+
+@0x277bbc
+>{ff28}
+La cabaña del guardián. No hay nada dentro.
+
+@0x2785fe
+Por fin, la entrada a la capital federal…
+El origen del caos de esta tierra, ante nosotros…
+Aquí empieza nuestra verdadera batalla.
+
+@0x2786ea
+El muro oscuro
+
+@0x2786f8
+>{ff28}
+¿No es raro, <NAME>? Ni un soldado…
+
+@0x278760
+>Roger
+Sí que es raro. Pensaba que habría uno o dos titanes…
+
+@0x2787c4
+>Mauser
+¡¿Qué dices?! ¡Mejor, así es más fácil entrar!
+
+@0x27880e
+>Robun
+O quizá es una trampa…
+
+@0x278840
+>Mirand
+Más vale tener cuidado.
+
+@0x278870
+>Tsuki
+De todos modos solo queda avanzar. Vida o muerte, nada más.
+
+@0x2788c0
+>Steyr
+¡Ahora no pienso dar media vuelta!
+
+@0x27890a
+>{ff1f}
+No queda otra…
+
+@0x278926
+>{ff1f}
+¡Ahí viene! ¡Un titán!
+
+@0x278944
+>{ff28}
+¡¿Ha absorbido la magia?!
+
+@0x278964
+>{ff28}
+¡¿La magia no le hace nada a ese titán?!
+
+@0x2789a8
+>{ff1f}
+Es antimagia… ¡Usad técnicas o golpes directos!
+
+@0x2789ea
+>{ff28}
+¡Bien! ¡Titanes destruidos: {ff2b}!
+
+@0x278a1e
+>{ff28}
+…¿Qué es este muro negro? ¡No podemos avanzar!
+
+@0x278a60
+>Roger
+Es una barrera oscura que todo lo detiene…
+Otra técnica antigua desenterrada por el emperador.
+
+@0x278b06
+>Fausto
+No parece que ninguna magia pueda romperla.
+Y con armas, desde luego, ni la arañaremos.
+
+@0x278b84
+>Robun
+¡Maravilloso! ¡Una barrera perfecta!
+
+@0x278bb8
+>Ryubi
+Ni con mis técnicas podría cortar este muro negro…
+
+@0x278c04
+>{ff1f}
+Ni con la espada le hago un rasguño…
+Retirémonos. Habrá forma de romperla…
+
+@0x278ca8
+Vencimos al titán, pero sin romper el muro no llegaremos.
+Partimos a buscar cómo romper el muro negro…
+Nos quedaba poco tiempo.
+¿Es este el poder de la Bounty Sword?
+El muro desapareció. Ya nada nos detiene…
+Ahora solo queda luchar a muerte.
+Tras tanta batalla, llegamos al centro del caos…
+
+@0x278ede
+>{ff28}
+¡<NAME>! Hay que equipar la Bounty Sword.
+¡Solo llevándola no romperás el muro!
+
+@0x278f6c
+>{ff1f}
+Si la espada de los dioses corta las tinieblas…
+…………
+Probemos…
+…………
+¡Muestra tu poder, Bounty Sword!
+¡Adelanteeeeee!
+
+@0x279086
+>{ff28}
+…¡El muro negro ha desaparecido!
+
+@0x2790ac
+>{ff1f}
+Este es el poder de la Bounty Sword…
+Desde luego no es una espada normal.
+
+@0x27912e
+>Roger
+¡Lo logramos, señor <NAME>! ¡Batalla final!
+¡Hay un solo camino a Ordoba! ¡Adelante!
+
+@0x2791ea
+>Mirand
+Falta poco para acabar con esta guerra.
+El muro oscuro ha desaparecido.
+Ya nada nos cierra el paso…
+
+@0x27929c
+>Robun
+Veamos el poder del arma antigua federal.
+Y el poder oscuro que supera a los titanes…
+
+@0x27934c
+>Mauser
+¡Bien! ¡Vamos! ¡Qué ilusión!
+¡El centro del gran mal! ¡Qué historias contaré!
+
+@0x2793f6
+>Steyr
+Por fin… ¡Al centro de la desgracia!
+¡Cada bala lleva el rencor por Rossi!
+¡Espérame, emperador Elisio!
+
+@0x2794b0
+>Fausto
+Vamos. Es nuestro destino…
+Tras esta batalla está el destino del mundo.
+
+@0x27954c
+>Atenea
+¡La guerra empezó aquí y aquí acabará!
+…No.
+¡La acabaremos con nuestras manos!
+
+@0x2795f0
+>Ryubi
+El brillo de mi técnica, para los federales…
+
+@0x279636
+>Tsuki
+Jejeje… ¡Me hierve la sangre! A ver a cuántos mato…
+¡Qué gozada! ¡Qué escalofríos! ¡No puedo esperar!
+
+@0x2796d6
+>Rune
+La Federación fue mi refugio… ¡Ya no dudo!
+¡Mis flechas atravesarán su corazón!
+
+@0x27976e
+>{ff28}
+Vamos, <NAME>. ¡Todos esperan tu voz!
+¡Da órdenes como siempre, como nuestro líder!
+
+@0x2797fc
+>{ff1f}
+…
+¡Rebeldes, a por Ordoba! ¡¿Entendido?!
+Falta poco…
+Iremos sin falta.
+Espérame, {ff31}…
+
+@0x2798be
+>Tropa
+La capital la protege una barrera antigua.
+Por eso solo vigilo yo.
+¿Qué? ¡¿Rebeldes?! ¡Bah! ¡Es indestructible!
+
+@0x2799b0
+>Tropa
+Ningún arma ni magia la puede rasguñar.
+
+@0x279a1a
+>Tropa
+¡¿Qué?! ¡¿Habéis roto la barrera?!
+…………
+Malditos rebeldes…
+¡Id! ¡No he visto nada! Quizá vosotros podáis…
+
+@0x279adc
+>Tetis
+¡Trabajo hecho! ¡A la ciudad a por otro!
+En el mapa, elige la capital de Rheinmetal.
+¡En la taberna, el informante te dará trabajo!
+
+@0x279bf0
+>Tetis
+…Si vuelves a sitios completados, sabrás más.
+¿Por qué no vuelves a East End?
+
+@0x279ca6
+>Tetis
+…Por cierto, <NAME>…
+¡Con información nueva, se abren sitios nuevos!
+¡Los lugares que brillan en el mapa son accesibles!
+¡Para saber de un lugar, elige "Información"!
+¡Te contaré todo lo que sepa!
+
+@0x280f1b
+La brisa marina. Macbeth me envió a la Cala de Cristal.
+Saber qué buscaban y robarlo antes…
+Fácil. Soy cazarrecompensas: si pagan, lo hago.
+Así he vivido siempre.
+
+@0x281065
+La chica que llegó a la orilla
+
+@0x281079
+>{ff28}
+Oye, <NAME>, ¿qué crees que busca la Federación?
+
+@0x2810c9
+>{ff1f}
+Quién sabe.
+
+@0x2810db
+>Colts
+La verdad es que intriga…
+
+@0x281107
+>Hammer
+¿Se les habrá caído la cartera?
+
+@0x28113b
+>{ff28}
+¡Qué va a ser eso!
+
+@0x28115f
+>Deton.
+Fácil: pillamos a uno de la Federación y le preguntamos.
+Y de paso, señor <NAME>, veremos de lo que eres capaz.
+
+@0x2811f1
+>{ff28}
+¡Los encontré, <NAME>! ¡Allí hay soldados federales!
+
+@0x281235
+>Sargto
+¡Qué rápidos! ¡Digno de la Orden de Rheinmetal!
+
+@0x2812a9
+>{ff28}
+¡No, somos cazarrecompensas!
+
+@0x2812d5
+>Deton.
+¡Pues yo soy un caballero hecho y derecho!
+
+@0x28130b
+>Sargto
+¡Moriréis ante mis perros de guerra!
+
+@0x281389
+>Deton.
+¡Qué rápido! ¡Ni lo he visto!
+¡¿Esa es la fuerza del Maestro de la Espada?!
+
+@0x281449
+>Deton.
+…¡Tsk! ¡Yo también soy caballero de Rheinmetal!
+
+@0x2814a5
+>{ff28}
+¡Qué bueno eres, <NAME>! ¡Acabaste en solo {ff2b} min {ff2c} s!
+¿Eh…? ¡¿Mira allí?! ¡En la orilla! ¡Hay alguien tirado!
+
+@0x281539
+>{ff28}
+Es… una niña. Tendrá once o doce años…
+Oye, ¿me oyes?
+
+@0x281591
+>Colts
+Aún es pequeña… Por su ropa, parece extranjera…
+
+@0x2815ed
+>Hammer
+No contesta…
+
+@0x281613
+>Deton.
+A saber si está viva o muerta…
+
+@0x281647
+>{ff31}
+…Mm… mmm…
+
+@0x28166d
+>{ff28}
+¡Parece que vuelve en sí!
+
+@0x28168d
+>{ff31}
+¿D-dónde estoy…? ¿En la Federación? ¿O…?
+
+@0x2816cd
+>{ff1f}
+En el Reino de Rheinmetal. ¿Puedes ponerte en pie…?
+
+@0x281707
+>{ff31}
+Me has manchado la ropa. Y hueles a sangre.
+
+@0x28177d
+>{ff28}
+¡Qué forma de hablar a quien te salvó!
+
+@0x2817b3
+>{ff1f}
+Da igual. Ya llevo el olor a sangre pegado.
+
+@0x281805
+>{ff31}
+Te pagaré. Llévame a la ciudad.
+¿Entendido?
+
+@0x28187d
+>Colts
+Vaya, vaya, menuda niña…
+
+@0x2818b1
+>{ff28}
+¿La Federación buscaba a esta descarada?
+
+@0x2818f9
+>{ff1f}
+Eso parece.
+
+@0x281919
+>{ff31}
+¿Descarada…? Hablas mucho para ser un bicho.
+
+@0x281983
+>{ff28}
+¡¿B-b-bicho?!
+
+@0x2819af
+>Deton.
+¡Increíble! ¿Para qué buscaban a una niña así?
+
+@0x2819ff
+>{ff1f}
+Es trabajo. Te llevaré. ¿Cómo te llamas?
+
+@0x281a49
+>{ff31}
+Como quieras. "Eh", "oye", "niña"…
+
+@0x281abb
+>{ff31}
+Bueno… pues, como me llaman todos… llámame {ff31}.
+
+@0x281b13
+>{ff1f}
+Los nombres son eso. Vamos, {ff31}.
+
+@0x281b6d
+La chica dijo llamarse {ff31}.
+¿Por qué la Federación buscaba a una niña así…?
+Daba igual. Al entregarla a Macbeth, se acabó.
+Y luego, como siempre, a beber y a dormir…
+
+@0x281cab
+>Abuelo
+¡¿Uaah?! ¡¿Secuestrar a una niña?! Qué miedo…
+
+@0x281d21
+>{ff28}
+Abuelo, la Federación ya se ha ido.
+
+@0x281d59
+>Abuelo
+Oh, ¿de verdad? Qué miedo, qué miedo…
+
+@0x281da7
+>Abuelo
+La Federación hasta aquí… Qué miedo, qué miedo…
+
+@0x281e09
+>Moza
+Para ganar, usa bien magia y técnicas.
+Cura con hierbas y guarda la magia para urgencias.
+…Eso decía siempre mi padre.
+
+@0x281f09
+>{ff28}
+¡<NAME>, el ejército federal!
+
+@0x281f2f
+>Hammer
+¡Lo que busca la Federación es esta niña!
+
+@0x281f89
+>Colts
+¡Perseguir a una niña! ¡Pervertidos!
+
+@0x281fe9
+>Deton.
+¿Una unidad de persecución federal, eh?
+
+@0x282019
+>{ff1f}
+Con un lastre, mejor no luchar. Abriremos paso.
+
+@0x28206d
+>{ff31}
+¿Cómo dices? ¿Un lastre…?
+
+@0x2820af
+>{ff1f}
+¿Entonces usarás una espada?
+
+@0x2820cd
+>{ff31}
+Ni hablar, pesa.
+
+@0x2820f3
+>{ff1f}
+Pues estate quietecita.
+
+@0x282119
+>Tropa
+Entréganos a esa niña.
+
+@0x28215b
+>{ff1f}
+¿Y si me niego?
+
+@0x28217f
+>Tropa
+Te mataremos.
+
+@0x282199
+>{ff1f}
+Lo suponía.
+
+@0x2821ad
+>{ff28}
+¡Al este, <NAME>! ¡Cruza el bosque y el puente!
+No conocen este bosque. ¡Al este no nos seguirán!
+
+@0x282269
+>{ff1f}
+Sí, parece lo mejor.
+¡Yo abro paso! ¡De un tirón hasta el extremo este!
+
+@0x2822d3
+Operación: romper el cerco
+
+@0x2822e5
+>{ff28}
+¡Al este, <NAME>! ¡Escapa al otro lado del bosque!
+
+@0x282327
+>{ff28}
+¡Lo logramos, <NAME>!
+Esto es un laberinto. Ya no podrán seguirnos.
+
+@0x2823a5
+>{ff1f}
+Así podremos escapar.
+
+@0x2823cd
+El Bosque del Lobo, donde aullaban lobos…
+Hoy corren por él lobos de dos patas con espada.
+
+@0x28248d
+>{ff1f}
+La capital. Solo falta entregarte a Macbeth.
+
+@0x2824ef
+>{ff28}
+Macbeth fue al frente. Aún no ha vuelto.
+
+@0x28255b
+>{ff31}
+Pues mejor. Eres cazarrecompensas, ¿no?
+
+@0x28259f
+>{ff28}
+¡Cazarrecompensas, sí!
+
+@0x2825c1
+>{ff31}
+Me da igual. Llévame al puerto de Cherbourg.
+
+@0x282623
+>{ff28}
+¿Cherbourg? ¡¿Al otro lado del mar?!
+Fuera de Rheinmetal todo es federal. Cherbourg…
+
+@0x2826d1
+>Colts
+Estará peor que este reino…
+
+@0x28271f
+>{ff31}
+¿Te callas? Le encargo un trabajo a <NAME>.
+Allí, mis compañeros te darán 1000G.
+
+@0x2827fb
+>{ff1f}
+Dime una cosa: ¿por qué te persigue la Federación?
+
+@0x28283b
+>{ff31}
+Da igual. ¿Aceptas o no? Así de simple.
+
+@0x2828b3
+>{ff28}
+¡No, <NAME>! ¡Macbeth quería a esta niña!
+
+@0x282921
+>{ff1f}
+…Me pidió saber qué buscaba la Federación.
+Conseguirlo era secundario.
+
+@0x2829a7
+>{ff28}
+Bueno, eso es verdad, pero…
+
+@0x2829cb
+>Deton.
+Oye, <NAME>, ¿te olvidas de que estoy aquí?
+
+@0x282a21
+>{ff1f}
+¿Se lo vas a contar a Macbeth?
+
+@0x282a47
+>Deton.
+…Uh, bueno…
+Total, la trajiste tú. Te la dejo a ti.
+
+@0x282ad1
+>{ff1f}
+Gracias.
+
+@0x282ae5
+>{ff31}
+¿Y bien, <NAME>? ¿Aceptas el encargo?
+
+@0x282b2b
+>{ff31}
+Pues trato hecho. Cuento contigo.
+
+@0x282b73
+>{ff1f}
+Te aviso…
+Acepto por capricho. Y por capricho lo dejo.
+
+@0x282beb
+>{ff31}
+Sí, me parece bien.

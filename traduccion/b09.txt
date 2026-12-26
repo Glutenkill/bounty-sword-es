@@ -1,0 +1,650 @@
+@0x282c17
+>{ff28}
+¡E-espera, <NAME>! ¡No sabemos qué pasará!
+
+@0x282c83
+>{ff1f}
+Un capricho. Además, aquí no habrá trabajo.
+
+@0x282ce5
+>Hammer
+Seguramente. Todos piensan en huir.
+Nadie contratará a un cazarrecompensas.
+
+@0x282d91
+>{ff28}
+Vale… Pero la Federación no se rendirá.
+¿Y si nos preparamos en la ciudad?
+¡No sabemos qué puede pasar!
+
+@0x282e69
+>{ff1f}
+Sí, hagámoslo.
+
+@0x282e87
+>{ff31}
+¡Qué frío! ¡Una pobre niña pidiendo ayuda!
+¡Contrataré en la taberna a alguien mejor!
+¡Hmph! ¡Adiós, cobarde!
+
+@0x282f87
+>{ff28}
+<NAME>, ahí está {ff31}.
+
+@0x282fab
+>{ff31}
+Vaya, ¿qué pasa? Cazarrecompensas cobarde.
+
+@0x282ff1
+>{ff1f}
+¿Has encontrado a alguien que te escolte, señorita?
+
+@0x283037
+>{ff31}
+No. Todos temen a la Federación.
+Me fastidia, pero te lo vuelvo a encargar.
+Llévame a salvo al puerto de Cherbourg.
+
+@0x2830ff
+>{ff31}
+¡Bien! ¡Si no quieres nada, largo!
+
+@0x28314b
+>{ff1f}
+Vaya, vaya… Y yo que solo venía a beber…
+
+@0x28318f
+Quizá fue solo un pequeño capricho.
+En todo caso, acepté el encargo de {ff31}.
+No imaginaba que sería el segundo giro de mi vida.
+El primero me sorprendió hace diez años.
+Y el segundo empezó de repente aquella noche…
+
+@0x2832ff
+Combate fantasma en las calles
+
+@0x283315
+>{ff28}
+¡<NAME>! ¡Despierta! ¡El enemigo está aquí!
+
+@0x28335b
+>{ff1f}
+Ya. Con tanta sed de sangre, no hay quien duerma.
+
+@0x2833b7
+>Colts
+¡¿En la capital?! ¿Qué hacen la Orden y el ejército?
+
+@0x283423
+>Hammer
+Será la unidad sombra federal. Asesinos.
+
+@0x283497
+>Deton.
+¡¿El ejército federal ya llega a la capital?!
+
+@0x28350d
+>{ff28}
+¿Qué hacemos, <NAME>?
+
+@0x283533
+>{ff1f}
+Si te cae una chispa encima, hay que sacudírsela.
+
+@0x28356d
+>{ff28}
+¡Así me gusta!
+
+@0x28358b
+>Tropa
+¿P-por qué… abandonar… su país…? Prin… ce… sa…
+¡Ugh… guah!
+
+@0x283609
+>{ff28}
+¿Princesa? ¿Qué princesa?
+
+@0x28362d
+>{ff1f}
+…Quién sabe…
+
+@0x283647
+…Oigo un chirrido. El de un engranaje.
+Los engranajes del destino empezaron a fallar.
+Ya no hay vuelta atrás. En el destino no la hay.
+
+@0x28372b
+>{ff28}
+Cherbourg está al otro lado del mar. En barco.
+Del puerto de Rheinmetal, al sur, salía uno…
+Pero con la Federación cerca, ¿zarpará?
+
+@0x28380f
+>{ff1f}
+Vamos al puerto. No iremos nadando…
+
+@0x283865
+>{ff31}
+Yo ya estoy harta de nadar…
+
+@0x28389b
+>{ff28}
+¡Pues al puerto del sur!
+
+@0x2838bb
+Con un mal presentimiento, fuimos al puerto…
+
+@0x28391b
+El enemigo invisible
+
+@0x283929
+>{ff28}
+¡Lo sabía, <NAME>! ¡Enemigos en el puerto!
+
+@0x28396b
+>Colts
+Usaron la lluvia para colarse, ¿eh?
+
+@0x2839d1
+>{ff1f}
+…El enemigo conoce nuestros movimientos.
+
+@0x283a0f
+>Hammer
+Saben adónde va la señoritinga.
+
+@0x283a5d
+>{ff31}
+No me llames señoritinga, vieja.
+
+@0x283a91
+>Hammer
+Vale, mocosa.
+
+@0x283abd
+>{ff28}
+¡En la ciudad estaremos a salvo! ¡Rápido!
+¡La entrada está arriba! ¡Si cruzamos…!
+
+@0x283b61
+>{ff1f}
+A toda prisa. Cuidado con los arqueros.
+
+@0x283b99
+>Colts
+¡Tsk! ¡Cómo campan en país ajeno!
+
+@0x283c01
+>Hammer
+…¿Quién es esta señoritinga? ¿Tan importante es?
+
+@0x283c57
+>{ff1f}
+¡No os paréis! ¡Seréis un blanco fácil!
+
+@0x283c8d
+>Deton.
+…¡Maldita sea! ¡Morir por una cría no compensa nada!
+
+@0x283cf7
+>{ff1f}
+¡Si tienes tiempo de hablar, corre! ¡Detonics!
+
+@0x283d3d
+>Novato
+…¡¿Imposible?! ¡¿Aniquilada la unidad aérea?!
+
+@0x283da3
+>{ff1f}
+Bien, entremos en la ciudad.
+
+@0x283dc3
+>Novato
+¡Es peligroso! ¡Mi unidad se retira!
+¡Avisa a los marines! ¡Que vayan a por el barco!
+
+@0x283e5d
+Era la unidad aérea: tiradores del cielo…
+Pero esta vez las presas fueron ellos.
+Cazador y presa pueden cambiar. A mí también…
+¿Mis cadáveres son mi futuro? El mañana es oscuro.
+
+@0x283fcd
+>Deton.
+Lo siento, <NAME>. Soy caballero de este reino…
+Lo entiendes. Cada espada cuenta…
+
+@0x28408f
+>{ff1f}
+Ya veo, qué se le va a hacer.
+
+@0x2840af
+>Deton.
+Perdóname. Se lo explicaré a Macbeth.
+Y, <NAME>… Ya sé que esos rumores eran mentira.
+
+@0x28418f
+>{ff1f}
+…
+
+@0x28419f
+>Deton.
+¡Adiós, <NAME>! ¡Dejo aquí el equipo que me compraste!
+
+@0x284211
+>{ff28}
+¡Hay barco a Cherbourg! ¡No tocan los civiles!
+
+@0x284281
+>{ff31}
+Menos mal…
+
+@0x2842a3
+>Soplón
+…¡Anda, anda! ¡¿Si es el señor <NAME>?! ¡Cuánto tiempo!
+
+@0x284313
+>{ff1f}
+¿Tú no huyes?
+
+@0x284339
+>Soplón
+…¡Qué va! ¿Y adónde quiere que huya, señor <NAME>?
+
+@0x2843ad
+>Soplón
+Rheinmetal es una isla. ¡Da igual adónde huyas!
+
+@0x28440f
+>Soplón
+¡Dicen que ahora negociarán con la Federación!
+
+@0x284473
+>Merca.
+Sí, bienvenidos.
+
+@0x28449f
+>{ff28}
+¡Ah, <NAME>! ¡Mira, mira! ¡Venden un objeto increíble!
+¡Dice que es ○○○○!
+
+@0x28450f
+>{ff1f}
+¿Cuánto cuesta esto?
+
+@0x28452f
+>Merca.
+¡Buen ojo! Es del antiguo reino. Gran antigüedad.
+Veamos… ¿100000G?
+
+@0x2845e5
+>Merca.
+¡¿Lo compra?! ¡Gracias! ¡Qué espléndido!
+
+@0x28465f
+>Merca.
+Ya me lo imaginaba. Si le apetece, vuelva otro día.
+
+@0x2846ab
+>Merca.
+¡No le llega, señor!
+¿Y este otro? También del antiguo reino.
+Con rebaja… ¿qué tal 5000G?
+
+@0x28477d
+Hallamos barco. Los mercaderes son tenaces.
+La Federación también necesita comercio…
+Pero quien se le opone muere. Así se vive aquí.
+Y así zarpamos con {ff31}…
+
+@0x2848e7
+El rey demonio del cielo
+
+@0x2848f7
+>{ff28}
+¡Enemigos, <NAME>! ¡Han salido del mar!
+
+@0x284935
+>{ff1f}
+Los marines de la Federación.
+
+@0x284953
+>Colts
+¡¿Los marines federales?! Asesinos profesionales.
+Hundieron la flota del reino sin que se enterara…
+
+@0x2849f7
+>Naval
+…Buen brazo. Más que la flota real.
+¡Pero la princesa no se va! ¡Ven, mi Hiomaru!
+
+@0x284acb
+>{ff31}
+¡Ese monstruo atacó mi barco!
+
+@0x284b19
+>Hammer
+…¡¿Un roc?! ¡En el barco no hay dónde ir!
+
+@0x284b87
+>{ff1f}
+Desde luego es un problema.
+
+@0x284ba9
+>Naval
+Princesa… su padre… está… preocupado… Vuelva… por favor…
+
+@0x284c15
+>{ff31}
+¡Que no! ¡Venceré a mi padre con mis manos!
+
+@0x284c89
+>Naval
+Qué… triste… Una hija… contra… su padre…
+
+@0x284cf5
+>{ff31}
+¿Y quién me ha obligado?
+
+@0x284d1f
+>Naval
+P-pero… ya… …Ugh… guh… ¡ah!
+
+@0x284d6b
+>{ff31}
+…………
+
+@0x284d89
+>{ff1f}
+Bueno…
+Es hora de que me cuentes por qué huiste…
+Princesa {ff31}.
+
+@0x284df7
+>{ff28}
+…¡L-lo sabía! ¡¿{ff31} es una princesa de la Federación?!
+¡¿Pero por qué, por qué?!
+
+@0x284e53
+>Colts
+Ya veo, así que era eso…
+
+@0x284e85
+>{ff31}
+Elisio quiere despertar a un dios y reinar.
+Lo habréis oído, ¿no?
+
+@0x284f19
+>{ff1f}
+Sí, como dicen los rumores.
+Por eso Ordoba se expandió tan de repente.
+Superarmas de la era de los dioses…
+Un reino pequeño, condenado a desaparecer…
+
+@0x28505b
+>{ff28}
+¿Elisio desenterró ruinas antiguas en Ordoba?
+
+@0x2850c3
+>Hammer
+Lo oí cuando era monja.
+Armas de los dioses, de antes del hombre…
+
+@0x285161
+>{ff31}
+Ordoba fue próspera; luego, olvidada.
+Con las ruinas, el emperador se volvió ambicioso…
+Quiere que Ordoba vuelva a la cima del mundo.
+Jeje… Da risa, ¿verdad? Una ambición absurda.
+Elisio, el Sagrado Emperador…
+
+@0x28530b
+>{ff1f}
+Y tú eres su hija.
+
+@0x285335
+>{ff31}
+Sí. Soy hija de la octava esposa del emperador…
+Mi verdadero nombre es… Ofelia Res Elisio.
+
+@0x2853c9
+>{ff1f}
+…Vaya, vaya. Menudo trabajo he ido a aceptar.
+
+@0x285411
+Y el barco puso rumbo a Cherbourg.
+Allí la esperaban los rebeldes.
+Soldados federales que se alzaron contra él.
+Iba a reunirse con ellos; su barco se hundió…
+¿Dónde fallaron los engranajes del destino?
+
+@0x2855a1
+>{ff31}
+<NAME>, vamos a la taberna.
+
+@0x2855d3
+>{ff1f}
+¿No eres un poco joven para beber?
+
+@0x285619
+>{ff31}
+…¡Tonto! Allí me esperan los rebeldes.
+
+@0x285665
+>Colts
+Bueno, con esto ya hemos cumplido, ¿no?
+
+@0x2856b5
+>Hammer
+Ya va siendo hora de tomarse un buen descanso…
+
+@0x2856ff
+>{ff28}
+¿No parece haber nadie así?
+
+@0x28572b
+>{ff31}
+Qué raro. Debía reunirme aquí con los rebeldes.
+
+@0x285781
+>{ff1f}
+…Vamos a ver al informante.
+
+@0x2857a7
+>Soplón
+¡Vaya sorpresa! ¡El Caballero Sagrado Invicto!
+
+@0x2857f9
+>{ff1f}
+Sin rollos. ¿Dónde están los rebeldes?
+
+@0x28585f
+>Soplón
+¡Ja! ¡Eso lo sabe cualquier niño!
+¡Resisten acorralados en la Tierra Helada!
+
+@0x285917
+>{ff1f}
+La Tierra Helada… Al pie de los Montes Rifeos.
+
+@0x285953
+>Soplón
+¡Exacto! En la fortaleza silka de la Tierra Helada.
+
+@0x2859bd
+>{ff28}
+Los silka… Exterminados hace dos siglos.
+
+@0x285a03
+>Soplón
+Allí hasta el cielo se hiela. Pronto caerán.
+
+@0x285a75
+>{ff31}
+¡<NAME>! ¡Escóltame hasta la Tierra Helada!
+
+@0x285acd
+>{ff1f}
+No fue lo acordado. Era hasta Cherbourg.
+
+@0x285b15
+>{ff31}
+¡Pues hasta los rebeldes! ¿Qué? Así vale, ¿no?
+
+@0x285b85
+>{ff1f}
+Oye, oye…
+
+@0x285b9d
+>{ff31}
+¿Y bien? ¿Me llevarás?
+
+@0x285bd1
+>{ff1f}
+La Tierra Helada… Una chica sola no llegaría.
+Esto es federal y hay monstruos. Vamos…
+
+@0x285c8d
+>Colts
+Si <NAME> lo dice, te acompañaremos.
+
+@0x285d07
+>Hammer
+Qué remedio… El descanso tendrá que esperar.
+
+@0x285d57
+>{ff31}
+Es lo normal, cazarrecompensas. ¡Es tu trabajo!
+Pero…
+
+@0x285dc3
+>{ff1f}
+¿Has dicho algo?
+
+@0x285ddd
+>{ff31}
+Nada. ¡Venga, vamos!
+
+@0x285e13
+>{ff1f}
+…Me niego. Los tiene rodeados la Federación.
+No soy tan idiota como para suicidarme.
+
+@0x285eb3
+>{ff31}
+¡Te lo ordeno! ¡Ve!
+
+@0x285ee1
+>{ff1f}
+Lo siento, princesa. Por capricho, lo dejo.
+
+@0x285f37
+>{ff28}
+…Pero… <NAME>…
+
+@0x285f5f
+>{ff1f}
+Adiós. El pago, a cuenta de la Federación.
+
+@0x285f9f
+>{ff28}
+<NAME>, no parece haber información nueva.
+
+@0x285fdd
+>{ff28}
+¡<NAME>! ¡Ahí está {ff31}!
+Pobrecilla, busca un escolta…
+Oye, ¿y si la llevamos?
+
+@0x286087
+>{ff1f}
+…Oye, ¿no decías que esa niña te caía mal?
+
+@0x2860d3
+>{ff28}
+¡Eso qué más da! ¡Voy a llamar a {ff31}!
+
+@0x28611f
+>{ff31}
+¡Desde luego, qué caprichoso eres como cazarrecompensas!
+Pero…
+
+@0x286193
+>{ff31}
+Nada. ¡Si nos entretenemos, será demasiado tarde!
+
+@0x2861eb
+>{ff28}
+¡Venga ya, <NAME>!
+
+@0x286213
+>Soplón
+¿Señor <NAME>? No tengo noticias.
+
+@0x286283
+>Soplón
+Pronto esto será base federal…
+Y aquí nadie saldrá bien parado…
+
+@0x286333
+>Soplón
+En Romulus mataron a todos como escarmiento.
+Mañana nos puede tocar a nosotros…
+
+@0x2863bd
+No es que me diera pena la niña.
+Pero quiero terminar bien lo que acepto.
+Solo eso…
+
+@0x286467
+Quizá otro capricho. Fui al Bosque de Arden.
+
+@0x2864b3
+El Caballero Sagrado Invicto
+
+@0x2864c5
+>{ff28}
+¡El enemigo, <NAME>! ¡Y son muchísimos!
+
+@0x2864fb
+>{ff1f}
+Nos topamos con una unidad federal…
+
+@0x28653f
+>Colts
+Son más de los que hemos visto nunca.
+
+@0x286571
+>Mando
+¡Esa fuerza! ¡Esa guardia! ¡Eres…!
+¡El Invicto de la guerra de hace diez años!
+¡El Maestro de la Espada!
+
+@0x286649
+>{ff1f}
+Ese nombre lo dejé hace mucho…
+
+@0x286675
+>Mando
+Jejeje… Soy Kouhou, samurái, hoy perro federal.
+¡Maestro de la Espada! ¡Te reto a un duelo!
+
+@0x286739
+>Mando
+¡Allá voy! ¡Maestro de la Espada!
+
+@0x28677b
+>Mando
+…Qué pena. Un samurái no obliga a nadie.
+
+@0x2867d1
+>{ff31}
+¡¿Por qué no luchas?! ¡¿Y tu orgullo?!
+
+@0x28682b
+>{ff1f}
+Lo siento, pero hace mucho que dejé de ser caballero.
+
+@0x286875
+>{ff31}
+Con orgullo en el corazón, se es caballero siempre.

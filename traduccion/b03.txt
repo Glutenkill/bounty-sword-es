@@ -1,0 +1,489 @@
+@0x214e14
+>Tropa
+¡Ingenuo! ¡Así no vencerás a la Federación!
+Pero… gracias… …Lo siento…
+
+@0x214eb4
+>{ff1f}
+No tengo ganas de matarte.
+
+@0x214ed2
+>Tropa
+¡Largo! ¡Soy federal! ¡Defenderé esto yo solo!
+…Tened cuidado, malditos rebeldes.
+
+@0x214f7e
+Sin rumbo, llegamos a una islita del mar del oeste.
+Se llega a pie por los bajíos. Aquí no hay federales.
+
+@0x215038
+La isla olvidada
+
+@0x21504a
+>{ff28}
+¿Anda, una casa? Hasta en esta isla vive gente.
+Vamos a ver. Quizá consigamos información.
+
+@0x215aa4
+>Jefe
+La Federación se llevó a los jóvenes de la isla…
+Al que se niega, lo matan… También aquí.
+
+@0x215b8e
+>Jefe
+Aún oigo a los jóvenes celebrar la pesca…
+
+@0x215bf6
+>Vieja
+Desde esta isla escucho las noticias que trae el mar.
+¿Qué quieres saber?
+!El muro oscuro
+!Sur del continente
+!El arma definitiva
+!{ff14}3{ff00}
+
+@0x215ccc
+>Vieja
+Hablas de la barrera de la capital federal…
+Ese muro negro resiste espadas y magia antiguas.
+Solo lo rompe la espada que dieron los dioses.
+
+@0x215dde
+…Sí, se parece mucho a esa espada que llevas.
+
+@0x215e30
+>Vieja
+Muy al sur está la Península Maldita.
+Hace eras, antes incluso que Ordoba…
+allí floreció una civilización poderosísima.
+Como la Federación, usó armas divinas sin saber…
+Y desapareció en una noche. Solo quedan ruinas.
+
+@0x216008
+>Vieja
+¿Titanes? Una pizca del poder de los dioses oscuros.
+Juguetes que imitan la verdadera arma definitiva…
+El arma: los dioses oscuros unidos en un dios.
+Un demonio que arrasa todo sin dejar rastro…
+
+@0x21618a
+>Abuelo
+Mataron a mi hijo por negarse. Vengadlo.
+Es un arma de mis antepasados. Usadla bien…
+
+@0x216264
+>Abuelo
+…………
+
+@0x216282
+>{ff28}
+¡¿<NAME>…?! ¿Este abuelo…?
+
+@0x2162b8
+>{ff1f}
+Sí, dejémoslo tranquilo. Vengaré a su hijo.
+
+@0x2162fa
+Llegamos a la Fortaleza de la Desesperación.
+Aquí la gente llora su impotencia y desespera.
+
+@0x2163b6
+Los disparos no cesan
+
+@0x2163cc
+>{ff28}
+¡<NAME>! ¡Ataque pesado federal con un titán!
+
+@0x216428
+>Roger
+¡Maldición! ¡¿Otro titán?!
+
+@0x216456
+>Atenea
+¿Francotiradores…? Si nos descuidamos, nos acribillarán.
+
+@0x2164a6
+>Robun
+Es un titán de artillería. Dispersaos.
+Juntos seremos un blanco fácil.
+
+@0x216542
+>Tsuki
+Jejeje… Buen sitio, buenos rivales. Qué divertido.
+
+@0x2165a6
+>{ff1f}
+¡Cuidado con los francotiradores!
+
+@0x2165f4
+>Franco
+Necios… Mis tiradores os dejarán clavados.
+¡Y tenemos al Titán 3, de artillería pesada!
+En Romulus, la hermana de un as me disparó.
+Casi me da. ¡Dadme la misma emoción!
+
+@0x21678e
+>Steyr
+…¡¿Qué?! ¡Es… el asesino de mi hermana Rossi!
+¡Por fin te encuentro!
+¡Qué alegría! ¡Te voy a llenar de agujeros!
+
+@0x216876
+>{ff1f}
+Cálmate, Steyr.
+
+@0x216896
+>Steyr
+¡Déjamelo, <NAME>! ¡Por mi hermana, moriría!
+
+@0x21690a
+>{ff28}
+¡¿Ese tipo mató a la hermana de Steyr…?!
+
+@0x21694e
+>{ff1f}
+…Eso parece. Quería que esto lo hiciera Steyr.
+
+@0x21698e
+>Franco
+¡¿Ugh… guoooh?!
+…¡¿Im… posible?! ¡Cazado… por mi presa…!
+
+@0x216a10
+>{ff28}
+Steyr… Has vengado a tu hermana.
+
+@0x216a4c
+>Steyr
+…Con esto termina mi viaje.
+…Siento la espera.
+
+@0x216a9a
+>Franco
+¡¿Tú?! ¡Maldito! ¡No caeré! ¡Jamás caeré!
+
+@0x216af4
+>Steyr
+¡Desaparece de este mundo!
+
+@0x216b20
+>Franco
+¡¿Imposible?! ¡¿Muerto el mejor tirador?!
+Cazado… por mi presa…
+
+@0x216bca
+>Steyr
+…Se acabó, Rossi.
+
+@0x216bf6
+>{ff28}
+Has vengado a tu hermana, Steyr.
+
+@0x216c2e
+>Steyr
+Pero mi hermana no volverá…
+
+@0x216c5c
+>{ff28}
+¡Titán destruido, <NAME>! ¡Ya van {ff2b}!
+
+@0x216c9c
+>{ff28}
+¡Lo conseguimos, <NAME>!
+
+@0x216cc2
+La Fortaleza de la Desesperación, donde se llora…
+Pero ahora ni siquiera podemos llorar.
+Mientras quede una chispa, los disparos no cesarán.
+
+@0x216dba
+>Ryubi
+…¡¿Hm?!
+…¡¿Tú eres Steyr?! ¡¿Steyr el Relámpago?!
+
+@0x216e24
+>Steyr
+¡Tú eres Ryubi! ¡Ryubi el Tajo!
+¡Creí que habías muerto en Romulus!
+
+@0x216eb8
+>Ryubi
+¡Ríete de mí, que sobreviví deshonrado!
+Quiero vengarme, pero no llego a la capital…
+Una barrera me corta el paso. Aquí lloraba…
+
+@0x216fb6
+>Steyr
+¡Tonterías! ¡Ven con nosotros!
+Somos rebeldes. Este es nuestro líder, <NAME>.
+
+@0x21705a
+>Ryubi
+…Así que tú eres el famoso Maestro de la Espada…
+
+@0x2170be
+>{ff1f}
+Eso es pasado. Miramos al futuro. ¿Luchamos juntos?
+
+@0x21711e
+>Ryubi
+Entendido…
+Viviré con esta vergüenza para vengar a los míos.
+Me llamo Ryubi el Tajo.
+
+@0x2171b8
+>Ryubi
+¡¿Sois del ejército federal?!
+
+@0x2171e8
+>{ff1f}
+…No. ¿Y tú?
+
+@0x217208
+>Ryubi
+Yo tampoco.
+
+@0x217228
+>{ff1f}
+¿Qué haces en un sitio como este?
+
+@0x217252
+>Ryubi
+Destruyeron mi patria.
+Quiero vengarme, pero no llego a la capital…
+Una barrera me corta el paso. Aquí lloraba…
+
+@0x217340
+>{ff1f}
+¿Por qué no vienes con nosotros?
+
+@0x217368
+>Ryubi
+No, gracias. Buscaré solo mi propio camino…
+
+@0x2173b8
+>{ff1f}
+Ya veo… Pero no mueras en vano.
+
+@0x2173ec
+>Ryubi
+Ni tú.
+
+@0x21740c
+Al sur de la fortaleza casi no vive nadie.
+Páramos, aire viciado y la élite federal…
+No hay descanso. Esto es territorio federal.
+
+@0x2174f8
+Bloodshield
+
+@0x21750e
+>{ff28}
+¡<NAME>, el enemigo!
+
+@0x21752e
+>{ff1f}
+¿Aquí también…?
+
+@0x21754e
+>Atenea
+Este enemigo no es como los anteriores.
+
+@0x217596
+>Ryubi
+Sed de sangre… como una espada desenvainada…
+
+@0x2175da
+>Fausto
+El enemigo conoce bien nuestros movimientos.
+
+@0x217636
+>Mirand
+Reconozco esa unidad.
+Escudos teñidos de sangre enemiga: ¡Bloodshield!
+
+@0x2176d2
+>Tsuki
+Jejeje… ¡Sangre! ¡Sus armaduras huelen a sangre!
+
+@0x21772e
+>Leopar
+…¡Mala suerte, rebeldes! Aquí acabaréis.
+¡Somos los escudos carmesí de la Federación!
+¡Por Bloodshield!
+
+@0x217806
+>Roger
+¡Famosos por crueles! ¡Vendieron su alma!
+
+@0x217866
+>{ff1f}
+Pues teñid ahora los escudos con vuestra sangre…
+¡Vamos!
+
+@0x2178c0
+>Leopar
+…¡Morralla! ¡¿Por qué os oponéis a la Federación?!
+
+@0x217924
+>Roger
+¡Con <NAME> vimos sufrir a mucha gente!
+¡No más egoísmo de un país!
+¡El país existe por la gente, no al revés!
+
+@0x217a16
+>Leopar
+¡Ingenuo mocoso! ¡Sin país, la gente no puede vivir!
+
+@0x217a6e
+>Mirand
+¡Luchamos por los compañeros y por nosotros!
+¡Y eso traerá la felicidad a todo el mundo!
+
+@0x217b22
+>Leopar
+¡Bah! ¿Sabes cómo se llama eso? ¡Autocomplacencia!
+
+@0x217b8e
+>{ff1f}
+…Ahora lo veo. Solo hay una cosa segura.
+La gente no nace del país: el país nace de ella.
+¡El país existe por la gente! ¡No al revés!
+
+@0x217c3a
+>Leopar
+…¡Tonterías! ¡El país es absoluto, necios!
+
+@0x217c9e
+>Leopar
+¡Ugh… oooh…! ¡Gloria a la Sagrada Federación!
+
+@0x217cfe
+>{ff28}
+¡Bloodshield ha sido aniquilada, <NAME>!
+
+@0x217d3c
+Toda guerra tiene motivo: país, pueblo, libertad…
+Pero al soldado esas causas le dan igual…
+Solo quiere proteger a los suyos. Solo eso.
+Y algo tan pequeño da fuerza a la gente…
+
+@0x217e8e
+>Abuelo
+Desde aquí se va a la pequeña isla de Accra.
+
+@0x217ef6
+>Abuelo
+Accra no tiene nada; por eso es libre.
+
+@0x217f5a
+>Patrón
+¡Desde aquí zarpa el barco a Accra, al este!
+¿Qué, subís?
+
+@0x217fe4
+>Patrón
+¡Hacía tiempo sin clientes! ¡Allá vamos!
+
+@0x21803a
+>Patrón
+Ya me lo temía… Avisadme si queréis ir.
+
+@0x2180a0
+Bajamos al sur. Aquí hubo un gran reino antiguo.
+Despertó un arma antigua y cayó en una noche…
+Ahora es tierra devastada, nido de monstruos.
+
+@0x2181aa
+Seguimos al sur: tierra devastada y monstruos.
+
+@0x21820a
+El rugido de las bestias
+
+@0x21821c
+>{ff28}
+Hasta donde alcanza la vista, todo son pantanos.
+
+@0x218242
+>Robun
+Según los escritos, toda Europea nació aquí.
+Ese reino floreció hace miles de años…
+Más antiguo aún que Ordoba. Un reino de leyenda…
+
+@0x21835a
+>Tsuki
+Lo oigo… ¡Monstruos sedientos de sangre!
+
+@0x2183aa
+>Mirand
+¡Cuidado! ¡Hay monstruos por todas partes!
+
+@0x2183f2
+>Ryubi
+Hmm, los monstruos están a punto de saltar…
+
+@0x218440
+>Atenea
+Y bien, ¿qué hacemos?
+
+@0x218468
+>{ff1f}
+¡Seguimos adelante, pase lo que pase!
+
+@0x218488
+>Ánima
+No sigáis… a partir de aquí… …¡No… debéis… seguir!
+
+@0x2184d8
+>{ff28}
+…¿Ha desaparecido?
+¿Qué ha sido eso?
+
+@0x218510
+>{ff1f}
+Quién sabe…
+
+@0x218526
+El espectro dijo "no sigáis" y se esfumó.
+Pero hay que seguir, aunque nos espere el infierno.
+
+@0x218602
+Monstruos sin fin. ¿Guardianes de esta tierra?
+
+@0x24db56
+>{ff1f}
+¿Fue el vaivén del barco lo que me hizo soñar…?
+¿O habrá otra razón…?
+Soñé con aquel día inolvidable, hace diez años…
+Sí… Con aquellos días gloriosos…
+
+@0x24dc68
+=『Un sueño sin fin』
+
+@0x24dc7a
+>Daniel
+Son muchísimos… Esto se va a poner feo.
+
+@0x24dcda
+>Macbet
+¡Por Rheinmetal, no deben avanzar más!
+
+@0x24dd46
+>Daniel
+¿Podrás, <NAME>?
+
+@0x24dd76
+>{ff1f}
+Solo queda intentarlo…
+
+@0x24dd96
+>Ajax
+Por muchos que sean, los cinco no tememos nada…
+
+@0x24de02
+>Norn
+Entonces, ¿decidido?
+
+@0x24de2a
+>{ff1f}
+¡Por supuesto! ¡Por nuestro reino!

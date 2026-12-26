@@ -1,0 +1,606 @@
+@0x25c242
+>Voz
+Con su poder divino destruiré el mundo.
+…Y en el nuevo amanecer, seré un nuevo dios…
+
+@0x25c31a
+>{ff1f}
+¡Estupideces! ¡Antes destrozaré a ese monstruo!
+
+@0x25c374
+>Voz
+…¿Estupidez?
+Necio… El que dice estupideces eres tú…
+
+@0x25c3dc
+>Voz
+Cruza en un instante lo que un hombre en un año.
+Primero arrasará la capital de Rheinmetal.
+…Ven si quieres detenerlo y saber quién soy.
+Te espero en la capital de Rheinmetal…
+
+@0x25c52e
+Ahí se cortó la voz…
+Elisio rompió el sello con su sangre y murió…
+El supertitán despertó y desapareció…
+Una voz nos llama a la capital de Rheinmetal…
+Debo saber el sentido y el final de este viaje…
+Nuestra lucha ha terminado.
+Elisio ha caído y Furis mira al vacío…
+Nos esperaba una victoria amarga y dolorosa.
+Pero aun así hay que seguir viviendo…
+Sobrevivir en este mundo es otra batalla…
+Vamos. Aunque el camino esté lleno de dolor.
+
+@0x25c888
+>Tetis
+¡No, <NAME>! ¡No es momento para eso!
+¡Hay que ir cuanto antes a la capital de Rheinmetal!
+
+@0x25c912
+¿Acabará con esto el largo viaje?
+Guiado por la voz, volví a la capital de Rheinmetal.
+Aquí empezó todo, meses atrás, con {ff31}…
+Y aquí todo está a punto de acabar…
+En este campo de batalla infernal…
+
+@0x25ca50
+La verdadera batalla
+
+@0x25ca60
+>{ff28}
+¡¿La capital…?! ¡Es un montón de escombros!
+
+@0x25caa4
+>Deton.
+…¿Eres… <NAME>…?
+
+@0x25cad2
+>{ff1f}
+…¿Detonics? ¡¿Qué ha pasado aquí?!
+
+@0x25cb18
+>Deton.
+…Llegas tarde… para todo.
+
+@0x25cb4a
+>Deton.
+…Qué vergüenza… A Colts también… se lo han cargado.
+
+@0x25cb92
+>Deton.
+…Hammerli… murió… protegiendo a Colts…
+…Todo… llegó tarde…
+
+@0x25cc16
+>{ff1f}
+…¿Tarde?
+
+@0x25cc36
+>Deton.
+La Orden… el ejército… en minutos… acabados…
+…Ningún humano… puede vencer… a ese monstruo…
+Pero, <NAME>…
+Tú… quizá…
+
+@0x25cd3c
+>{ff1f}
+¡¿Esta capital… la destruyó el supertitán?!
+
+@0x25cd62
+>Macbet
+Así es, <NAME>… El poder del arma de los dioses.
+
+@0x25cdd6
+>{ff28}
+…¡¿El supertitán?!
+
+@0x25cdf0
+>{ff1f}
+…¡¿Macbeth?!
+
+@0x25ce0e
+>Macbet
+Has hecho caso a mi mensaje y has vuelto. Bien hecho…
+
+@0x25ce60
+>{ff1f}
+Así que aquella voz eras tú, Macbeth…
+
+@0x25ceb0
+>Macbet
+Era yo. ¿No es maravilloso este supertitán…?
+Usar al emperador para lograrlo mereció la pena.
+
+@0x25cf82
+>{ff1f}
+¿Qué quieres decir?
+
+@0x25cf9c
+>Macbet
+Tú eres elegido de los dioses; yo, de uno maligno…
+
+@0x25d00e
+>{ff1f}
+Elegido… de un dios maligno…
+Por eso me hiciste buscar a {ff31}, la llave del supertitán.
+
+@0x25d084
+>Macbet
+Jeje… Que huyeras con la niña no estaba previsto.
+Pero da igual… ¡Contempla su terrible poder!
+¡Con él, Rheinmetal reinará sobre el mundo!
+…¡Un nuevo Rheinmetal gobernado por mí!
+
+@0x25d218
+>{ff1f}
+Por fin lo entiendo…
+Quiénes eran los dioses y por qué se fueron…
+
+@0x25d286
+>Macbet
+…¿De qué hablas, <NAME>?
+
+@0x25d2be
+>{ff1f}
+Los dioses eran algo más listos. Nada más…
+Gente amante de la guerra, como nosotros…
+Con sus armas se mataron y se destruyeron…
+Eso de ahí es solo una reliquia.
+¡Una reliquia enterrada, como una espada oxidada!
+
+@0x25d450
+>Macbet
+¿Y lo dice el elegido de los dioses?
+¿Quien empuña la Bounty Sword de los dioses?
+
+@0x25d504
+>{ff1f}
+…¡Los dioses murieron hace mucho!
+¡Esta espada es solo un arma para acabar contigo!
+
+@0x25d590
+>Roger
+¡Los rebeldes existimos por la gente!
+
+@0x25d5e0
+>Mirand
+Nuestro dios vive en quien reza por la paz.
+
+@0x25d636
+>Fausto
+Si este es el destino, lucharemos por la libertad.
+
+@0x25d6a6
+>Steyr
+¡Destrozaré esas reliquias con mis manos!
+
+@0x25d726
+>Mauser
+"Al gran mal, los puños": ¡era para este momento!
+
+@0x25d79c
+>Atenea
+¡Si un dios manda matar, cortaré a ese dios!
+
+@0x25d804
+>Robun
+Un arma que quema su propio país no es un arma…
+
+@0x25d86e
+>Tsuki
+Jejeje… Me gustan los fuertes de corazón.
+
+@0x25d8e2
+>Ryubi
+Señor <NAME>… Nosotros también lucharemos contigo.
+
+@0x25d92a
+>Rune
+¡En este supertitán no hay esperanza alguna!
+
+@0x25d996
+>Ajax
+…Macbeth, hace diez años amabas este país.
+Ese amor te convirtió en elegido de un dios maligno.
+¡Eso lo entiendo!
+Pero quemando la ciudad, solo eres un destructor…
+
+@0x25dab6
+>Macbet
+…¿Los dioses murieron? ¡Pues yo seré un dios!
+¡Con el poder del supertitán!
+
+@0x25db4e
+>Macbet
+¡Contemplad el verdadero poder del supertitán!
+
+@0x25db7e
+>{ff28}
+¡¿El supertitán… ha cambiado de forma?!
+
+@0x25dba6
+>Macbet
+…¡Evoluciona devorando la vida de los muertos!
+…¡<NAME>, conoce la ira de los dioses!
+
+@0x25dc50
+>Macbet
+…Inútil… El poder humano no da para más…
+
+@0x25dcb4
+>Macbet
+…Necios, desapareced de la faz de la tierra…
+
+@0x25dcfe
+>Macbet
+Así destruiste al ejército federal…
+…Quien vence por la fuerza, por la fuerza cae…
+Y ese momento es ahora, <NAME>…
+
+@0x25ddd6
+>Macbet
+¿Así sobreviviste hace diez años, <NAME>?
+Me daba rabia… Ajax y tú vivíais libres…
+¡Y me quitaste a Norn, a quien yo amaba!
+
+@0x25defe
+>Macbet
+Buen ataque, <NAME>…
+Esta es la verdadera forma del supertitán.
+
+@0x25df6a
+>{ff28}
+¡<NAME>! ¡¿El supertitán…?!
+
+@0x25df92
+>Macbet
+…Tonterías, puras tonterías…
+Vuestras grandes palabras son autocomplacencia…
+La gente, el pueblo… excusas para vuestros deseos…
+Amistad, justicia, amor… Pura vanidad…
+…Superaré a los necios humanos. Seré un dios…
+
+@0x25e162
+>{ff1f}
+Te equivocas, Macbeth.
+
+@0x25e186
+>Macbet
+¿Vaya…?
+
+@0x25e1a8
+>{ff1f}
+Quizá los humanos seamos egoístas.
+Pero en este viaje, una chica me enseñó algo…
+A vivir fiel a lo que uno siente…
+Autocomplacencia… Puede que sí…
+Pero así hemos vivido.
+Hicimos amigos y rezamos por el mañana…
+No es gran cosa: no queremos más guerra.
+¡Con eso basta!
+Lucho por mí. No como elegido de los dioses.
+¡Para saldar cuentas conmigo mismo!
+¡Porque no puedo perdonarte!
+
+@0x25e4d2
+>Macbet
+¿No ves que ese egoísmo destruye el mundo…?
+Muere, Maestro de la Espada. Cae, Invicto.
+
+@0x25e586
+>Macbet
+¡Contempla el poder que quemó las civilizaciones!
+
+@0x25e5f6
+>Macbet
+…Inútil, totalmente inútil. ¿De qué sirve ese ataque?
+
+@0x25e640
+>{ff1f}
+Qué fuerte es…
+
+@0x25e65e
+>Roger
+¡Siempre desafiamos lo imposible! ¡Ganaremos!
+
+@0x25e6c6
+>Mirand
+¡Recemos a Dios! ¡A nuestro dios, el de nuestro corazón!
+
+@0x25e70c
+>Fausto
+<NAME>, al oírte lo he entendido…
+No hay destino. ¡Solo la voluntad de vivir!
+
+@0x25e7c6
+>Steyr
+¡No te rindas! ¡No pierdes hasta rendirte!
+
+@0x25e838
+>Mauser
+¡Aún no! ¡Tenemos la fuerza de todos juntos!
+
+@0x25e8ac
+>Atenea
+¡Si eso es autocomplacencia, no me importa!
+
+@0x25e914
+>Robun
+La tierra está con quien lucha como persona…
+
+@0x25e966
+>Tsuki
+Jejeje… ¡Es fortísimo! ¡Pero tú lo eres más!
+
+@0x25e9dc
+>Ryubi
+…No perderemos.
+
+@0x25ea06
+>Rune
+Lágrimas y risas. ¡No hace falta más razón!
+
+@0x25ea5a
+>Ajax
+Diez años fueron largos…
+Antes luchábamos por el país; ahora, por nosotros…
+¿Vivimos estos diez años para ganar esto…?
+…¿Verdad, <NAME>…?
+
+@0x25eb78
+>{ff28}
+¡<NAME>! ¡Aún no! ¡Aún no hemos perdido!
+
+@0x25ebba
+>{ff1f}
+Todos, prestadme vuestra fuerza un poco más.
+
+@0x25ebf8
+>{ff1f}
+…Claro, Tetis. ¡Voy a ganar!
+
+@0x25ec38
+>Macbet
+…¡¿P… por qué…?!
+¡¿Vencida la superarma de los dioses…?!
+
+@0x25ecac
+>{ff1f}
+Se acabó, Macbeth…
+La lucha que empezó hace diez años por fin termina…
+
+@0x25ed24
+>Macbet
+…Necios… En alguna… parte… del mundo…
+…duermen… más… armas… antiguas… ¡¿sabes…?!
+¿Las vencerás… solo… con los doce dioses…?
+
+@0x25ee5e
+>{ff1f}
+No estoy solo, Macbeth.
+Quien busque la paz es mi compañero de lucha.
+Y la gente luchará, venga lo que venga…
+Aunque sea por autocomplacencia…
+
+@0x25ef64
+>Macbet
+…Si eso… es lo humano… algún día… pereceréis…
+Llega… la era… en que el hombre… deberá superarse…
+Deberías… saberlo…
+Tú… lo… sabes…
+…
+
+@0x25f090
+>{ff28}
+Se acabó, <NAME>…
+
+@0x25f0ba
+>{ff1f}
+Sí…
+
+@0x25f0ce
+>{ff28}
+…¡¿Los anillos de los doce dioses?!
+
+@0x25f0f0
+>Dioses
+…Elegido, superaste las penurias y cumpliste.
+Ahora dormiremos. Si vuelve a romperse el sello, búscanos…
+Somos los guardianes de la historia…
+
+@0x25f22c
+>{ff28}
+¿Seguro? Los anillos y la espada se han ido…
+
+@0x25f294
+>{ff1f}
+Está bien. Se van los dioses, queda la gente.
+
+@0x25f2f6
+>{ff28}
+¿Qué serían de verdad los doce dioses…?
+
+@0x25f336
+>{ff1f}
+…Pues, seguramente…
+Una herramienta que nos dejaron los antiguos.
+
+@0x25f3b2
+>{ff31}
+Se acabó todo.
+
+@0x25f3de
+>{ff28}
+…¡¿{ff31}?! ¡¿Has venido hasta aquí?!
+
+@0x25f410
+>{ff31}
+…¡Qué cruel! ¡Dejarme tirada en el castillo!
+
+@0x25f46a
+>{ff1f}
+…Vaya, quizá me porté mal, princesita.
+
+@0x25f4aa
+>{ff31}
+…¡Eres tonto!
+¡Desde luego!
+¿Te acuerdas? Dije que ojalá fuera perro o gato…
+Pero ahora me alegro de no serlo…
+
+@0x25f58c
+>{ff1f}
+…¿Por qué?
+
+@0x25f5a4
+>{ff31}
+Si fuera una perrita, se me caería la cola.
+
+@0x25f614
+>{ff1f}
+Buena chica, {ff31}.
+
+@0x25f62e
+>{ff31}
+¡Soy buena chica, cazarrecompensas de pacotilla!
+
+@0x25f67a
+>{ff1f}
+Bien, buena respuesta…
+Volvamos. ¡Esto aún no ha terminado!
+
+@0x25f6f2
+>Roger
+Quedan federales luchando. ¡Hay que pararlos!
+
+@0x25f760
+>Mirand
+Mientras vivamos, vivir será nuestra lucha…
+
+@0x25f7c6
+>Fausto
+Sin destino, seguiré el camino en que creo.
+
+@0x25f82a
+>Steyr
+Reconstruiré Romulus con mis manos.
+
+@0x25f876
+>Mauser
+¡Los dragones federales andan sueltos!
+
+@0x25f8e8
+>Atenea
+Muchos perdieron su hogar. Hay que ayudarles…
+
+@0x25f952
+>Robun
+Antes de volver, quiero aprender sobre la paz…
+
+@0x25f9c4
+>Tsuki
+…Jejeje, ahora gratis, pero vale. Confío en ti…
+
+@0x25fa2e
+>Ryubi
+Debo honrar a mis compañeros de Romulus…
+
+@0x25fa8c
+>Rune
+Ayudaré a cuantos resistan a los restos federales.
+
+@0x25fb02
+>Ajax
+…Tienes razón, <NAME>.
+Hagamos ahora lo que podamos, para no arrepentirnos.
+
+@0x25fb94
+>{ff1f}
+…¡Vamos!
+¡Otra vez a la batalla, esta vez por nosotros!
+
+@0x271410
+Los Montes Rifeos, cumbres del fin del mundo…
+El muro entre los hombres y los monstruos.
+Aquí aún no ha llegado la Federación.
+
+@0x27151e
+El matadragones
+
+@0x271534
+>{ff28}
+¡¿<NAME>, mira eso?!
+¡Alguien está luchando contra un dragón!
+
+@0x271586
+>Roger
+¡¿Él solo contra un dragón?! …¡Qué tipo más temerario!
+
+@0x2715d6
+>Mirand
+Pero ¿para qué, en un lugar tan remoto?
+
+@0x27161e
+>{ff28}
+No parece federal… ¿Le ayudamos, <NAME>?
+
+@0x271664
+>{ff1f}
+No, no parece necesario.
+
+@0x27168c
+>Mauser
+¡Bah! ¡Para ser un lagarto gigante, eres bien duro!
+¡Allá voooooooy!
+
+@0x271706
+>Mauser
+¡Jeje! ¡Toma ya!
+
+@0x271734
+>Mauser
+¿Eh? ¿Gente por aquí? ¿Quiénes sois?
+
+@0x2717a6
+>{ff1f}
+!「Nosotros somos…
+!{ff04}{ff00}
+
+@0x2717c4
+>{ff31}
+Luchamos contra la Federación. ¿Nos ayudas?
+¿Sí? Por favor.
+
+@0x271854
+>{ff28}
+Vaya, vaya, sigue igual de mandona…
+
+@0x271890
+>{ff31}
+¡Chis! ¿Qué más da? No estoy mintiendo.
+
+@0x2718dc
+>Mauser
+¿La Federación? ¿Qué es eso? ¿Algo rico de comer?
+
+@0x27192a
+>{ff31}
+¿No conoces la Federación? ¿De dónde sales?
+
+@0x27198c
+>Colts
+Vaya, vaya. Este tipo parece un oso.
+
+@0x2719d2
+>Roger
+…Princesa, no hace falta reclutar a este tipo.
+
+@0x271a36
+>Mauser
+Soy un luchador de Oceanus, de estas cumbres.
+Perseguí ocho días a este dragón que devoró a un niño.
+
+@0x271afe
+>{ff28}
+Oceanus… Un luchador legendario. Sus descendientes…

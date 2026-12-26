@@ -1,0 +1,488 @@
+@0x24de54
+>Raggad
+…¿Hm? Ese paladín… ¿El Caballero Sagrado Invicto?
+¡Entonces son la invicta XVII Orden de Rheinmetal!
+¡Interesante!
+¡Caballero Invicto! ¡Esta será vuestra tumba!
+
+@0x24df90
+>Ajax
+¡<NAME>! ¿A cuántos hemos vencido ya?
+
+@0x24dff8
+>{ff1f}
+¡No lo sé! Bueno… ¿veinte mil…? ¿Treinta mil…?
+
+@0x24e032
+>Ajax
+¡En fin! ¿Significa esto que llegará la paz a esta tierra?
+
+@0x24e08a
+>{ff1f}
+Debería. ¡Si no, nuestra lucha no tendría sentido!
+
+@0x24e0e0
+>Ajax
+¡Tienes razón, así es!
+
+@0x24e10c
+>Norn
+¡Oye, <NAME>! ¿Con esto se acabará la guerra?
+
+@0x24e154
+>{ff1f}
+¡Sí! ¡Por eso luchamos!
+
+@0x24e190
+>Norn
+<NAME>, si esta guerra termina…
+No, no es nada.
+
+@0x24e218
+>{ff1f}
+¡Aún no! ¡La batalla acaba de empezar!
+
+@0x24e242
+>{ff28}
+Sí, eres justo como pensaba.
+
+@0x24e286
+>{ff1f}
+¿Lo pensabas desde que te rescaté de tu encierro?
+
+@0x24e2da
+>{ff28}
+¡Sí!
+
+@0x24e2ec
+>{ff1f}
+…¡Mentirosa!
+
+@0x24e306
+>Raggad
+¡¿Q-qué fuerza es esta?! ¡¿Mis tropas, en minutos?!
+¡¿Sois monstruos…?!
+
+@0x24e38e
+>Ajax
+¡Un maestro de zombis llamándonos monstruos!
+
+@0x24e3fa
+>Raggad
+…¡Aún no! ¡Contemplad mi verdadero poder!
+
+@0x24e462
+>Daniel
+¡Ja! ¡Enséñanoslo, esqueleto asqueroso!
+
+@0x24e4a4
+>Raggad
+¡I-im-posible…! ¡¿Cómo puede ser…?! ¡¿Derrotarme a mí?!
+
+@0x24e502
+>{ff1f}
+¡Vuelve a tu tumba, monstruo de magia negra y malvada!
+
+@0x24e544
+>Raggad
+Jejeje… Necios… Si yo soy un monstruo, ¿y vosotros?
+Invasores sedientos de sangre y destrucción…
+Por el país, por la paz… Je, como queráis.
+Ya veréis que solo os espera la nada…
+¡Hasta la vista, Caballero Sagrado Invicto!
+
+@0x24e6d4
+>{ff28}
+¡¿Estás bien, <NAME>?! ¡Vamos, despierta!
+
+@0x24e714
+>{ff1f}
+Ugh… ¿Qué… hacía… aquí…? Yo… aquí…
+¿Un sueño…? El de hace diez años… otra vez…
+
+@0x24e7d8
+>Ajax
+¡Ugh! ¡Perdona, <NAME>! ¡Me retiro! ¡Tuyo!
+
+@0x24e858
+>Macbet
+¡No puedo más! ¡Me retiro! ¡Tuyo, <NAME>!
+
+@0x24e8c8
+>Daniel
+¡No puedo más! ¡Me retiro! ¡Tuyo, <NAME>!
+
+@0x24e938
+>Norn
+¡Perdona, <NAME>! ¡Me retiro! ¡Tuyo!
+
+@0x24e99c
+Ahí se cortó mi sueño…
+Aquel día glorioso vencimos a muchos por la patria.
+Pero al final solo hubo oscuridad y la nada.
+¿Cuánto tiempo habrá pasado…?
+La voz de Tetis me despertó: llegábamos a puerto…
+Este sueño siempre me deja fatal. Peor que la resaca.
+
+@0x24eb92
+Estaría cansado… En el campamento me mareé…
+Y volví a tener aquel sueño…
+El de aquel día, hace diez años…
+
+@0x24ec3e
+=『Días que no volverán』
+
+@0x24ec4e
+>Ajax
+¡Solo éramos peones! ¡Un cebo para el enemigo!
+¡¿Vas a salvar al ejército que nos abandonó?!
+
+@0x24ed40
+>Norn
+Daniel se fue. Ya no le importan reino ni ejército.
+
+@0x24eda6
+>Ajax
+¡Ven conmigo, <NAME>! ¡Olvida Rheinmetal!
+
+@0x24ee1e
+>{ff1f}
+Iré igual. Hay soldados esperando ayuda.
+
+@0x24ee8c
+>Ajax
+…¡Entonces tendrás que vencerme, <NAME>!
+
+@0x24eedc
+>{ff1f}
+¡¿Ajax?! ¡¿Tú…?!
+
+@0x24ef04
+>Ajax
+¡Vamos, empuña tu espada, <NAME>!
+
+@0x24ef38
+>{ff1f}
+Muy bien… ¡Para decidir nuestros caminos!
+
+@0x24ef74
+>Ajax
+¡No te dejaré ir! ¡Entiéndelo, <NAME>!
+¡Que decida la espada, Maestro de la Espada!
+
+@0x24f086
+>Norn
+Es absurdo. ¿Luchar entre compañeros?
+
+@0x24f0dc
+>Macbet
+Ajax sabe qué le espera a <NAME>. Por eso lo hace.
+
+@0x24f15a
+>Norn
+Nuestro destino se decidió al partir del reino…
+
+@0x24f1cc
+>Ajax
+¡¿Has perdido facultades, <NAME>?!
+¡Ven conmigo! ¡Abramos un nuevo camino!
+
+@0x24f29a
+>Norn
+Espera, Ajax. Yo también iré con <NAME>…
+
+@0x24f2e4
+>Ajax
+¿Norn? Te creía una mujer más sensata.
+
+@0x24f330
+>Norn
+No es por lógica, ni por el país, ni por justicia.
+
+@0x24f3a2
+>Norn
+Solo siento que tengo que ir. Por eso he decidido ir…
+
+@0x24f40e
+>Ajax
+Ya veo.
+Si es lo que sientes, no te detendré.
+Adiós, <NAME>. Norn, Macbeth… Hasta otra…
+
+@0x24f4ec
+>Ajax
+Eres el Invicto… ¿Me perdonas por lástima?
+
+@0x24f56e
+>{ff1f}
+Por las dos cosas.
+
+@0x24f584
+>Ajax
+Ya veo… Entendido… Sigue tu camino. Yo seguiré el mío…
+Norn, ¿qué vas a hacer tú?
+
+@0x24f616
+>Norn
+Iré con <NAME>… No por lógica ni por justicia.
+
+@0x24f68c
+Lo que pasó después…
+Los soldados que quedaban ya habían sido aniquilados.
+Al huir, Norn murió protegiéndome.
+En el reino, la derrota fue culpa mía…
+Excusas, lo demás… ya me daba igual.
+Todo acabó en el duelo que nos marcó a los dos…
+Me dejé llevar por el tiempo.
+Diez años vacíos fueron la cuna que curó mi alma…
+
+@0x24f91e
+!
+^Año 4095 del calendario divino…
+!<NEXT>
+^La breve paz de la tierra de Europea fue destrozada sin piedad por una invasión venida del lejano sur.
+!<NEXT>
+!
+^La Sagrada Federación de Ordoba.
+!<NEXT>
+^Su invasión destruyó siete naciones, y muchos bosques, montes y ríos ardieron en las llamas de la guerra.
+!<NEXT>
+!
+^El Reino de Rheinmetal.
+!<NEXT>
+^La invasión estaba a punto de alcanzar también a este reino, en el extremo norte del continente.
+
+@0x24fabe
+>Tetis
+¡<NAME>!
+¡Oye, <NAME>!
+¡Venga! ¡No es momento de beber!
+
+@0x24fb5e
+>Tetis
+¡Por fin trabajo! ¿Te pica el gusanillo?
+
+@0x24fba8
+>{ff1f}
+…¿Un trabajo?
+
+@0x24fbc2
+>Tetis
+¡Vino un mensajero de la Orden de Rheinmetal!
+
+@0x24fc0e
+>{ff1f}
+…¿Ah, sí?
+
+@0x24fc24
+>Tetis
+¡Quieren que echemos a los de East End!
+
+@0x24fc96
+>{ff1f}
+¿Cazar bandidos? ¿No lo hace la Orden?
+¿Tan bajo ha caído que no puede con bandidos?
+
+@0x24fd4a
+>Tetis
+¿Y qué? Es el trabajo de un cazarrecompensas.
+¡Ya nos han dado 100G por adelantado!
+¡Gracias al ministro Macbeth por el trabajo!
+
+
+@0x24fe4c
+>{ff1f}
+…Macbeth… ¿eh…?
+Hacía mucho que no oía ese nombre.
+
+@0x257bd4
+{ff12}¡Bola de fuego!
+
+@0x257bec
+{ff12}Llamas, sed tormenta… ¡Tormenta de fuego!
+
+@0x257c32
+{ff12}Agua de luz, protégenos… ¡Pantalla acuática!
+
+@0x257c76
+{ff12}…Viento del rayo, muestra tu furia…
+¡Tormenta eléctrica!
+
+@0x257cfa
+{ff12}…Hielo absoluto, colmillo de la tormenta…
+¡Ventisca!
+
+@0x257d78
+{ff12}Golpe maldito de las tinieblas… ¡Onda mental!
+
+@0x257db4
+{ff12}…Cielo y tierra, llorad sangre maldita…
+¡Lluvia de sangre!
+
+@0x257e30
+{ff12}…Tres bestias del infierno, acudid…
+¡Furia fantasmal!
+
+@0x257eb4
+{ff12}Luz de vida… ¡Curar!
+
+@0x257ece
+{ff12}Luz de sello… ¡Expulsar muertos!
+
+@0x257ef4
+{ff12}Luz de alivio… ¡Sanar!
+
+@0x257f10
+{ff12}Luz de amparo… ¡Bendición!
+
+@0x257f30
+{ff12}Luz de esperanza… ¡Curar a todos!
+
+@0x257f52
+{ff12}Luz exorcista… ¡Fuerza!
+
+@0x257f70
+{ff12}Luz de batalla… ¡Poder bendito!
+
+@0x257f92
+{ff12}Luz fulminante… ¡Rayo desvanecedor!
+
+@0x257fb6
+{ff12}Resplandor divino… ¡Recuperar!
+
+@0x257fd6
+{ff12}Resplandor de vida… ¡Megacura!
+
+@0x257ff8
+{ff12}Resplandor sagrado… ¡Bendición total!
+
+@0x25801c
+{ff12}Resplandor supremo… ¡Divino!
+
+@0x25803e
+{ff12}…¡Égida!
+
+@0x258054
+{ff12}…¡Égida 2!
+
+@0x25806c
+{ff12}…¡Rescate!
+
+@0x258084
+{ff12}…¡Toma!
+¡Disparo sónico!
+
+@0x2580b4
+{ff12}…¡Estorbas!
+¡Hipersónico!
+
+@0x2580e6
+{ff12}…¡Allá voy!
+¡Cabalgata sónica!
+
+@0x25811a
+{ff12}¡Cadena! ¡Destello! ¡Corte! ¡Shuriken en cruz!
+
+@0x258174
+{ff12}¡Golpe! ¡Tormenta! ¡Estallido! ¡Pulverización!
+
+@0x2581d2
+{ff12}¡Corte! ¡Espada! ¡Desgarro! ¡Tajo del doble!
+
+@0x25822c
+{ff12}¡Fuego! ¡Golpe! ¡Muerte! ¡Carrera de fuego!
+
+@0x258282
+{ff12}¡Corre, espejismo! ¡Cuerpo vacío!
+
+@0x2582c2
+{ff12}¡Ata, sombra! ¡Costura de sombra!
+
+@0x258302
+{ff12}¡Grita, viento oscuro! ¡Viento negro!
+
+@0x258342
+{ff12}¡Alárgate, sombra! ¡Sombra demoníaca!
+
+@0x258380
+{ff12}¡Recibe el destello plateado de mi espada!
+Espada salvadora… ¡Tajo en X!
+
+@0x2583e8
+{ff12}¡El alma de un caballero sagrado!
+Espada de luz… ¡Golpe de arco!
+
+@0x25844c
+{ff12}¡Poder sagrado, exorciza al demonio!
+Espada sagrada… ¡Hoja sagrada!
+
+@0x2584b0
+{ff12}¡No te pongas delante de mí!
+Toma… ¡Sónico ardiente!
+
+@0x2584f0
+{ff12}¡Desaparece! ¡Sin dejar ni sombra!
+Letal… ¡Hoja oscura!
+
+@0x258532
+{ff12}No te mataré… ¡pero!
+Quieto… ¡Hoja aturdidora!
+
+@0x258574
+{ff12}¡Poder que duermes, despierta! ¡Colmillo de dragón!
+
+@0x2585d6
+{ff12}¡Grito del alma que estremece al mal! ¡Grito de dragón!
+
+@0x258638
+{ff12}¡Ira del cielo! ¡Tormenta de dragón!
+
+@0x258694
+{ff12}…Tajo de vacío…
+
+@0x2586ac
+{ff12}…Golpe con el lomo…
+
+@0x2586c4
+{ff12}…Tajo de los cien demonios…
+
+@0x2586da
+{ff12}¡Sueña con el infierno! ¡Disparo hipnótico!
+
+@0x258724
+{ff12}¡Atraviesa los cielos! ¡Alcance extra!
+
+@0x258768
+{ff12}¡Mil flechas de mi ira! ¡Mil flechas!
+
+@0x2587c8
+{ff12}¡Flechas de mi alma, atravesadlos! ¡Millón de flechas!
+
+@0x258826
+{ff12}¡Esta no es una bala cualquiera! ¡Objetivo!
+¡Bala elemental!
+
+@0x2588a8
+{ff12}¡Viento bien! ¡Distancia bien! ¡Objetivo!
+¡Disparo mortal!
+
+@0x25891a
+{ff12}¡Granada cargada! ¡Alto explosivo!
+¡Granada metálica!
+
+@0x258990
+{ff12}¡Uooooraaah! ¡No te levantes! ¡Colmillo de lobo!
+
+@0x2589e8
+{ff12}¡Hoooooh! ¡Tu golpe es mío! ¡Contragolpe del dragón!
+
+@0x258a42
+{ff12}¡Doryaaaah! ¡Arde! ¡Grita! ¡Alma en el puño!
+…¡Dios de la guerra que arrasa ejércitos!
+
+@0x258ac4
+{ff12}¡Rocas al cielo! Ocho estrellas… ¡Lluvia de rocas!
+
+@0x258af8
+{ff12}¡Dragón terrestre! ¡Puerta de la muerte!
+…¡Formación de la veta terrestre!

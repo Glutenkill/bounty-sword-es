@@ -1,0 +1,1180 @@
+@0x29c6a6
+>Ajax
+¡Por fin, <NAME>! ¡Volvemos a cruzar espadas!
+
+@0x29c718
+>Ajax
+¡¿Qué pasa?! ¡Vénceme con tu espada!
+
+@0x29c77a
+>Ajax
+…Jeje… Tienes buenos compañeros…
+Demuéstralo. Que un hombre salve el mundo… ¡Qué gracia!
+
+@0x29c824
+>{ff1f}
+Ajax, tú…
+
+@0x29c846
+>Ajax
+Así yo también iré junto a Norn…
+
+@0x29c87e
+>Ajax
+Digno del Invicto… ¿No pudiste matarme?
+…Jeje, sigues siendo un blando insoportable.
+…Pero eres el de siempre.
+
+@0x29c966
+>{ff1f}
+Tú también, Ajax…
+
+@0x29c98c
+>Ajax
+Me alegro. Has llegado siguiendo tu corazón…
+Yo también viviré siguiendo el mío…
+Usa mi fuerza, <NAME>, para lograr lo que crees…
+
+@0x29caa8
+>{ff1f}
+Siempre fuimos compañeros, Ajax.
+
+@0x29cb08
+>Ajax
+…Jeh, quizá siempre quise oír eso.
+
+@0x29cb78
+>{ff28}
+El enemigo ha sido aniquilado…
+
+@0x29cb9a
+Tras diez años, nuestras espadas se cruzaron. ¿Destino?
+El poder oscuro, los dioses, {ff31}, Ajax…
+No, algo no encaja, dice una voz en mi cabeza.
+
+@0x2a7d44
+>Colts
+…¡Tsk! ¡¿Caer aquí?! ¡Lo siento! ¡Me retiro!
+
+@0x2a7dba
+>{ff28}
+¡<NAME>! ¡¡Han derribado a Colts!!
+
+@0x2a7df0
+>Hammer
+…¡¿Ugh?! ¡Lo siento, <NAME>! ¡No puedo más!
+¡Me retiro!
+
+@0x2a7e8a
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Hammerli!!
+
+@0x2a7ec8
+>Deton.
+¡Maldita sea! ¡¿Yo, un caballero de Rheinmetal?!
+¡Lo siento! ¡Me retiro!
+
+@0x2a7f5c
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Detonics!!
+
+@0x2a7f9a
+>××××
+¡¿Nuoooooooh…?!
+
+@0x2a7fca
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a ××××!!
+
+@0x2a8006
+>○○○○
+¡¿Kyaaaaaah…?!
+
+@0x2a8036
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a ○○○○!!
+
+@0x2a8072
+>{ff1f}
+…¡¿Ugh?!
+…Vaya, vaya… ¡¿Ya estoy perdiendo facultades?!
+
+@0x2a80c8
+>{ff28}
+…¡¿<NAME>?! ¡No! ¡Abre los ojos!
+Por favor, <NAME>… ¡Levántate!
+
+@0x2a816a
+…¡¿Ugh?!
+…{ff31}… espérame… Yo… no puedo… caer aquí…
+
+@0x2a827a
+>{ff1f}
+…¡¿El… super… titán?!
+…Macbeth… parece que… has… ganado… tú…
+
+@0x2a82e8
+>{ff28}
+…¡¿<NAME>?! ¡No! ¡Ahora no! ¡Abre los ojos!
+¡Falta muy poco, <NAME>! …¡Levántate!
+
+@0x2a83a4
+>Roger
+¡¿Ugh?! …¡¿Aquí?!
+¡Lo siento, señor <NAME>! ¡Me retiro!
+
+@0x2a8422
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Roger!!
+
+@0x2a845e
+>Mirand
+Ugh… Lo siento… No he sido de ayuda… Me retiro de momento…
+
+@0x2a84be
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Miranda!!
+
+@0x2a84fa
+>Fausto
+¡También es el destino! ¡Me retiro, <NAME>!
+
+@0x2a8564
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Fausto!!
+
+@0x2a85a2
+>Steyr
+…¡¿Un impacto directo?! ¡Maldición! …Rossi…
+¡Me retiro de momento!
+
+@0x2a8624
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Steyr!!
+
+@0x2a8662
+>Steyr
+…¡¿Un impacto directo… a mí?!
+…Faltaba poco… muy poco… para vengar… a mi… hermana…
+…¡Me fastidia, pero me retiro!
+
+@0x2a8752
+>Mauser
+…¡¿Nuoaaaaah?! Parece que… hasta aquí…
+¡Lo siento, <NAME>! ¡Me retiro antes que tú!
+
+@0x2a87e0
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Mauser!!
+
+@0x2a881c
+>Atenea
+…¡¿Ugh?! ¡¿Esta herida…?!
+¡Lo siento, señor <NAME>! ¡Me retiro!
+
+@0x2a889c
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Atenea!!
+
+@0x2a88d6
+>Atenea
+…¡M… maldita sea! ¡Con mi hermana… delante!
+Ugh… mi hermana… Rune… …¿por qué… por qué esta guerra…?
+
+@0x2a899c
+>Robun
+Ugh… qué… frustración.
+Con el poder… del Shikaisen… esto… no sería… nada…
+
+@0x2a8a2c
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Robun!!
+
+@0x2a8a66
+>Robun
+¿Vaya? Buen ataque. Por desgracia, aquí me retiro.
+
+@0x2a8af8
+>Tsuki
+Je… jeje… <NAME>, ya he cumplido… lo pagado…
+Solo por esta vez… me retiro…
+
+@0x2a8b92
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Tsukikage!!
+
+@0x2a8bce
+>Ryubi
+…Ugh… ¡Qué frustración!
+
+@0x2a8bf4
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Ryubi!!
+
+@0x2a8c30
+>Rune
+…¡¿Vencida… yo, la diosa de la guerra?! ¡Perdón…!
+
+@0x2a8ca0
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Rune!!
+
+@0x2a8cda
+>Ajax
+…Ugh… ¡Hasta aquí! L… lo siento… <NAME>…
+Me… retiro…
+
+@0x2a8d68
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Ajax!!
+
+@0x2a8da8
+>Daniel
+¡¿Ugh…?! ¡¿Mal asunto?! ¡Me retiro de aquí!
+
+@0x2a8df2
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Daniel!!
+
+@0x2a8e2e
+>Norn
+¡Perdona, <NAME>! ¡Me retiro antes que tú!
+
+@0x2a8e7a
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Norn!!
+
+@0x2a8eb4
+>Macbet
+¡¿Nuoooooh…?! L-lo siento… ¡Me retiro…!
+
+@0x2a8f14
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Macbeth!!
+
+@0x2a8f50
+>Dag
+¡¿Nuoooooooh…?!
+
+@0x2a8f80
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Dag!!
+
+@0x2a8fb8
+>Maia
+¡¿Kyaaaaaah…?!
+
+@0x2a8fe8
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Maia!!
+
+@0x2a9022
+>Boris
+¡¿Nuoooooooh…?!
+
+@0x2a9052
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Boris!!
+
+@0x2a908c
+>Sina
+¡¿Kyaaaaaah…?!
+
+@0x2a90bc
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Sina!!
+
+@0x2a90f6
+>Jin
+¡¿Nuoooooooh…?!
+
+@0x2a9126
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Jin!!
+
+@0x2a915e
+>Zool
+¡¿Nuoooooooh…?!
+
+@0x2a918e
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Zool!!
+
+@0x2a91c8
+>Dorn
+¡¿Nuoooooooh…?!
+
+@0x2a91f8
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Dorn!!
+
+@0x2a9232
+>Rena
+¡¿Kyaaaaaah…?!
+
+@0x2a9262
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Rena!!
+
+@0x2a929a
+>Barón
+¡¿Nuoooooooh…?!
+
+@0x2a92ca
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Barón!!
+
+@0x2a9304
+>Jean
+¡¿Nuoooooooh…?!
+
+@0x2a9334
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Jean!!
+
+@0x2a936e
+>Mika
+¡¿Kyaaaaaah…?!
+
+@0x2a939e
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Mika!!
+
+@0x2a93d6
+>Zamus
+¡¿Nuoooooooh…?!
+
+@0x2a9406
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Zamus!!
+
+@0x2a9440
+>Liza
+¡¿Kyaaaaaah…?!
+
+@0x2a9470
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Liza!!
+
+@0x2a94aa
+>Bean
+¡¿Nuoooooooh…?!
+
+@0x2a94da
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Bean!!
+
+@0x2a9514
+>Ben
+¡¿Nuoooooooh…?!
+
+@0x2a9544
+>{ff28}
+…¡<NAME>! ¡¡Han derribado a Ben!!
+
+@0x2a957c
+{ff12}¡Anillo de Ares, poder del fuego! ¡Muéstrate!
+
+@0x2a95d6
+{ff12}¡El poder de Ares! ¡Más velocidad un tiempo!
+
+@0x2a960e
+{ff12}¡Anillo de Venus, poder de la tierra! ¡Muéstrate!
+
+@0x2a9668
+{ff12}¡El poder de Venus! ¡Grupo más veloz un tiempo!
+
+@0x2a96ae
+{ff12}¡Anillo de Hermes, poder del viento! ¡Muéstrate!
+
+@0x2a970c
+{ff12}¡El poder de Hermes mora en ti! ¡AS arriba un tiempo!
+
+@0x2a9748
+{ff12}¡Anillo de Selene, poder del agua! ¡Muéstrate!
+
+@0x2a97a6
+{ff12}¡El poder de Selene! ¡Inmune a golpes un tiempo!
+
+@0x2a97fc
+{ff12}¡Anillo de Apolo, poder del fuego! ¡Muéstrate!
+
+@0x2a9858
+{ff12}¡El poder de Apolo! ¡Todo golpe es crítico!
+
+@0x2a98b6
+{ff12}¡Anillo de Mercurio, poder de la tierra! ¡Ven!
+
+@0x2a991c
+{ff12}¡El poder de Mercurio! ¡SP del enemigo a 0!
+
+@0x2a9962
+{ff12}¡Anillo de Afrodita, poder del viento! ¡Ven!
+
+@0x2a99c2
+{ff12}¡El poder de Afrodita! ¡Inmune a magia un tiempo!
+
+@0x2a9a20
+{ff12}¡Anillo de Plutón, poder del agua! ¡Muéstrate!
+
+@0x2a9a80
+{ff12}¡El poder de Plutón! ¡Devuelve el doble de daño!
+
+@0x2a9ae4
+{ff12}¡Anillo de Zeus, poder del fuego! ¡Muéstrate!
+
+@0x2a9b42
+{ff12}¡El poder de Zeus! ¡Daña a todos los enemigos!
+
+@0x2a9b86
+{ff12}¡Anillo de Cronos, poder de la tierra! ¡Ven!
+
+@0x2a9be8
+{ff12}¡El poder de Cronos! ¡El tiempo se detiene!
+
+@0x2a9c2c
+{ff12}¡Anillo de Urano, poder del viento! ¡Muéstrate!
+
+@0x2a9c86
+{ff12}¡El poder de Urano! ¡SP aliados al máximo!
+
+@0x2a9cca
+{ff12}¡Anillo de Poseidón, poder del agua! ¡Ven!
+
+@0x2a9d28
+{ff12}¡El poder de Poseidón! ¡Más magia un tiempo!
+
+@0x2a9d66
+{ff12}¡El anillo no es de tu constelación!
+>Tetis
+¡Cada anillo, una vez por combate!
+
+@0x2a9dea
+Hace diez años, Romulus y Rheinmetal guerrearon.
+Tras mil días, hicieron las paces y llegó la calma.
+La rompió Ordoba, que invadió desde el sur.
+Romulus, la potencia del este, cayó la primera…
+Su bella capital es hoy un montón de escombros.
+
+@0x2a9fca
+La bella Romulus es hoy guarida de monstruos.
+
+@0x2aa026
+La ciudad de Romulus
+
+@0x2aa038
+>{ff28}
+De aquella ciudad tan bella no queda ni la sombra…
+
+@0x2aa072
+>{ff31}
+Aplastaron Romulus para escarmentar a los demás.
+
+@0x2aa0ea
+>Mirand
+Monstruos nacidos del rencor de sus habitantes…
+
+@0x2aa164
+>Roger
+…¡Maldita sea! ¡Los federales, hasta con los civiles!
+
+@0x2aa1a8
+>Fausto
+Aunque sea el destino, es algo demasiado triste…
+
+@0x2aa1f6
+>Tsuki
+Jejeje… La Federación es interesante.
+
+@0x2aa23e
+>Atenea
+¡¿Mi hermana colaboró en esta matanza?!
+
+@0x2aa2b2
+>{ff28}
+¡Cuidado, <NAME>! ¡No sabemos dónde está el enemigo!
+
+@0x2aa2fe
+>{ff1f}
+Trampas federales. Cuidado, habrá más.
+
+@0x2aa346
+>Trampa
+…Bzzz… bz… Enemigo… detectado… Matar… matar… matar…
+
+@0x2aa3a6
+>Trampa
+Bzz… bz… bzz… …Enemigo… fuerte… ¡fuerte!
+
+@0x2aa3ee
+>{ff28}
+Vámonos, <NAME>. Esto ya solo es tierra maldita…
+
+@0x2aa434
+>{ff1f}
+Sí… Pero algún día Rheinmetal acabará así.
+
+@0x2aa47a
+>{ff28}
+¡Aún quedan muchos monstruos!
+
+@0x2aa4a0
+>Steyr
+…¡Ugh! ¡Mi ciudad! ¡Los mataré a todos!
+
+@0x2aa50a
+>{ff1f}
+Steyr, no pierdas la cabeza.
+
+@0x2aa534
+>Steyr
+…¡Lo sé! ¡Pero acabaré con la Federación!
+
+@0x2aa5b8
+En Romulus vimos el futuro de Rheinmetal…
+La Federación es inmensa. ¿Qué podemos hacer…?
+
+@0x2aa692
+>Steyr
+…¡Quietos!
+…¡¿Quiénes sois?! ¡¿La Federación o unos rateros?!
+
+@0x2aa6fa
+>{ff1f}
+…Rebeldes. Contra la Federación. Soy su líder, <NAME>.
+
+@0x2aa760
+>Steyr
+¡¿<NAME>?! ¡¿El Maestro de la Espada?!
+
+@0x2aa7c8
+>{ff1f}
+…Alguna vez me llamaron así.
+
+@0x2aa7fc
+>Steyr
+Soy Steyr, tirador de Romulus: Steyr el Relámpago.
+
+@0x2aa86a
+>Roger
+El mejor pistolero de Romulus. Nunca falla.
+
+@0x2aa8d0
+>Steyr
+…Qué vergüenza. Luchaba en la frontera.
+Mis compañeros murieron. Y al volver…
+Mi ciudad así, y el ejército real aniquilado…
+Un general federal mató a mi hermana…
+¡<NAME>! ¡Déjame unirme! ¡Vengaré a mi hermana!
+
+@0x2aaac8
+>Steyr
+…Por vengar a mi hermana, moriría feliz.
+
+@0x2aab2c
+>Steyr
+Hasta hallar a su asesino, mi vida es tuya.
+
+@0x2aab7a
+>{ff1f}
+…¿Este collar de balas es tuyo, por casualidad?
+
+@0x2aabbc
+>Steyr
+¡E-ese collar se lo di yo a mi hermana!
+…Gracias. Volver a verla así… Mi hermana…
+¡Yo… acabaré… con la Federación!
+
+@0x2aac9a
+>Steyr
+Buscaré mi propia forma de acabar con la Federación.
+
+@0x2aace4
+>Steyr
+Adiós, <NAME>.
+
+@0x2aad14
+De este cabo salían barcos a la isla…
+En tiempos de paz. La guerra lo destruye todo…
+
+@0x2aadd2
+El Cabo de la Espada
+
+@0x2aade2
+>{ff28}
+Aquí no hay nada…
+
+@0x2aae26
+>Vieja
+No tengo barco. Pregunta en la casa de al lado.
+
+@0x2aaea0
+>Vieja
+…El de al lado cortejaba a una chica de Padua…
+Le dio calabazas con educación. ¡Qué juventud! ¡Jijí!
+
+@0x2aaf72
+>Vieja
+Rezo a la estatua y aún estoy fuerte con cien años.
+
+@0x2aafe2
+>Vecino
+La Federación lo prohíbe. Aprecio mi vida.
+
+@0x2ab050
+>Vecino
+…¡¿Una carta de la chica de Padua?!
+…Bueno. ¡Zarparé a escondidas!
+…¡No puedo negarle nada a esa chica!
+¡Vamos! ¡Que no nos vean!
+
+@0x2ab164
+>Vecino
+…Esto… ¡Háblale bien de mí a la chica!
+
+@0x2abbb6
+>{ff28}
+…Por fin, la isla volcánica.
+
+@0x2abbec
+>{ff28}
+Hemos visto muchos pueblos arrasados…
+{ff31}, ¿te uniste para que no haya más así…?
+¿Hasta traicionar a tu padre, el emperador…?
+
+@0x2abcec
+>{ff31}
+No es eso…
+
+@0x2abd14
+>{ff28}
+¿Eh?
+
+@0x2abd24
+>{ff31}
+Que la gente muera por ahí me daba igual.
+¿Que desaparece un país? Un nombre menos en el mapa.
+¿En qué se diferencia de un cuento?
+Pero un día falta tu guardia de siempre.
+Tu jardín se llena de aceite y de armas feas.
+Ya no hay vuelta atrás. He visto demasiado.
+Lo que has visto no se olvida nunca.
+¡No quiero verlo! ¡Me da asco!
+¡Si matando a mi padre se acaba, mucho mejor!
+
+@0x2ac030
+>{ff28}
+Qué egoísta…
+
+@0x2ac04e
+>{ff31}
+Sí, ¿y qué tiene de malo?
+
+@0x2ac082
+>{ff1f}
+…
+…Aún falta. Descansad un poco las dos.
+
+@0x2ac0d6
+>{ff28}
+¡Vaale!
+
+@0x2ac0ea
+>{ff31}
+…Eso haré.
+
+@0x2ac10e
+En la isla volcánica ya había federales…
+¿Qué nos esperará en esta isla?
+
+@0x2ac1b6
+La tierra que tiembla
+
+@0x2ac1c8
+>{ff28}
+¡<NAME>! ¡El ejército federal!
+
+@0x2ac1ee
+>{ff1f}
+¿Esta tierra también está bajo su dominio…?
+
+@0x2ac224
+>Gral.
+¡Os esperaba! ¡Bien hice en desobedecer!
+¡Jajaja! ¡La guerra es buena! ¡Da ascensos!
+¡Si os venzo, seré el número 2 de la Federación!
+¡Morid por mí, rebeldes!
+
+@0x2ac35e
+>{ff28}
+¡<NAME>, refuerzos enemigos desde el cielo!
+
+@0x2ac38a
+>{ff1f}
+Buena táctica. Una pinza por tierra y aire, ¿eh?
+
+@0x2ac3ce
+>Roger
+¡Señor <NAME>! ¡No es momento de admirarse!
+
+@0x2ac41c
+>Mirand
+No, Roger. El señor <NAME> sabe que ganaremos.
+
+@0x2ac488
+>Roger
+¡Eso espero!
+
+@0x2ac4b2
+>Fausto
+Es el destino… ¡Y vencerlos también lo será!
+
+@0x2ac514
+>Steyr
+¡Morralla federal! ¡No quedará ni uno!
+
+@0x2ac57e
+>Gral.
+¡¿Imposible?! ¡¿Yo, el futuro emperador?!
+¡¿Aquí… en un sitio así?!
+
+@0x2ac608
+>Tropa
+¡¿El general?! ¡Retirada! ¡Retirada!
+
+@0x2ac66e
+>{ff1f}
+Parece que esto es lo que protegía la Federación.
+
+@0x2ac6aa
+>{ff28}
+¿Qué será?
+
+@0x2ac6c0
+>{ff31}
+La flauta del grito, que confunde a la hidra.
+
+@0x2ac70a
+>{ff28}
+¿Entonces con esto…?
+
+@0x2ac72e
+>{ff1f}
+…¡Vamos a la Puerta de Tartessos!
+
+@0x2ac758
+El general mago dijo que la guerra da ascensos…
+Unos mueren; otros medran con ella.
+Por eso la guerra nunca desaparece.
+¿Y nosotros, por qué luchamos…?
+
+@0x2ac894
+Tras la Puerta de Tartessos, el sur: el corazón federal.
+¿Por qué yo, líder por casualidad, llegué hasta aquí?
+¿También será un destino tramado…?
+
+@0x2ac99c
+Hidra, la bestia colosal
+
+@0x2ac9ae
+>{ff28}
+¡¿Q-qué es eso?! ¡¿Ese monstruo gigante?!
+
+@0x2ac9e8
+>{ff31}
+¡La hidra! ¡La mayor superarma blindada federal!
+
+@0x2aca58
+>Mauser
+¡¿Oye, oye, es una broma?! ¡¿Un dragón con tres cabezas?!
+
+@0x2acaac
+>Roger
+…¡¿La hidra?! ¡¿La habían desplegado aquí?!
+¡¿No estaba defendiendo la capital Ordoba?!
+
+@0x2acb46
+>Steyr
+Este es… el poder… de la Federación…
+
+@0x2acb76
+>Robun
+Hmm… Se parece a la Yamata no Orochi de mi país…
+
+@0x2acbe4
+>{ff1f}
+¡Mal asunto, retirada!
+
+@0x2acc00
+>{ff28}
+¡Contra eso no hay defensa posible!
+
+@0x2acc40
+>{ff1f}
+Retirémonos de momento…
+
+@0x2acc5e
+>{ff1f}
+Por el terreno, allí solo se puede atacar de frente…
+
+@0x2acc9e
+>{ff28}
+Y su fuego nos dejará carbonizados.
+
+@0x2accdc
+>Fausto
+Ante ese fuego no sirve ni escudo mágico.
+
+@0x2acd46
+>Steyr
+…¡Maldición! ¡Si tuviera a diez compañeros!
+
+@0x2acda4
+>Atenea
+Quién iba a decir que el poder federal fuera tan inmenso…
+
+@0x2acdee
+>Roger
+¡Llegar hasta aquí para dar la vuelta!
+
+@0x2ace38
+>{ff1f}
+Si pudiéramos anular su fuego…
+
+@0x2ace64
+>{ff31}
+Hay una forma: la flauta del grito.
+Lo oí en el castillo hace tiempo.
+Con ella, las tres cabezas se descoordinan.
+
+@0x2acf1a
+>Robun
+Cortará la conexión entre las tres cabezas…
+
+@0x2acf84
+>{ff28}
+…¿Y dónde está esa flauta del grito?
+
+@0x2acfb8
+>{ff31}
+Tenía más usos…
+Creo que la escondieron en una isla.
+Pero no sé qué isla…
+
+@0x2ad072
+>{ff1f}
+¡Bien, busquemos esa isla!
+
+@0x2ad094
+Tras la Puerta de Tartessos, el sur: el corazón federal.
+Solo la colosal hidra cierra la puerta…
+Solo podemos confiar en esta flautita.
+
+@0x2ad18a
+>{ff28}
+¡Mira, la hidra!
+
+@0x2ad1a8
+>{ff1f}
+¡Bien, Tetis, adelante!
+
+@0x2ad1ca
+>Guarda
+¡¿La hidra?! ¡Arqueros! ¡Cubridla con todo!
+
+@0x2ad236
+>Guarda
+¡¿Uoaaah?! ¡¿La hidra del emperador?!
+
+@0x2ad29a
+>{ff28}
+¡Mira, <NAME>!
+
+@0x2ad2ba
+>{ff28}
+Tras esta puerta, el sur: el corazón federal…
+
+@0x2ad31a
+>{ff1f}
+Sí, por fin hemos llegado…
+
+@0x2ad33c
+Acampamos ante la Puerta de Tartessos.
+Al otro lado nos espera un gran batallón…
+Ahora necesitábamos un pequeño descanso.
+
+@0x2ad41e
+>{ff1f}
+¿Qué pasa, {ff31}? ¿No descansas…?
+
+@0x2ad44c
+>{ff31}
+Sí, es que…
+
+@0x2ad474
+>{ff1f}
+Al alba cruzaremos el puente. Descansa.
+
+@0x2ad4d8
+>{ff31}
+Oye…
+Estaba pensando una cosa.
+Ojalá fuera un perro o un gato…
+
+@0x2ad55c
+>{ff1f}
+¿Por qué?
+
+@0x2ad574
+>{ff31}
+Con cola, se notaría si estoy contenta o triste.
+Sin decir nada, los sentimientos llegarían…
+
+@0x2ad612
+>{ff1f}
+…Es verdad.
+
+@0x2ad62a
+>{ff31}
+Bueno, me voy a descansar.
+
+@0x2ad650
+>{ff1f}
+…{ff31}.
+…Si fueras un perro o un gato, no me habrías conocido.
+
+@0x2ad6be
+>{ff31}
+…Buenas noches.
+
+@0x2ad6de
+¿Cuándo se hizo ese puente de diez millas?
+Cruzando Tartessos, pisamos el sur de Europea.
+Y allí nos esperaba un gran batallón federal.
+
+@0x2ad7d0
+Batalla decisiva: Gibraltar
+
+@0x2ad7e8
+>{ff28}
+¡Mira, <NAME>! ¡Un batallón enorme!
+
+@0x2ad824
+>{ff1f}
+{ff31}, vuelve al campamento.
+
+@0x2ad854
+>{ff31}
+¿Por qué? ¡Yo también voy!
+
+@0x2ad882
+>{ff1f}
+No podré protegerte. Quédate atrás y quieta.
+
+@0x2ad8d2
+>{ff31}
+Vale, esperaré.
+…Así que…
+¡Ven a buscarme sin falta!
+
+@0x2ad938
+>{ff1f}
+Buena chica, princesita.
+
+@0x2ad958
+>{ff31}
+¡Qué tonto eres!
+
+@0x2ad998
+>Roger
+¡Por fin! ¡Tras esto, el corazón federal!
+
+@0x2ada06
+>Mirand
+¡Vamos, todos!
+
+@0x2ada36
+>Fausto
+Según el destino… que esta batalla nos dé la victoria.
+
+@0x2ada78
+>Steyr
+¡Por los míos y mi hermana! ¡Al infierno con ellos!
+
+@0x2adaee
+>Mauser
+"Al gran mal, los puños"… ¡Llegó el momento!
+
+@0x2adb52
+>Atenea
+Hermana, tú elegiste tu camino; yo, el rebelde.
+
+@0x2adbbc
+>Robun
+Un gran batallón. Pero el espíritu no nos falta.
+
+@0x2adc24
+>{ff1f}
+¡Al ataque!
+
+@0x2adc36
+>{ff28}
+¡Refuerzos enemigos, <NAME>!
+
+@0x2adc5c
+>{ff1f}
+Lo sé. ¡La batalla acaba de empezar!
+
+@0x2adc8c
+>D.Lord
+Jejeje… Has venido, Maestro de la Espada.
+
+@0x2adcd0
+>{ff1f}
+Tú… si no recuerdo mal… eres el guerrero Dark Lord.
+
+@0x2add0a
+>D.Lord
+¡Muéstrame tu fuerza!
+
+@0x2add36
+>{ff1f}
+¡Muy bien!
+
+@0x2add4c
+>D.Lord
+…<NAME>, luchar contigo es divertido.
+Pero tengo algo que hacer. Ya va siendo hora de irme.
+
+@0x2adddc
+>{ff1f}
+¡¿Tú?!
+
+@0x2addf2
+>D.Lord
+¡Érebo y Nix se encargarán de vosotros!
+…¡Adiós, Maestro de la Espada!
+
+@0x2adea8
+>{ff1f}
+…¡¿Ugh?! ¡¿E-eso es…?!
+
+@0x2aded2
+>Érebo
+…………
+
+@0x2adef0
+>Nix
+…………
+
+@0x2adf0e
+>{ff28}
+¡Estos son fuertes!
+
+@0x2adf2c
+>{ff1f}
+…Eso parece.
+
+@0x2adf52
+>Érebo
+¡!
+
+@0x2adf6a
+>Nix
+¡!
+
+@0x2adf82
+>Érebo
+…¡¿?!
+
+@0x2adfa0
+>Nix
+…¡¿?!
+
+@0x2adfbe
+>{ff28}
+¡Lo conseguimos! ¡Aniquilados!
+
+@0x2adfe0
+>{ff1f}
+Pero las palabras de Dark Lord… me dan mala espina…
+
+@0x2ae028
+Aplastamos al batallón y entramos en el sur…
+Pero tenía una mala espina…
+Y en estos casos, mis presentimientos aciertan…
+
+@0x2ae0fe
+>{ff28}
+…¡Qué horror! ¡¿El campamento destrozado?!
+¡¿Qué ha pasado mientras luchábamos?!
+
+@0x2ae19a
+>{ff1f}
+…¡Ugh! El presentimiento acertó.
+
+@0x2ae1da
+>{ff28}
+¡Dark Lord ha raptado a {ff31}!
+¡Fue tan rápido que nadie pudo impedirlo!
+
+@0x2ae26c
+>Roger
+¡Maldición! ¡Dark Lord! ¡¿Iba a por la princesa?!
+
+@0x2ae2b8
+>Mirand
+Qué horror…
+
+@0x2ae2e4
+>Fausto
+El destino siempre es cruel. Pero esto es demasiado…
+
+@0x2ae34e
+>{ff28}
+Y además… ¡hay un mensaje de Dark Lord para <NAME>!
+¡Lo leo!
+=Se abrió el sello. La princesa es la llave de todo…
+=Los doce poderes, unidos en ella, la despertarán.
+=Corred, desesperad: renace la ruina, el fin del mundo.
+¿Qué querrá decir?
+
+@0x2ae4bc
+>{ff1f}
+…
+No lo sé… Pero hay una cosa segura…
+Hay que ir al corazón de la Federación.
+
+@0x2ae556
+>Robun
+Un enorme poder oscuro… Intriga. ¿Qué será?
+
+@0x2ae5b6
+>{ff28}
+¡No es momento para eso!
+
+@0x2ae5de
+>Robun
+Ah, perdón…
+
+@0x2ae608
+>Mauser
+¡Raptar a una niña! ¡Imperdonable!
+
+@0x2ae658
+>Steyr
+¡Vamos, <NAME>! ¡Al corazón de la Sagrada Federación!
+
+@0x2ae6a2
+>Atenea
+Señor <NAME>, iremos con usted.
+
+@0x2ae6ee
+>{ff28}
+¿Entonces, <NAME>…?
+
+@0x2ae712
+>{ff1f}
+La princesita me pidió que fuera a buscarla…
+Así que…
+¡Vamos! ¡Al origen de todo mal: Ordoba!

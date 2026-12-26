@@ -1,0 +1,144 @@
+1 Esp.hierro
+2 Esp.acero
+3 Esp.plata
+4 Esp.mitril
+5 Hoja tóxic
+6 Hoja negra
+7 Dainsleif
+8 Hoja magna
+9 Matadragón
+10 Excalibur
+11 Laevatein
+12 Bounty S.
+15 Katana
+16 Katana ant
+17 K.daimio
+18 K.ninja
+19 K.Kasumi
+20 K.Oboro
+21 K.asesina
+22 Muramasa
+23 Masamune
+24 Kogarasu
+25 Futsu M.
+28 Arco corto
+29 Arco largo
+30 Arco comp.
+31 Arco hada
+32 Arco Eros
+33 Arco Apolo
+36 Bast.roble
+37 B.exorcis.
+38 B.bendito
+39 B.prueba
+40 B.vida
+41 B.maestro
+42 B.guardián
+43 B.absorbe
+44 Gambantein
+45 B.diamante
+47 Brújula
+48 Daga sacra
+49 Daga Ichim
+50 Rosario
+51 Shichisei
+54 Percusión
+55 Dragoon
+56 Peacemaker
+57 Garand
+58 Armalite
+59 Barrett
+62 Bagh nakh
+63 Garra mitr
+64 Garra drag
+65 Shibo Enno
+68 Rodela
+69 Esc.hierro
+70 Esc.acero
+71 Esc.oro
+72 Égida
+73 Cota malla
+74 Arm.samur.
+75 Armadura
+76 Arm.mitril
+77 Arm.Odín
+78 Yelmo gue.
+79 Yelmo hér.
+80 Brazal oro
+81 Braz.sabio
+82 Braz.fuer.
+83 Braz.velo.
+84 Braz.prot.
+85 Arm.guerr.
+86 Traje ninj
+87 Túnica il.
+88 Túnica san
+89 Túnica ar.
+91 Pied.fuego
+92 Pied.rayo
+93 Pied.hielo
+94 Hierba
+95 Pócima
+96 Fruto maná
+97 Elix.maná
+98 Antídoto
+99 Pied.cura
+100 Pied.anti
+101 Pied.total
+102 Pied.bend.
+103 Pied.vida
+106 Esen.fuer.
+107 Esen.def.
+108 Esen.vel.
+109 Esen.magia
+110 Esen.mente
+111 Esen.suer.
+112 Esen.vida
+113 Esen.alma
+114 Esen.héroe
+117 Bomba humo
+118 Red atad.
+119 Abrojos
+120 Pólvora
+121 Granada P.
+122 Mecha
+125 Talismán
+126 Amul.espír
+127 Amul.retir
+128 Amul.barr.
+129 Sand.Herm.
+130 Rollo señ.
+131 Lazo silfo
+132 Gjallarhor
+133 Gorro gnom
+134 Capa somb.
+135 Trampa red
+136 Tramp.lanz
+137 Tramp.arco
+138 Paralizad.
+143 An.Ares
+144 An.Venus
+145 An.Hermes
+146 An.Selene
+147 An.Apolo
+148 An.Mercur.
+149 An.Afrod.
+150 An.Plutón
+151 An.Zeus
+152 An.Cronos
+153 An.Urano
+154 An.Posei.
+155 Riendas
+156 Emblema
+157 Arte somb.
+158 Grimorio
+159 Fruto sab.
+160 Kyutentan
+161 Agua espír
+162 Pied.espír
+170 Lira
+171 Collar
+172 Flauta
+173 Laúd
+174 Carta pres
+175 Llave

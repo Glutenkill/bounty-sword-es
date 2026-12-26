@@ -1,0 +1,344 @@
+# Menú del campamento / mapa
+0x1c47d パ―ティ=Grupo | 作戦=Plan | 道具=Obj. | 決意=Ir | 地図を闇く=Abrir mapa | 作戦指示=Órdenes | ファイル=Archivo | コンフィグ=Opciones
+0x1c4b7 情報=Info | 糧動=Ir a | 地図を開じる=Salir mapa | 世界糧動=Viajar
+0x1c4d5 ラインメタル+10=Rheinmetal | 北エウロペア+10=Europea Norte | 南エウロペア+10=Europea Sur
+0x1c539 パ―ティ=Grupo | 道具=Obj. | 地図=Mapa | キャンプ=Acampada
+0x1c557 マップきりかえ=Cambiar mapa
+# Combate
+0x1c57a 退[23c]します！よろしいですか？=¿Retirarse del combate?
+0x1c59a はい=Sí | いいえ=No
+0x1c5ac 目標指定=Objetivo | 技=Tc
+0x1c5b8 魔法=Magi | 道具=Obj. | 作戦=Plan | 復帰=Volv | 能力=Dato
+0x1c5ce を取り消します=Se anula.
+0x1c610 目標を選[3b6]してAボタン押下さい=Elige objetivo y pulsa A | せんたく=Elegir | お=a | どちらを=¿Cuál | ますか？=quieres?
+0x1c648 地形=Mapa | ユニット=Unidad
+0x1c6b2 全体命令=Todos | 作戦=Plan | 能力=Dato | 地形=Mapa | 糧動=Mov. | 員=Ud | 回復=Cura | 最大=Máx. | 攻撃=Atac | 合=Co | 退[23c]=Huir
+0x1c6de 命令取消=Anular | せってい=Ajuste
+0x1c6f2 攻撃=Atq. | 速さ=Vel. | 精神=Ment
+0x1c704 別防郡魔力=Def. Magia
+0x1c710 幸運=Suer
+0x1c718 星座=Sig. | 月日生=Nacido
+0x1c724 葬備品=Equipo | 所持品=Bolsa
+0x1c732 魔[0]法=Magia | 必殺技=Técnic | 、=, | 合体攻撃=Combinad
+0x1c74a 必要メンバ―=Miembros
+# Inventario
+0x1c896 葬備品=Equipo | 所持品=Bolsa | 道具倉庫=Almacén | の=de | 使う=Usar | 捨てる=Tirar | 攻撃=Atq. | 防郡=Def. | 速さ=Vel. | 魔力=Magi | 精神=Ment | 幸運=Suer
+0x1c8d2 交[3ad]=Camb
+0x1c8d8 捨ててよろしいですか？=¿Seguro que lo tiras?
+0x1c90c 葬備不可=No equip | 葬備はそれぞれ一つまで：=Solo uno de cada tipo:
+0x1c97a 魔法=Magi | アイテム=Objeto | ピンチコ―ル=Auxilio | 死=Mu
+0x1c9c6 ．=. | キルタイムカウント=Tiempo de muertes | キルボ―ナス=Bonus bajas
+0x1c9e8 タイムボ―ナス=Bonus tiempo | ト―タル=Total
+0x1ca4d 作戦指示=Órdenes | 魔法[4b]技命令=Magia/Técn. | 道具=Obj. | 能力=Dato
+0x1ca6d 糧動指示=Moverse
+0x1ca77 行動指示=Actuar
+0x1ca81 回復指示=Curarse
+0x1ca95 ％で回復=% cura
+0x1ca9f 全体コマンド=Comandos
+0x1caaf 作戦指示=Órdenes | 龍般=Gral | 能力=Dato
+0x1cac3 システム=Sistema
+0x1cae6 して下さい=y pulsa
+0x1caf8 全体マップ=Mapa total | 勝利=Gana | [3b1]件=Meta
+0x1cb0a システム=Sistema | きりかえ=Cambiar
+0x1cb1c 魔[0]法=Magia | 必殺技=Técnic | 合体攻撃=Combinad | 必要メンバ―=Miembros
+0x1cb4d 勝利=Gana | [3b1]件=Meta
+0x1cb5f 全体=Todo | 個別=Uno | 命令=Ord.
+0x1cb75 攻撃指定=Atac. a | 回復=Cura | HP=PV | ％以下=% o - | 作戦=Plan
+0x1cbbc 攻=At | 防=Df | 速=Vl | 魔=Mg | 精=Mt | 幸=Sr
+0x1cc06 成=Eq | 能力=Dato | 合体攻撃=Combinad | パ―ティ=Grupo
+0x1cc1e 捨てるアイテムを選んで下さい=Elige qué objeto tirar
+0x1cc3c 捨てられませ=No se tira
+0x1cc4c 道具=Obj. | 使う=Usar | 交[3ad]=Camb
+0x1cc58 捨てる=Tirar | 葬備品=Equipo | 所持品=Bolsa | が=de | の=de | 誰と=¿Qui | す？=én?
+0x1cc76 け=a | 倉庫=Alm. | 引き出す=Sacar | 武器=Arma | 不可=No | 攻撃=Atq. | 防郡=Def. | 速さ=Vel. | 魔力=Magi | 精神=Ment | 幸運=Suer | AS=AS | 個=x
+0x1ccac はそれぞれ一つまで=: uno por tipo | その他アイテム=Otros objetos
+0x1ccce 捨ててよろしいですか？=¿Seguro que lo tiras?
+0x1ccf6 [1f0]使用=Vacío | ロ―ド=Cargar | コピ―=Copiar | 消去=Bor. | 最初から=Empezar | プレイ時間=T. jugado
+0x1cd1e [1f2]達マップ数=Mapas hechos | ファイル=Archivo
+0x1cd34 セ―ブ=Grabar | どれを？=¿Cuál? | どこに？=¿Dónde?
+0x1cd68 ファイル=Arch.
+0x1cd72 に上書きします。=: sobrescribir. | を=el
+0x1cd86 よろしいですか？=¿De acuerdo?
+0x1cda2 ファイル=Arch.
+0x1cdac をロ―ドします。=se cargará.
+0x1cdc4 ファイル=Arch.
+0x1cdce を消去します。=se borrará.
+0x1cde6 ファイルのセ―ブに失敗しました。=Error al guardar el archivo.
+0x1ce08 ファイルのデ―タがこわれています。=Datos del archivo dañados.
+0x1ce2e 糧動指示=Moverse
+0x1ce38 自動回復=Autocura
+0x1ce42 回復指示=Curarse
+0x1ce54 ％以下=% o -
+0x1ce6e 目標はここだ！=¡Meta: aquí!
+0x1ce7e 自由に動け！=¡Ve libre!
+0x1ce8e その場で待機！=¡Quieto ahí!
+0x1ceb2 ％で回復=% cura
+0x1cebc SP使え！=¡Usa SP!
+0x1cecc SP使うな！=¡No uses SP!
+0x1cede アイテム使え！=¡Usa objetos!
+0x1ceee アイテム使うな！=¡Sin objetos!
+0x1cf06 指示=Ord.
+0x1cf16 ％で回復=% cura
+0x1cf20 糧動指示=Moverse | 自動回復=Autocura | 回復指示=Curarse
+0x1cf3a SP使え！=¡Usa SP!
+0x1cf4a SP使うな！=¡No uses SP!
+0x1cf5c アイテム使え！=¡Usa objetos!
+0x1cf6c アイテム使うな！=¡Sin objetos!
+0x1cf8c 目標はここだ！=¡Meta: aquí!
+0x1cf9c 自由に動け！=¡Ve libre!
+0x1cfac その場で待機！=¡Quieto ahí!
+0x1c939 配置=Pos. | 地形確[3ca]=Ver mapa
+0x1c945 戦闘闇始=Combatir | 状=Es | 兵=Tr | 分=Mi | 秘=Se | 後の出現時間=Refuerzos en | 作戦指示=Órdenes
+8e0d2 ファイアボ―ル+3=Bola de fuego
+8e0e6 ファイアスト―ム+2=Tormenta ígnea
+8e0fa アクアスクリ―ン+2=Pantalla acuática
+8e10e サンダ―スト―ム+2=Tormenta eléctrica
+8e122 マインドブラスト+2=Onda mental
+8e136 ブリザ―ド+5=Ventisca
+8e14a ブラッドレイン+3=Lluvia de sangre
+8e15e ファントムゴア―+2=Fantasma
+8e172 式神+8=Shikigami
+8e186 ヒ―ル+7=Curar
+8e1ae キュア―+6=Sanar
+8e1c2 ヒ―ルオ―ル+4=Curar todos
+8e1d6 メガヒ―ル+5=Megacura
+8e1ea ブレスガ―ド+4=Escudo sacro
+8e1fe リカバ―+6=Recuperar
+8e212 レスキュ―+5=Rescate
+8e226 ブレスパワ―+4=Fuerza sacra
+8e23a ブレスオ―ル+4=Bendición total
+8e24e フォ―ス+6=Fuerza
+8e262 バニッシュレイ+3=Rayo desterrador
+8e276 ディバイン+5=Divino
+8e28a アシッドウィンド+2=Viento ácido
+8e29e イ―ジス+6=Égida
+8e2b2 イ―ジス2+5=Égida 2
+8e2c6 ソニックシュ―ト+2=Tiro sónico
+8e2da 真空斬り+6=Tajo de vacío
+8e2ee ハイパ―ソニック+2=Hipersónico
+8e302 バ―ンソニック+3=Sónico ardiente
+8e316 ソニックライディング+0=Jinete sónico
+8e32a 十字しゅりけん+3=Shuriken en cruz
+8e33e みじんの術+5=Pulverización
+8e352 分身斬り+6=Tajo del doble
+8e366 火走り+7=Carrera de fuego
+8e37a うつしみの術+4=Cuerpo vacío
+8e38e 影ヌイ+7=Costura sombra
+8e3a2 黒風+8=Viento negro
+8e3b6 鬼影+8=Sombra demoníaca
+8e3ca Xの字斬り+5=Tajo en X
+8e3de ア―クバッシャ―+2=Golpe de arco
+8e3f2 ホ―リ―ブレイド+2=Hoja sagrada
+8e406 ダ―クブレイド+3=Hoja oscura
+8e41a スタンブレイド+3=Hoja aturdidora
+8e42e ミネウチ+6=Golpe romo
+8e442 狼牙封殺+6=Colmillo de lobo
+8e456 ドラゴンファング+2=Colmillo dragón
+8e46a ドラゴンクライ+3=Grito de dragón
+8e47e ドラゴンスト―ム+2=Tormenta dragón
+8df7e 音速のソ―ド+10=Sword el Veloz
+8df9e 不敗の聖騎士+10=Paladín Invicto
+8dfbe 辺境の聖女+11=Santa de la Frontera
+8dfde ドラゴンバスタ―+8=Matadragones
+8dffe 閃光のシュタイア―+7=Steyr el Relámpago
+8e01e 寸断のリュウビ+9=Ryubi el Tajo
+8e03e 戦雲の女神+11=Diosa de la Guerra
+8e05e 闘将アジャックス+8=General Ajax
+8e07e 軍事大臣+12=Ministro de Guerra
+8e09e 暴れんぼうロジャ―+7=Roger el Bravo
+8e492 百鬼斬+7=Cien demonios
+8e4a6 ヒュプノショット+2=Tiro hipnótico
+8e4ba レンジプラス+4=Alcance extra
+8e4ce サウザンドアロ―+2=Mil flechas
+8e4e2 ミリオンアロ―+3=Millón de flechas
+8e4f6 エレメンタルブレッド+0=Bala elemental
+8e50a キルショット+4=Disparo mortal
+8e51e メタルグレネ―ド+2=Granada metálica
+8e532 地竜逆撃+6=Contra del dragón
+8e546 破軍闘神+6=Dios de la guerra
+8e55a 降岩の陣+6=Lluvia de rocas
+8e56e 地脈の陣+6=Veta terrestre
+8e582 奇門[2a1]甲+6=Ocho puertas
+8e596 転糧の法+6=Transferencia
+8e5aa 邪仙の法+6=Inmortal maligno
+8e5be タ―ンアンデッド+2=Exorcismo
+8e5d2 アイスキュ―ブ+3=Cubo de hielo
+8e5e6 グラビティホ―ル+2=Agujero gravitatorio
+8e5fa ギガスマッシャ―+2=Gigaaplastador
+8e60e モ―タルリング+3=Anillo mortal
+8e622 アナザディメンション+0=Otra dimensión
+8e636 ツインソニック+3=Sónico gemelo
+8e64a リブラインド+4=Libra ciega
+# Mensajes de sistema (subida de nivel)
+?0x1df0b0 上がった！=!
+?0x1df0c0 を覚えた=!(nueva)
+?0x1df0d0 は攻撃力が=: Ataque +
+?0x1df0e0 は防郡力が=: Def. +
+?0x1df100 は速さが=: Vel. +
+?0x1df120 は魔力が=: Magia+
+?0x1df140 は精神が=: Mente+
+?0x1df160 は幸運が=: Suer.+
+?0x1df170 はHPが=: PV +
+?0x1df190 はSPが=: SP +
+?0x1df1b0 最大レベルです！=¡Nivel máximo!
+?0x1df1d0 はレベル=: Nivel
+?0x1df1e0 になった！=!
+?0x1df1f0 最大HPが=PV máx. 
+?0x1df200 になった！=!
+?0x1df210 最大SPが=SP máx. 
+?0x1df222 になった！=!
+?0x1df240 攻撃力が=Ataque +
+?0x1df250 上がった=!
+?0x1df260 防郡力が=Defensa+
+?0x1df278 上がった=!
+?0x1df290 速さが=Vel. +
+?0x1df29e 上がった=!
+?0x1df2b0 魔力が=Magia+
+?0x1df2c4 上がった=!
+?0x1df2d8 精神が=Mente+
+?0x1df2ea 上がった=!
+?0x1df300 幸運が=Suer.+
+?0x1df310 上がった=!
+?0x1df4c0 はドラゴンナイトに転職できます=! puede ser Caballero dragón
+?0x1df4f0 はダ―クナイトに転職できます=! puede ser Caballero oscuro
+?0x1df510 はシャドウマスタ―に転職できます=! puede ser Maestro sombra
+?0x1df538 はスペルマスタ―に転職できます=! puede ser Maestro hechizos
+?0x1df560 はワイズマンに転職できます=! puede ser Sabio
+?0x1df580 はしかいせんに転職できます=! puede ser Ermitaño
+# Taberna
+5e9e9 コルツ+3=Colts | 戦士+5=Guerrero
+5ea19 ヘンメリ―+1=Hammer | 僧侶+5=Clérigo
+5ea49 デトニクス+1=Deton. | せんし+4=Caballero
+5ea86 ダグ+4=Dag | 戦士+5=Guerrero
+5eab6 マイア+3=Maia | アマゾネス+2=Amazona
+5eae6 ボリス+3=Boris | 魔術[286]+4=Mago
+5eb23 シ―ナ+3=Sina | 戦士+5=Guerrero
+5eb53 ジン+4=Jin | 魔術[286]+4=Mago
+5eb83 ズ―ル+3=Zool | 魔術[286]+4=Mago
+5ebc0 ド―ン+3=Dorn | サムライ+3=Samurái
+5ebf0 レナ+4=Rena | 僧侶+5=Clérigo
+5ec20 バロン+3=Barón | 戦士+5=Guerrero
+5ec5d ジ―ン+3=Jean | ナイト+4=Caballero
+5ec8d ミカ+4=Mika | ニンジャ+3=Ninja
+5ecbd ザムス+3=Zamus | 僧侶+5=Clérigo
+5ecfa リ―ザ+3=Liza | ナイト+4=Caballero
+5ed2a ビ―ン+3=Bean | スナイパ―+2=Francotir.
+5ed5a ベン+4=Ben | プリ―スト+2=Sacerdote
+?0x5e8f0 わかったわ！=¡Vale!
+?> ちょっと待っててね=Espera un poco
+?> お待たせ！=¡Listo!
+?> 今[0]酒場にいるのは=En la taberna hay:
+?> この=
+?> 人よ=.
+?> ダメね=Nada.
+?> 仲間になって=Nadie quiere
+?> くれそうな=unirse
+?> 人は=a ti
+?> いないみたい‥=, parece…
+?0x5ec40 を入手したわ！=: ¡conseguido!
+?0x5ec40 を仲間にしますか？=: ¿lo reclutas?
+?> はい=Sí
+?> いいえ=No
+?> が仲間になった！=se une al grupo!
+?> が仲間になった！=se une al grupo!
+?> はい=Sí
+?> いいえ=No
+?> ロジャ―が受ける=Lo acepta Roger
+?> ミランダが受ける=Acepta Miranda
+?> 受けない=Rechazar
+?> ロジャ―が受ける=Lo acepta Roger
+?> 受けない=Rechazar
+?> ミランダが受ける=Acepta Miranda
+?> 受けない=Rechazar
+?> 250Gの仕事=Trabajo 250G
+?> 300Gの仕事=Trabajo 300G
+?> 400Gの仕事=Trabajo 400G
+?> を手に入れた！」=: ¡conseguido!
+?> から=:
+?> Gを手に入れた！=G conseguidos!
+?> 買う=Sí
+?> 買わない=No
+?> 受ける=Acepto
+?> 受けない=Rechazar
+?> 殺す=Mata
+?> 殺さない=Perdonar
+?> のる=Sube
+?> のらない=No subir
+# Signos, elementos, órdenes
+?0x8e800 おひつじ座=Aries | おうし座=Tauro
+?> ふたご座=Gémin
+?> かに座=Cánc.
+?> しし座=Leo
+?> おとめ座=Virgo
+?> てんびん座=Libra | さそり座=Escor
+?> いて座=Sagit
+?> やぎ座=Capri
+?> みずがめ座=Acuar | うお座=Pisc
+?> 火水土風=FAgTV
+?> 目的地へ急げ=¡Al destino!
+?> SP使うな=Sin SP
+?> 回復のみSP使用=SP solo cura | 防郡しろ=Defen
+?> 接近するな=Distancia
+?> アイテム使うな=Sin objetos
+?> その場で待ち状せ=Emboscada | 自由に動け！=¡Ve libre!
+?> 目標はここだ！=¡Meta: aquí!
+?> その場で待機！=¡Quieto ahí!
+?> SP使え！=¡Usa SP!
+?> SP使うな！=¡No uses SP!
+?> アイテム使え！=¡Usa objetos!
+?> アイテム使うな！=¡Sin objetos! | 定義なし=Ninguna
+?> マスタ―=Dueño
+?> 老人=Viej
+?> 若い=Jove
+# Mensajes de combate (0x41400) y de objetos (0x1ad400): sustitución en toda la zona
+*41400-41700 戦闘をかいしします！！=¡A luchar!
+*41400-41700 目標にとうちゃくしました。=¡En la meta!
+*41400-41700 マップクリア―！！！=¡Mapa superado!
+*41400-41700 一騎打ちを受けますか？=¿Aceptas el duelo?
+*41400-41700 はい=Sí
+*41400-41700 いいえ=No
+*41400-41700 はレベル=!: Nivel
+*41400-41700 になった！=!
+*41400-41700 上がった！=!
+*41400-41700 を覚えた！=!: nueva!
+*41400-41700 最大HPが=!PV máx.: 
+*41400-41700 最大SPが=!SP máx.: 
+*41400-41700 攻撃力が=Ataque +
+*41400-41700 防郡力が=Defensa+
+*41400-41700 速さが=Vel. +
+*41400-41700 魔力が=Magia+
+*41400-41700 精神が=Mente+
+*41400-41700 幸運が=Suer.+
+*1ad400-1ad800 上がった！=!
+*1ad400-1ad800 攻撃力が=Ataque +
+*1ad400-1ad800 防郡力が=Defensa+
+*1ad400-1ad800 速さが=Vel. +
+*1ad400-1ad800 魔力が=Magia+
+*1ad400-1ad800 精神が=Mente+
+*1ad400-1ad800 幸運が=Suer.+
+*1ad400-1ad800 最大HPが=!PV máx.+
+*1ad400-1ad800 最大SPが=!SP máx.+
+# Fecha, nombre y resultados
+*1def60-1df010 MONTH=MES
+*1def60-1df010 DAY=DÍA
+?0x1df000 OK？=!¿Vale?
+?> YES=Sí
+?> NO=No
+?> NAME=!Nombre
+*1c101-1c160 NO[0]DEATH=!SIN BAJAS
+*1c101-1c160 PARFECT[0]CLEAR=!VICTORIA PERFECTA
+*1c101-1c160 DEATH[0]COUNT=MUERTES
+*1c101-1c160 ESCAPE[0]COUNT=HUIDAS
+*1c000-1d000 HP=PV
+*1c150-1c210 JANUARY=ENE
+*1c150-1c210 FEBRUARY=FEB
+*1c150-1c210 MARCH=MAR
+*1c150-1c210 APRIL=ABR
+*1c150-1c210 MAY=MAY
+*1c150-1c210 JUNE=JUN
+*1c150-1c210 JULY=JUL
+*1c150-1c210 AUGUST=AGO
+*1c150-1c210 SEPTEMBER=SEP
+*1c150-1c210 OCTOBER=OCT
+*1c150-1c210 NOVEMBER=NOV
+*1c150-1c210 DECEMBER=DIC

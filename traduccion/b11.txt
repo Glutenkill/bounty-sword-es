@@ -1,0 +1,729 @@
+@0x28c0bb
+>{ff28}
+¡Ya lo entiendo! ¡Es el arma antigua federal!
+
+@0x28c11f
+>{ff1f}
+Esto es… un arma antigua.
+
+@0x28c13d
+>Robun
+¡Maravilloso! ¡¿Las marionetas de los dioses?!
+Con este poder…
+
+@0x28c1c5
+>Oscuro
+Vaya, probaba el Titán 1 y tenemos visitas…
+¡Titán 1! ¡Aniquila a los rebeldes!
+
+@0x28c27d
+>{ff28}
+¿Titán 1…? Es el nombre de esa arma.
+
+@0x28c2af
+>{ff1f}
+Si tiene nombre, es un objeto. ¡Se puede vencer!
+
+@0x28c327
+>{ff1f}
+…¡¿No?!
+
+@0x28c33f
+>Oscuro
+¡Vamos, carbonízalos!
+
+@0x28c371
+>Mech-1
+…………
+
+@0x28c38f
+>Oscuro
+¡¿I-imposibleeee?! ¡¿El control… aún… es… imperfecto…?!
+
+@0x28c3f9
+>{ff28}
+¡¿Esa máquina ha disparado a los suyos?!
+
+@0x28c421
+>{ff1f}
+Usan algo desenterrado. Tenía que fallar.
+
+@0x28c46f
+>Mirand
+¡Si tenemos cuidado con esa luz…!
+
+@0x28c4a1
+>Steyr
+¡Aunque sea divino, un arma es una herramienta!
+
+@0x28c503
+>Mauser
+¡Más grande que un dragón! ¡Más divertido!
+
+@0x28c559
+>Atenea
+¡Todo lo de este mundo se puede cortar!
+
+@0x28c5c1
+>{ff1f}
+Antes de atacar, su ojo brilla. Cuidado.
+
+@0x28c615
+>{ff28}
+¡Mirad! ¡El titán… se está… desvaneciendo…!
+
+@0x28c647
+El arma definitiva federal: el titán…
+El enemigo lo llamó Titán 1.
+Si los doce poderes de Dark Lord son titanes…
+¿Habrá que vencer a once máquinas más?
+La lucha infernal acaba de empezar…
+
+@0x28c779
+>Tío
+¡¿Q… qué demonios es ese monstruo mecánico?!
+
+@0x28c7db
+En un oasis hallamos al pueblo del desierto.
+
+@0x28c83b
+El pueblo del desierto
+
+@0x28c849
+>{ff28}
+<NAME>, el pueblo del desierto acampa en el oasis.
+
+@0x28c88b
+>Roger
+Quizá consigamos información.
+
+@0x28c8cb
+>Ryubi
+La bendición del desierto…
+
+@0x28c8f3
+>Tsuki
+No parece una trampa. Bah, qué aburrido…
+
+@0x28c939
+>Mauser
+¡Primero agua y comida! ¡Vamos, todos!
+
+@0x28c983
+>Atenea
+…Qué hombre más vulgar…
+
+@0x28c9ab
+>{ff1f}
+Veamos. Esto ya es el corazón federal. Cuidado…
+
+@0x28ca01
+>Chico
+¡Messina es famosa por su música! ¡Seré bardo!
+
+@0x28ca75
+>Chico
+Ay… Yo también quiero un buen laúd…
+¿Le gusta la música? ¡Conocí a un bardo viajero!
+Iba a cruzar el mar hasta la Meseta de Spania.
+¿Su nombre…? ¡Eso! ¡Fa… algo!
+Con un laúd, ¿podría ser bardo? Lo quiero…
+
+@0x28cc01
+>Joven
+Te arrastran a la guerra si tienes qué perder.
+Te arrastran si tienes algo que proteger.
+Por eso vivimos en este desierto sin nada.
+
+@0x28ccf3
+>Joven
+¡Ah, no entréis de golpe!
+
+@0x28cd29
+>{ff28}
+¡Anda! ¡¿Esconde dinero bajo el suelo?!
+
+@0x28cd7f
+>Joven
+…No se lo digáis a los míos, que les sermoneo…
+A cambio, tomad esto…
+
+@0x28ce0f
+>Joven
+No le contéis a nadie aquello.
+
+@0x28ce43
+>Docto
+…Del desierto lo sé todo, hasta el número de granos de arena…
+¿Qué quieres saber?
+!Algo divertido
+!Algo picante
+!Algo rentable
+!{ff14}3{ff00}
+
+@0x28cf15
+>Docto
+¡En el desierto no hay diversión!
+Pero en la capital habrá una gran fiesta.
+En luna nueva despertará un dios.
+
+@0x28cfdb
+>Docto
+¡En el desierto no hay nada picante!
+¡En Padua vive sola una chica guapísima!
+¡Y allí aparece el legendario dragón oscuro!
+Quien lo venza obtendrá un tesoro increíble…
+
+@0x28d105
+>Docto
+¡En el desierto no hay negocio!
+Hay 12 anillos legendarios con poder divino.
+¡Reúne los 12 y tendrás el arma de los dioses!
+
+@0x28d217
+>Docto
+¡Un anillo estaba aquí! ¡El desierto tiene algo!
+
+@0x28d287
+>Mayor
+Rezamos a esta estatua por nuestra caravana.
+¿Rezáis vosotros por vuestro viaje?
+
+@0x28d33d
+Dejamos el oasis y nos adentramos en la Federación…
+Solo pensaba en rescatar a {ff31} cuanto antes.
+
+@0x28ddc9
+El desierto no tiene fin…
+Es una fortaleza natural ante la Federación.
+Mientras, ellos traman sus terribles planes…
+Empezaba a impacientarme.
+…Qué curioso. Fui líder rebelde por casualidad.
+¿Estará cambiando algo dentro de mí…?
+
+@0x28df51
+El demonio furioso
+
+@0x28df61
+>{ff28}
+¡<NAME>, federales! ¡Una manada de gigantes!
+
+@0x28dfa7
+>Fausto
+¿Gigantes? La Federación lo usa todo.
+
+@0x28e01f
+>Tsuki
+Jejeje… Gigantes. Me hierve la sangre.
+
+@0x28e067
+>Robun
+Gigantes guerreros… Una unidad poderosa sin esfuerzo…
+
+@0x28e0d5
+>Mirand
+No quiero matarlos, pero si nos cierran el paso…
+
+@0x28e14b
+>Steyr
+¡Qué grandes! ¡Imposible fallarles!
+
+@0x28e197
+>Atenea
+¿Tú crees?
+
+@0x28e1b9
+>{ff1f}
+¡Bien, vamos!
+
+@0x28e1d3
+>Gigant
+¡Guhaah…! ¡¿Un poco más… y habría usado eso…!
+
+@0x28e237
+>{ff28}
+¡¿Un monstruo mecánico?! ¡¿Lo esperaban?!
+
+@0x28e297
+>{ff1f}
+Es esa arma llamada titán.
+
+@0x28e2b9
+>{ff28}
+¡Será el Titán 2!
+
+@0x28e2df
+>{ff1f}
+¡Cuidado con cada uno de esos ocho brazos!
+
+@0x28e315
+>Robun
+¡¿Inmune a la magia?! ¡El arma suprema!
+
+@0x28e37f
+>{ff1f}
+Escudo antimagia. ¡Usad técnicas o golpes!
+
+@0x28e3d9
+>Fausto
+…Un escudo antimagia.
+Jeje, no está mal. Un arma con barrera antimagia…
+
+@0x28e467
+>{ff1f}
+La magia no le afecta. ¡Técnicas o golpes!
+
+@0x28e4a9
+>{ff28}
+¡¿La… magia… no le afecta?!
+¡¿Una máquina con escudo antimagia?!
+
+@0x28e5a3
+>{ff1f}
+Ha sido una batalla dura…
+
+@0x28e5c7
+Con mucho esfuerzo, vencimos al titán.
+Dark Lord habló de doce poderes oscuros.
+Un enorme poder oscuro… Subestimé esta guerra.
+El mundo va hacia la destrucción. ¿Estaba escrito?
+¿El rapto de {ff31}, los rebeldes… todo escrito?
+Si es así, el destino es…
+
+@0x28e799
+>Merca.
+Yo mercader viajero. En este desierto no hay gente. Negocio nada.
+¿Tú compras?
+!Pócima
+!Grimorio antiguo
+!{ff14}2{ff00}
+
+@0x28e831
+>Merca.
+Eso 5000G.
+
+@0x28e857
+>Merca.
+Eso 120G.
+
+@0x28e87b
+>Merca.
+…Lo siento.
+
+@0x28e89d
+>Merca.
+¿Lo dejas?
+
+@0x28e8bd
+>Merca.
+Dinero no llega.
+
+@0x28e8df
+>Merca.
+Eso ya no hay.
+
+@0x28e905
+El río Abadán, único verdor del desierto.
+Pero es el corazón federal. No hay tiempo.
+Como suponía, también había enemigos.
+
+@0x28e9e5
+El inmortal
+
+@0x28e9f5
+>{ff28}
+¡<NAME>, una emboscada enemiga!
+
+@0x28ea1f
+>{ff1f}
+…¿Magos? Entonces, cuerpo a cuerpo.
+¡Bien, vamos!
+
+@0x28ea85
+>{ff1f}
+¡¿Qué poder es este?!
+
+@0x28eaa5
+>Fausto
+No es magia. Quizá un arte secreto oriental…
+
+@0x28eaed
+>Robun
+¡E… eso es! ¡La hechicería del Shikaisen!
+¡La cumbre de las artes inmortales! ¡Con ese poder…!
+
+@0x28eba5
+>{ff1f}
+¡¿El Shikaisen?!
+
+@0x28ebc3
+>Robun
+¡El inmortal supremo que venció a la muerte!
+
+@0x28ec3d
+>Brujo
+…¡¿Kuoaaaoh?! ¡¿Mi cuerpo inmortal era imperfecto?!
+…Algún día… venceré… a la muerte… ya… veréis…
+
+@0x28ecfd
+>{ff28}
+¡Lo conseguimos, <NAME>!
+…¡¿Mira allí?! ¡El enemigo ha soltado un objeto!
+
+@0x28ed61
+>Robun
+¡El arte del Shikaisen! Vine buscándolo.
+
+@0x28edc1
+>{ff28}
+¿Qué quieres decir?
+
+@0x28eddd
+>Robun
+…Siento habéroslo ocultado.
+En mi patria hay una larga guerra.
+Buscaba armas poderosas para acabarla.
+El arte del Shikaisen era una de ellas…
+Alguien lo robó de oriente y se perdió su rastro.
+
+@0x28ef57
+>{ff1f}
+¿Y de paso, los secretos de las armas federales?
+
+@0x28efb5
+>Robun
+…………
+Digno de usted, señor <NAME>. No se le escapa nada.
+En efecto, así es. ¿Me echará del grupo por ello?
+
+@0x28f065
+>Robun
+…No hay más remedio.
+Aquí nos despedimos. Suerte, señor <NAME>…
+
+@0x28f0d9
+>{ff28}
+¿Seguro, <NAME>?
+
+@0x28f0fb
+>{ff1f}
+Cada uno tiene su propio camino.
+
+@0x28f125
+>{ff1f}
+Ahora tú también eres uno de los nuestros…
+Confío en ti.
+
+@0x28f16d
+>Robun
+Muchas gracias.
+
+@0x28f199
+Monstruos, magos y titanes antiguos…
+El poder federal no parecía tener fin.
+¿Qué destino nos espera a los rebeldes…?
+
+@0x28f275
+La Cordillera del Atlas: el escudo de la Federación.
+El desierto al norte y esta gran cordillera…
+Gracias a ellos, la capital nunca fue atacada.
+Hasta ahora. Nos acercamos a su garganta.
+
+@0x28f3cf
+La Cordillera del Atlas
+
+@0x28f3e1
+>{ff28}
+¡Uau! Para los que no voláis, será duro.
+
+@0x28f443
+>{ff1f}
+Métete en tus asuntos.
+
+@0x28f461
+>{ff1f}
+¡Ahí viene el enemigo!
+…Eso es un titán.
+
+@0x28f499
+>{ff28}
+¡Qué horror!
+¡El titán los controla! ¡Rápido, vencedlo!
+
+@0x28f515
+>{ff1f}
+…El titán los manipula.
+¡Cuidado! ¿Solo venciendo al titán se rompe?
+
+@0x28f597
+>{ff28}
+¡Lo conseguimos, <NAME>! ¡Titanes destruidos: {ff2b}!
+
+@0x28f5d7
+>{ff1f}
+Era un enemigo molesto.
+
+@0x28f5f9
+Esquivando ataques, cruzamos la cordillera…
+
+@0x28f637
+>Mont.
+Encontré un objeto raro y lo vendí bien.
+El mercader volvió a… ¿Ra-meta… Ra-tal…?
+
+@0x28f701
+>Merca.
+Volví del desierto sin ganas de trabajar.
+Vienes del desierto, ¿no? Descansa.
+Bueno, no. Si quieres esto, te lo vendo.
+!Arte sombrío 10000G
+!{ff14}1{ff00}
+
+@0x28f817
+>Merca.
+Soy mercader. Quizá vuelva a intentarlo.
+
+@0x28f86d
+>Merca.
+Vale. No querrás comprarle nada a alguien como yo.
+
+@0x28f8bd
+>Merca.
+No te llega el dinero.
+
+@0x290400
+>{ff1f}
+Los campos de East End…
+Con la invasión, hasta aquí llegan los bandidos.
+Poca cosa, pero quizá rivales a mi altura hoy.
+Así he vivido. Ayer, hoy… y seguramente mañana…
+
+@0x290540
+=『Cazarrecompensas』
+
+@0x290558
+>{ff28}
+¡Ya vienen, <NAME>! ¡Bandidos!
+Son débiles, pero van en grupo. ¡Que no te rodeen!
+¡En la colocación decides cómo actuáis y os curáis!
+¡Con "Iniciar combate" empieza la batalla!
+Sin SP no podrás usar técnicas ni magia. ¡Cuidado!
+¡Elige formación y acabemos con ellos!
+
+@0x290732
+>{ff28}
+¡<NAME>! ¡Si te atacan, bajan tus PV, tu vida!
+¡El número indica el daño recibido!
+¡La barra indica los PV que te quedan!
+¡Si tus PV llegan a 0, pierdes!
+¡Pulsa A para técnicas, magia, objetos o moverte!
+El tiempo se detiene y das órdenes libremente.
+¡Solo un experto manda donde cuenta cada segundo!
+
+@0x29097c
+>{ff28}
+¡Así puedes centrarte en un solo enemigo!
+
+@0x2909ba
+>{ff28}
+¡Así puedes moverte adonde quieras!
+
+@0x2909fa
+>{ff28}
+Los SP mueven magia y técnicas. ¡No los gastes!
+
+@0x290a5e
+>{ff28}
+Hay objetos de un uso y de varios. SELECT: info.
+
+@0x290ace
+>{ff28}
+¡Los combos requieren compañeros!
+
+@0x290b44
+>{ff28}
+¡La buena estrategia lleva a la victoria!
+
+@0x290b80
+>{ff28}
+¡Así moriremos! ¡Retirémonos!
+¡"Retirada" te saca del mapa enseguida!
+Empezarás de nuevo, ¡pero conservarás la EXP!
+
+@0x290c7e
+>{ff28}
+¡Sin PV, <NAME>! ¡Retirémonos!
+
+@0x290cc8
+>Ladrón
+¡Grrr…! ¡¿Qué fuerza?! ¡No eres un simple mercenario!
+
+@0x290d42
+>Líder
+¡¿Atascados con uno solo?! ¡Rodeadlo y matadlo!
+
+@0x290db0
+>Líder
+¡A-así que tú eres el famoso <NAME>…!
+¡Es verdad, eres fuerte! …¡Tanto como dicen!
+P-pero la Federación ya está a las puertas…
+…¡Ugh! Rheinmetal está acabado de todas formas…
+
+@0x290f20
+>{ff1f}
+Lo siento, eso no es asunto mío.
+
+@0x290f62
+>Líder
+Ugh… Digno de <NAME>, el asesino de aliados…
+
+@0x290faa
+>{ff28}
+<NAME>… No hagas caso de lo que dice un bandido…
+
+@0x290ffa
+>{ff1f}
+Tranquila, Tetis.
+Soy <NAME>, el asesino de aliados…
+
+@0x29107e
+La invasión de Ordoba, el destino de Rheinmetal…
+Eso es cosa de caballeros. Yo vivo al día.
+Solo busco vivir día a día.
+
+@0x29115c
+>Abuelo
+Con tantos bandidos, el país se hunde…
+¿Los débiles solo pueden esperar la muerte…?
+
+@0x2911d8
+>Abuelo
+Cuidado. Muchos bandidos son peligrosos…
+Si no quieres morir, lleva hierbas…
+Nosotros ni dinero tenemos para hierbas…
+>Abuelo
+¿Te vas…? Hoy enterramos a nuestro nieto…
+
+@0x29132a
+>Colts
+¿Tú cazando bandidos por el país?
+
+@0x2913a2
+>{ff1f}
+¿Por el país? Ja. Pagaban bien.
+
+@0x2913e6
+>Colts
+Si pagan, vamos al infierno. Solo tenemos la vida.
+Dicen que es un trabajo gordo. ¿Te echo una mano?
+
+@0x2914c8
+>Colts
+¿Qué pasa, <NAME>? ¿Ya necesitas ayuda?
+Somos viejos amigos. Podría echarte una mano…
+
+@0x291568
+>Colts
+Buena respuesta. Tan buena como este vino.
+
+@0x2915a0
+>{ff1f}
+Pero no esperes gran cosa del reparto.
+
+@0x2915cc
+>Colts
+¡Qué cosas dices! ¿No dicen que el tacaño muere joven?
+
+@0x29161a
+>{ff1f}
+Vivir tanto como tú tampoco parece que traiga nada bueno.
+
+@0x291668
+>Colts
+Vale. No te pases: solo los vivos beben buen vino.
+
+@0x2916e0
+>{ff1f}
+Ya veremos…
+
+@0x2916fa
+>Hammer
+¿El asesino de aliados y el viejo cazador juntitos?
+
+@0x29176c
+>{ff1f}
+Bah, si es Hammerli. ¿Y tú fuiste monja?
+
+@0x2917b2
+>Hammer
+Qué cosas dices… Me debes una de lo de Portland.
+
+@0x291820
+>{ff1f}
+¿Ah, sí…?
+
+@0x291840
+>Hammer
+Jeje, sigues igual. Si quieres, me uno a vosotros.
+Con mi magia curativa todo será más fácil, ¿eh?
+
+@0x29190a
+>Hammer
+Jijí, el gran <NAME> lo está pasando mal.
+Con mi magia curativa todo será más fácil, ¿eh?
+
+@0x2919bc
+>Hammer
+Con lo que me debes, ¿a medias?
+
+@0x291a14
+>{ff1f}
+Bueno, me lo pensaré…
+
+@0x291a36
+>{ff28}
+¡Esta mujer me cae fataaal!
+
+@0x291a5a
+>Hammer
+Te espero aquí. Avísame si cambias de idea.
+
+@0x291abe
+>{ff28}
+¡Bleee! ¡Esa mujer me cae fatal!
+
+@0x291ae8
+>Soplón
+¡<NAME>! ¡Gracias a la Federación, el negocio va bien!
+El reino paga lo que la Orden no hace.
+¿Qué encargo quieres oír?
+
+@0x291bca
+>Soplón
+Los bandidos de East End huyeron a Blackburn.
+¡Aniquilarlos se paga a 250G!
+¿Aceptas el trabajo?
+
+@0x291cac
+>Soplón
+Atacaron el puesto fronterizo, al norte.
+El reino paga 300G por investigarlo.
+¿Aceptas el trabajo?
+
+@0x291d96
+>Soplón
+Dicen que hay federales en el Bosque del Lobo…
+La Orden no da abasto. El reino paga 400G.
+¿Aceptas el trabajo?
+
+@0x291e98
+>Soplón
+Ve ya. Al volver, te daré la recompensa.
+
+@0x291f06
+>Soplón
+Bueno, como quieras. Si cambias de idea, vuelve.
+
+@0x291f4e
+>Soplón
+Es el último trabajo. Te lo repito; piénsalo.

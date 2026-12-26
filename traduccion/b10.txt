@@ -1,0 +1,722 @@
+@0x2868ed
+>{ff1f}
+…Puede ser.
+
+@0x286907
+>Mando
+Q-qué fuerte… Pero estoy satisfecho…
+Serví a otro señor, pero al final, como samurái…
+muero… cruzando espadas… satisfecho…
+
+@0x286a19
+El orgullo del caballero, del samurái… Admirable.
+Pero ¿de qué sirve morir? ¿Y aun así satisfecho?
+Es matar o morir. El orgullo no sirve de nada…
+El Invicto, el Maestro de la Espada.
+Dejé ese nombre hace mucho. Hace diez años…
+
+@0x286bbb
+>Moza
+Oye, ¿lo sabes?
+
+@0x286be1
+>Moza
+Si usan algo así, este mundo desaparecerá…
+
+@0x286c33
+>Moza
+La Federación despertó un arma de los dioses…
+Rompía montañas y borraba islas.
+
+@0x286d11
+>Vecino
+¿Sagrada Federación? ¿Hijos de dioses? ¡Bah!
+¡Los dioses nos dieron la tierra a cambio de paz!
+
+@0x286de7
+>Vecino
+Aunque otro país con ese poder haría igual.
+
+@0x286e5d
+De camino a los Rifeos, la aldea maldita.
+¿Es esta aldea quemada el futuro de Rheinmetal?
+Solo flotaba el olor de la muerte.
+
+@0x286f23
+Vagando, llegamos a la aldea maldita.
+¿Es esta aldea quemada el futuro de Rheinmetal?
+
+@0x286fad
+La aldea maldita
+
+@0x286fbb
+>{ff31}
+…Qué horror.
+
+@0x286fdf
+>{ff28}
+La quemaron con gente dentro…
+Miremos. Quizá quede alguien con vida…
+
+@0x287093
+>{ff28}
+Qué horror… La quemaron con gente dentro…
+Miremos. Quizá quede alguien con vida…
+
+@0x287149
+>Chico
+Estaba en el bosque cogiendo frutos…
+¿Por qué queman el pueblo? ¿Y mamá?
+
+@0x287217
+>{ff28}
+¡Federales, <NAME>! ¡Ellos quemaron el pueblo!
+
+@0x287275
+>Adalid
+¡Ja, otro pringado! ¡Suelta el dinero!
+
+@0x2872dd
+>{ff1f}
+…Si lo quieres, quítaselo a mi cadáver.
+
+@0x287311
+>Adalid
+Bah, pues eso haré.
+
+@0x287343
+>{ff28}
+Hola, ¿hay alguien?
+
+@0x28736d
+>Viejo
+¿Federales? ¡Aquí no entráis! ¡Fuera!
+
+@0x2873bb
+>Tropa
+M-maldita sea… No lo hacemos… por gusto…
+
+@0x287413
+Era un ejército local, perdido tras la conquista…
+Por todas partes, el destino de la gente chirría…
+¿O será un destino ya escrito?
+
+@0x2874ff
+Volvimos a visitar la aldea convertida en tierra maldita…
+
+@0x28753f
+La aldea maldita… otra vez
+
+@0x287555
+>Viejo
+Lo he visto… Habéis vengado al pueblo…
+Por aquí me tienen por sabio. Venga, preguntad lo que queráis.
+!Los rebeldes
+!La Federación
+!Las armas antiguas
+!{ff14}3{ff00}
+
+@0x28763f
+>Viejo
+Aún resisten en la fortaleza, pero caerán.
+Son nuestra única esperanza. Ojalá aguanten…
+
+@0x287707
+>Viejo
+Ahora usan hasta monstruos de leyenda.
+Así los humanos no tenemos ninguna opción.
+
+@0x2877ad
+>Viejo
+La Federación despertó un arma de los dioses…
+Pero hay dioses malos y dioses buenos.
+Donde hay luz hay sombra.
+Algo habrá que se oponga a sus armas…
+
+@0x287907
+>{ff28}
+¡Hola, pequeño! ¿Estás bien? ¿Estás ahí?
+
+@0x28794b
+>Chico
+¡Hasta que vuelva mamá, yo protejo la casa!
+¡Venga quien venga, no pienso abrir la puerta!
+
+@0x2879e5
+>{ff28}
+Pobrecillo… ese niño…
+
+@0x287a0d
+>{ff28}
+¡Mira, <NAME>! ¡Quedan federales sueltos!
+
+@0x287a69
+>{ff1f}
+Con estos no se puede hablar.
+
+@0x287a8f
+>{ff28}
+No queda… otra.
+
+@0x287aaf
+>Roger
+¡Malditos! ¡Vengaré a los aldeanos!
+
+@0x287b0b
+>Mirand
+Imperdonable. Vivir sacrificando a otros…
+
+@0x287b77
+>Tropa
+¡M… maldición…! No lo hacemos… por gusto…
+
+@0x287bd7
+Aquel huérfano y aquel soldado solo son un fragmento.
+La tristeza va a cubrir todo el continente.
+>Viejo
+Los rebeldes huyeron a Midgard.
+El ataque acabó con sus mejores hombres.
+¿Un ejército improvisado no puede con ellos?
+>Viejo
+Si te unes a los rebeldes, les ayudarás mucho.
+>Viejo
+No es gran cosa, pero llévate esto.
+
+@0x287e2d
+La Gran Llanura de Erz: tierra inmensa y oxidada…
+Conozco bien esta tierra. Jamás la olvidaré…
+La memoria no se borra; se aferra al corazón.
+
+@0x287f57
+El campo de batalla del recuerdo
+
+@0x287f67
+>{ff28}
+¡Mira! ¡Montones de federales junto a los Rifeos!
+
+@0x287fd7
+>{ff1f}
+La guerra llama a la guerra, ¿eh?
+
+@0x288001
+>{ff28}
+Claro, aquí fue donde luchaste hace diez años, <NAME>…
+
+@0x288049
+>{ff1f}
+Agua pasada. Ahora es una base de suministros.
+
+@0x28808b
+>Daniel
+Lo sabía… Has cambiado mucho, pero eres <NAME>.
+
+@0x2880eb
+>{ff1f}
+…Así que eras tú, Daniel…
+
+@0x288121
+>Daniel
+Jeje… ¡Quién diría que te tendría enfrente!
+
+@0x288199
+>{ff1f}
+Diez años bastan para que la gente cambie.
+
+@0x2881df
+>Daniel
+Supe que eras cazarrecompensas. Cómo has caído.
+¡Serías general federal! ¿Te unes a nosotros?
+
+@0x2882b1
+>Daniel
+…¡Te unes! ¡Revivamos aquellos días gloriosos!
+
+@0x288327
+>{ff1f}
+Ni hablar… Es imposible, Daniel.
+Los días pasados no vuelven jamás…
+
+@0x2883c3
+>Daniel
+¡¿Por qué eres fiel al reino que nos abandonó?!
+
+@0x288439
+>{ff1f}
+No es lealtad. Pero no me uniré a la Federación…
+
+@0x288475
+>Daniel
+Entonces tendré que matarte… ¿Aceptas un duelo conmigo?
+
+@0x2884db
+>Daniel
+¡Jajaja…! ¡Diez años después me hierve la sangre!
+
+@0x288543
+>Daniel
+¡Dejaste el orgullo de caballero y de guerrero!
+…Ahora soy oficial federal y tú, un mercenario…
+¡Zanjémoslo con las espadas!
+
+@0x28864d
+>Daniel
+¡El tajo de vacío! ¿Te acordabas, <NAME>?
+
+@0x288691
+>Daniel
+¡Quizá viví diez años solo para vencerte!
+
+@0x2886fb
+>Daniel
+¡Qué fuerte! ¡No has cambiado en diez años!
+
+@0x288749
+>Daniel
+Te envidiaba. Envidiaba tu nombre de Invicto.
+¡Siempre a la sombra de Ajax y de ti!
+
+@0x28881f
+>Daniel
+La espada no miente… …No has cambiado… nada…
+Me alivia… Tu espada… es… la del Invicto…
+Así está bien… ¿no, <NAME>…?
+…
+
+@0x288935
+>Colts
+Seguro que quería volver a su tierra, Rheinmetal.
+
+@0x28898d
+>Hammer
+Luchar entre antiguos compañeros… Qué estupidez…
+
+@0x2889ef
+>Roger
+Era de la legendaria XVII Orden.
+
+@0x288a4f
+>Mirand
+Recemos… Ahora solo por que termine la guerra.
+
+@0x288a97
+>{ff31}
+No quiero ver… más luchas como esta…
+
+@0x288ad7
+¿Aquel sueño de diez años era para este día?
+…Sí. Los engranajes del destino nunca fallaron.
+Siempre marcaron nuestro destino…
+Nadie escapa. Ni yo, ni Daniel, ni nadie.
+
+@0x288c3b
+>{ff28}
+¡Mira! ¡Quedan suministros federales!
+
+@0x288c77
+Midgard: el gran cruce de caminos de Europea…
+En apariencia, bajo dominio federal.
+En secreto, toda la ciudad ayudaba a los rebeldes.
+Ese secreto traería la matanza a Midgard.
+
+@0x288dc5
+El caballero oscuro
+
+@0x288dd5
+>{ff28}
+¡Qué horror, <NAME>! ¡¿Atacan la ciudad?!
+
+@0x288e11
+>{ff1f}
+¿Llegamos tarde…?
+
+@0x288e2f
+>Roger
+¡Maldición! ¡Descubrieron el secreto!
+
+@0x288e8b
+>Mirand
+Dios… ten piedad de quien ataca a inocentes…
+
+@0x288ee9
+>Mauser
+¡Qué salvajada! ¡La Federación es brutal!
+
+@0x288f53
+>{ff1f}
+No podemos mirar hacia otro lado. ¡Vamos!
+
+@0x288f7d
+>D.Lord
+¿Vaya? No esperaba a alguien así entre rebeldes…
+¡El Caballero Invicto, el Maestro de la Espada!
+
+@0x28901d
+>{ff1f}
+Tú eres…
+
+@0x289035
+>Roger
+¡¿Dark Lord, el general más fuerte, aquí?!
+
+@0x2890b1
+>Sombra
+Señor guerrero, déjemelo a mí.
+No hace falta que usted se moleste con esta morralla.
+
+@0x289139
+>D.Lord
+Jeje… Venceros no me daría mérito…
+¡Te lo dejo a ti!
+<NAME>, si eres el Invicto, nos volveremos a ver.
+…Hasta luego.
+
+@0x28922d
+>{ff1f}
+Ese hombre… es fuerte… Muy hábil…
+
+@0x28926b
+>{ff28}
+¡<NAME>! ¡Ahí vienen!
+
+@0x28928f
+>Sombra
+¡¿Qu-qué…?! ¡Estos son… dis… tin… tos… ¿guoah?!
+
+@0x2892fb
+>{ff28}
+¡El enemigo ha sido aniquilado!
+
+@0x289319
+>Mirand
+Ah, esto también es obra de Dios…
+
+@0x289361
+>{ff1f}
+¡Bien, entremos en la ciudad!
+
+@0x28937f
+>{ff28}
+¡Menos mal! ¡Mucha gente está a salvo!
+
+@0x2893dd
+>{ff1f}
+Así podremos respirar un poco.
+
+@0x289403
+>{ff28}
+Dicen que van a invadir Rheinmetal en serio.
+
+@0x28945b
+>{ff28}
+En la Fortaleza Carmesí hay una estatua antigua.
+
+@0x2894b5
+>{ff28}
+La Federación arrasó el Reino de Romulus.
+Su bella capital es ahora una ciudad fantasma.
+
+@0x289557
+>{ff28}
+¡No parece haber información especial, <NAME>!
+
+@0x289597
+>{ff28}
+Los rebeldes se esconden aquí. ¡Y {ff31} también!
+
+@0x2895f9
+>{ff1f}
+Bueno, me alegro de que estén a salvo.
+
+@0x289617
+>{ff31}
+¿Anda? ¿Y ahora qué? ¿Vas a ser nuestro líder?
+
+@0x289661
+>{ff1f}
+Ya puestos… En el reino tampoco tengo trabajo.
+
+@0x2896c9
+>{ff31}
+¡Pues haber sido líder desde el principio!
+
+@0x28971b
+>Roger
+¡Es usted muy bienvenido!
+¡Con usted, se unirán los rebeldes dispersos!
+Soy Roger, guerrero, aprendiz de caballero.
+
+@0x289875
+>Roger
+Toda la rebelión luchará a su lado, señor <NAME>.
+
+@0x289937
+>{ff31}
+…¿Entonces a qué has venido?
+
+@0x289981
+>{ff28}
+¡Venga ya, <NAME>, deja de hacerte el duro!
+¡Has venido hasta aquí porque te preocupaba {ff31}!
+
+@0x289a09
+>Soplón
+¡<NAME>, el nuevo líder! ¡Soy el más rápido!
+Lo último sobre la Federación. ¿Lo compras?
+
+@0x289ab5
+>Soplón
+La base federal está muy, muy al sur.
+Era Ordoba, un reino pequeño sin poder…
+Se armó a lo bestia y ahora va de Sagrada Federación.
+…Huy, pero eso ya lo sabíais, claro.
+
+@0x289c3f
+>Soplón
+Han prohibido los barcos a la isla volcánica.
+…No sé para qué.
+
+@0x289cf3
+>Soplón
+¡Bloquearon el estrecho de Hércules!
+Allí pusieron una hidra, peor que un dragón…
+¡A lo bruto no hay nada que hacer!
+
+@0x289e43
+>Soplón
+La hidra tiene tres cabezas y un punto débil.
+…Aunque no sé cuál.
+
+@0x289ef1
+>Soplón
+Como quieras. ¡Si cambias de idea, vuelve!
+
+@0x289f49
+>Soplón
+No tengo nada nuevo.
+
+@0x289f7b
+Tierra olvidada al pie de los montes, hogar de sabios.
+Solo es un rumor… Nadie los ha visto.
+
+@0x28a041
+La prueba
+
+@0x28a04b
+>{ff28}
+¿Habrá sabios en un sitio tan perdido?
+
+@0x28a09f
+>{ff31}
+Si hay sabios, quizá les pida que me lean el futuro…
+
+@0x28a107
+>{ff1f}
+Déjalo. Saber el futuro no trae nada bueno.
+
+@0x28a145
+>Mirand
+Existen, pero solo reciben si lo creen necesario.
+
+@0x28a1b9
+>{ff28}
+Ojalá seamos dignos…
+
+@0x28a1f9
+>Hammer
+Dicen que los sabios eligen a quién reciben.
+
+@0x28a263
+>{ff28}
+De momento, probemos casa por casa.
+
+@0x28a2a3
+>Abuelo
+¡Aquí viven grandes sabios!
+¡No tienen por qué veros! ¡Marchaos!
+
+@0x28a351
+>Abuelo
+¡¿Habéis visto a los sabios?!
+¡En décadas de guardián, nunca vi algo así!
+
+@0x28a3df
+>Fuego
+Para vernos, reunid los anillos de los dioses…
+
+@0x28a43d
+>Fuego
+Eres el elegido, pero te faltan anillos…
+Anillos que faltan… ¡{ff2b}!
+Reúnelos y el destino nos unirá.
+
+@0x28a529
+>Fuego
+Tienes los anillos. ¡Ve a ver a mis compañeros!
+
+@0x28a59b
+>{ff28}
+¡La puerta está sellada por una fuerza invisible!
+
+@0x28a5fb
+>Viento
+Escucha, elegido de los dioses.
+La chica que viajó contigo va a ser sacrificada.
+¡Consigue la espada divina contra la oscuridad!
+Su nombre es… …la Bounty Sword…
+
+@0x28a739
+>Tierra
+Escucha, elegido de los dioses.
+Ve a Highland, islote al oeste de Rheinmetal.
+Allí te espera el señor de los sabios…
+
+@0x28a805
+>Agua
+Escucha, elegido de los dioses.
+Las doce tinieblas se unen en una oscuridad.
+Une a los doce dioses y recibe su recompensa.
+Hasta ahora solo usaste su poder protector…
+Su verdadero poder surge al unirse los doce.
+
+@0x28a97d
+>{ff28}
+Volvamos en otro momento.
+
+@0x28a9a5
+>{ff28}
+¡Deprisa, <NAME>! ¡A Highland, al oeste!
+
+@0x28aa09
+El Cabo de Iberia, tierra tranquila tras el bosque.
+Hoy es la base federal para invadir Rheinmetal.
+¿Me trajo el olor de una batalla sangrienta…?
+
+@0x28ab15
+Alas de muerte
+
+@0x28ab21
+>{ff28}
+¡Federales, <NAME>! ¡Monstruos voladores!
+
+@0x28ab85
+>{ff1f}
+De aquí salieron los que buscaban a {ff31}.
+
+@0x28abe7
+>Roger
+¡Que no se extiendan más sus garras!
+
+@0x28ac57
+>Steyr
+¡¿La unidad aérea?! ¡Déjamela! ¡Los derribaré!
+
+@0x28acd3
+>Mauser
+¡Enemigos del cielo! ¡Mauser no se acobarda!
+
+@0x28ad3f
+>Fausto
+Si conocerlos fue el destino, vencerlos también…
+
+@0x28ada7
+>Robun
+Unidad aérea… Móvil en cualquier terreno. Temible.
+
+@0x28ae17
+>{ff1f}
+Los voladores se mueven libremente. ¡Cuidado!
+
+@0x28ae61
+>Aéreo
+¿Mi gloriosa… unidad aérea…? ¡¿Im… posibleee?!
+
+@0x28aec5
+En el cabo, el olor a sangre era asfixiante.
+Hasta la lucha justa es un camino de sangre.
+¿Qué dirán de nosotros los historiadores…?
+
+@0x28afc1
+>Atenea
+…Soy Atenea, guardia de un país desaparecido.
+¿Sois rebeldes? Por favor, dejadme unirme.
+
+@0x28b08b
+>Atenea
+Muchas gracias.
+Mi hermana y yo fuimos Caballeros de Plata…
+Os seré muy útil, lo prometo.
+
+@0x28b13d
+>{ff28}
+…¿Y dónde está tu hermana?
+
+@0x28b175
+>Atenea
+Mi hermana se vendió a la Federación…
+
+@0x28b1c7
+>{ff1f}
+¿Seguro? Quizá luches contra tu hermana.
+
+@0x28b207
+>Atenea
+¡Es justo lo que quiero!
+¡Acabaré con esa necia que se vendió!
+
+@0x28b29f
+>Atenea
+¡¿Por qué no?!
+Mi hermana y yo fuimos Caballeros de Plata…
+Os seré muy útil, lo prometo.
+
+@0x28b351
+>{ff1f}
+Con nosotros quizá luches contra tu hermana.
+
+@0x28b3a9
+>{ff1f}
+Entonces no diré nada. Si quieres venir, ven.
+
+@0x28b3e3
+>Atenea
+Gracias. ¡Juro por mi espada luchar a vuestro lado!
+
+@0x28b447
+>{ff28}
+Esta es la casa de Atenea. Ya no hay nadie.
+
+@0x28be75
+En el sur nos recibió un desierto: el nido del diablo.
+Solo un nombre… Pero hallaríamos un diablo real…
+Y solo era el principio de la pesadilla…
+
+@0x28bf65
+El arma definitiva
+
+@0x28bf73
+>{ff28}
+¡¿Qué es eso?! ¡¿Un monstruo?! ¡¿Una máquina?!
+
+@0x28bfcf
+>{ff1f}
+¡¿Esta luz?! ¡¿Qué es esto?!
+
+@0x28c003
+>Roger
+…¡No podemos ganar a un arma así!
+
+@0x28c04d
+>Fausto
+¡No es magia! ¡Es un poder más terrible!
+
+@0x28b4eb
+>{ff28}
+Dioses olvidados que regían las estrellas.
+Distintos de la reliquia federal…
+Un libro antiguo dice así:
+=Oscura la tierra, maligno el cielo. Huyó el sol.
+=¡Mas mirad! Sin sol, ¡aún nos quedan las estrellas!
+=Oyeron los ruegos y bajaron como doce estatuas…
+=Son los doce dioses del zodiaco.
+!{ff04}{ff00}
+

@@ -1,0 +1,869 @@
+@0x296a5c
+>Mirand
+Son seres vivos. No me gusta matarlos sin motivo…
+
+@0x296ac0
+>Tsuki
+Qué aburrido. Bestias. No merecen la pena…
+
+@0x296b06
+>Ryubi
+Desde luego, buen lugar para pulir la técnica…
+
+@0x296b44
+>Atenea
+Quiero creer que mis artes de combate aún no han decaído.
+
+@0x296b92
+>Mauser
+¡Jeh! ¡Si no hay dragones, no pinto nada aquí!
+
+@0x296bfc
+>{ff1f}
+¡Bien, buen trabajo!
+
+@0x296c18
+>Bella
+Hoy es luna protectora; no hay monstruos.
+¿La isla volcánica? Os daré una carta.
+
+@0x296cea
+>Bella
+Me casaré con quien llegue aquí sin miedo… Jijí.
+
+@0x296d54
+>{ff28}
+¿No es el dragón oscuro de la leyenda?
+
+@0x296db2
+>{ff1f}
+Eso parece.
+
+@0x296dd4
+>Mauser
+¡¿El dragón de las tinieblas?! ¡Déjamelo!
+
+@0x296e4c
+>Atenea
+Nunca había visto un dragón así…
+
+@0x296e92
+>Tsuki
+Jejeje… ¡El dragón oscuro! ¡Lo mato yo!
+
+@0x296ee6
+>Robun
+Qué energía. Se parece al Shenlong de mi país…
+
+@0x296f4e
+>{ff1f}
+¡Bien, intentémoslo!
+
+@0x296f6e
+>Rune
+…Pero no es un rival imbatible.
+
+@0x296fa0
+>Mirand
+¡Tened cuidado de no heriros!
+
+@0x296fe2
+>{ff28}
+¡Mira! ¡Del cadáver del dragón ha salido esto!
+
+@0x29703e
+Los monstruos están más feroces. ¿Será el poder oscuro?
+¿O el mundo va solo hacia la destrucción?
+El destino obliga a las liebres a ser lobos…
+
+@0x29715c
+La Fortaleza Carmesí. Algo nos atrajo…
+Tiene muchas leyendas. Ninguna agradable.
+
+@0x297230
+La Fortaleza Carmesí
+
+@0x29723c
+>{ff28}
+¡<NAME>! ¡El enemigo viene a recibirnos!
+
+@0x29726e
+>{ff1f}
+¡Cuidado!
+
+@0x297286
+>Ryubi
+Rivales sin importancia. Los partiré en dos…
+
+@0x2972d4
+>Roger
+¡Son muchísimos! ¡Esto es algo complicado!
+
+@0x29731c
+>Mirand
+Monstruos nacidos del rencor de los muertos.
+Venzámoslos para que descansen en paz.
+
+@0x2973aa
+>Fausto
+Darles sepultura también es un destino…
+
+@0x2973f4
+Barrimos a los esqueletos…
+Aquí no hay nada. Solo una fortaleza sangrienta.
+
+@0x297492
+¿La prueba divina? Qué mala idea…
+Sobrevivimos. Y la fortaleza no volverá a teñirse.
+
+@0x297568
+>Abuela
+Dicen que aquí se arrojó un caballero famoso…
+
+@0x2975d0
+>Esquel
+…El poder… es mío… Nadie… tocará… la estatua…
+…¡Lucha!
+Si quieres… su poder… ¡lucha… conmigo… a solas!
+¡¿Quién… luchará… conmigo?!
+
+@0x2976d2
+>{ff28}
+¡¿Qué hacemos?! ¡Hay que luchar! …¿Quién irá?
+
+@0x297732
+>{ff1f}
+…Muy bien, yo seré tu rival.
+
+@0x297758
+>Roger
+¡Entendido! ¡Estaré a la altura!
+
+@0x2977b4
+>Mirand
+Entendido. Daré paz a este pobre caballero.
+
+@0x297820
+>Mauser
+¡Jeh! ¡A este saco de huesos lo dejo hecho pedazos!
+
+@0x29786c
+>Fausto
+Que él descanse también es destino.
+
+@0x2978d8
+>Steyr
+¡Entendido! ¡No puedo morir, así que ganaré!
+
+@0x297940
+>Atenea
+No se preocupe, señor <NAME>. No pienso morir.
+
+@0x297990
+>Ryubi
+El combate… será un instante.
+
+@0x2979bc
+>Tsuki
+Jejeje… Jugarse la vida me pone a mil.
+
+@0x297a1a
+>Robun
+Muy bien, déjemelo a mí.
+
+@0x297a4c
+>Rune
+Entendido. Vamos.
+
+@0x297a7c
+>Esquel
+¿Tú… morirás… a mis manos…? Tu… nombre…
+
+@0x297ae2
+>{ff1f}
+<NAME>, cazarrecompensas.
+
+@0x297b10
+>Roger
+¡Soy Roger!
+
+@0x297b32
+>Mirand
+Me llamo Miranda.
+
+@0x297b5c
+>Mauser
+¡Que no te dé un pasmo! ¡Soy Mauser, el matadragones!
+
+@0x297bb4
+>Fausto
+Fausto…
+
+@0x297bd8
+>Steyr
+Me llaman… ¡Steyr el Relámpago!
+
+@0x297c18
+>Atenea
+¡Mi nombre es Atenea!
+
+@0x297c40
+>Ryubi
+Me llaman Ryubi el Tajo…
+
+@0x297c72
+>Tsuki
+El asesino silencioso… ¡Tsukikage!
+
+@0x297ca6
+>Robun
+Soy Robun, maestro del yin y el yang.
+
+@0x297cf8
+>Rune
+¡Rune, la diosa de la guerra!
+
+@0x297d22
+>Esquel
+…Jejeje… ¡Allá voy!
+
+@0x297d4e
+>Esquel
+¡Fuerte! Sois… dignos… del poder… de los dioses…
+
+@0x2987a2
+Aquí había una aldea.
+Fue campo de batalla. Hoy es un pueblo fantasma.
+La guerra es un maremoto que se lo traga todo…
+
+@0x29889e
+Como caballero
+
+@0x2988ae
+>{ff28}
+Qué desastre…
+
+@0x2988d0
+>{ff1f}
+Estos países resistieron hasta el final.
+
+@0x298938
+>Ladrón
+¡Eh, vosotros! ¡Dejadlo todo y viviréis!
+
+@0x2989a0
+>{ff1f}
+Bandidos…
+
+@0x2989ba
+>{ff28}
+Con estos no se puede hablar. ¡No queda otra!
+
+@0x2989fc
+>Líder
+¡L-lo siento! ¡Perdonadnos la vida!
+¡Os lo ruego! ¡Tengo mujer e hijos!
+
+@0x298ab2
+>Líder
+¡L-lo siento de verdad!
+¡Quédate el tesoro del pueblo!
+¡Adiós, espadachín!
+
+@0x298b78
+>{ff31}
+…¡Son bandidos! ¡¿Por qué los dejas ir?!
+
+@0x298be2
+>{ff1f}
+Un simple capricho.
+
+@0x298c00
+>{ff31}
+Qué magnánimo. ¿Te dieron pena porque hay guerra?
+
+@0x298c78
+>{ff28}
+<NAME>… Esos bandidos eran de este pueblo.
+
+@0x298cd0
+>{ff1f}
+Sin barcas ni campos, no hay de qué vivir.
+Para sobrevivir, harán lo que sea.
+
+@0x298d94
+>{ff28}
+Vámonos, <NAME>. Aquí hace como frío.
+
+@0x298dd4
+>Líder
+…Ya me lo imaginaba. Haz lo que quieras.
+
+@0x298e16
+>{ff31}
+…Lo has matado.
+
+@0x298e3a
+>{ff1f}
+…Sí.
+
+@0x298e4e
+>{ff31}
+…Ya… claro… Era un bandido. Se lo merecía… claro.
+
+@0x298ef0
+El caballero es justo y ayuda al débil.
+¿Soy yo digno de ser caballero?
+Qué tontería. Nadie va a responder.
+
+@0x298ff0
+>{ff28}
+¡Mira, <NAME>! ¡Hay un montón de tesoros!
+
+@0x299028
+>{ff28}
+La casa está vacía.
+
+@0x29904e
+Los Caballeros Dragón: nadie sobrevive.
+Destruirla era un objetivo rebelde…
+Y Spania era paso obligado hacia la Federación.
+Fui líder por casualidad, pero toca tener valor.
+
+@0x2991c0
+La Orden de Caballeros Dragón
+
+@0x2991d2
+>{ff28}
+¡Hay un montón de monstruos voladores reunidos!
+
+@0x299212
+>Mauser
+¡¿Dragones voladores?! ¡Rivales dignos!
+
+@0x299262
+>Steyr
+¡Bombardearon Romulus! ¡Los enterraré!
+
+@0x2992da
+>Roger
+Por fin luchamos contra la orden del cielo…
+
+@0x299322
+>Robun
+La fuerza aérea será clave en el futuro.
+
+@0x299390
+>{ff31}
+¡En este terreno, los voladores tienen ventaja!
+
+@0x299402
+>{ff1f}
+La ventaja la decidimos nosotros…
+¡Vamos! ¡A distancia! ¡Magia y técnicas a fondo!
+
+@0x29948e
+>{ff28}
+¡<NAME>, refuerzos enemigos! ¡Siguen llegando!
+
+@0x2994ce
+>Roger
+¡El grueso de la fuerza aérea! ¡Caballeros alados!
+
+@0x299520
+>Mirand
+No os desaniméis. ¡Tenemos la protección de Dios!
+
+@0x29957a
+>Roger
+…¡Si no podemos con estos, no venceremos jamás!
+
+@0x2995f2
+>Atenea
+¡Exacto! ¡Un guerrero solo avanza hacia la victoria!
+
+@0x299642
+>Steyr
+¡Venid! ¡Por Romulus y por mi hermana!
+
+@0x2996b8
+>A.Aire
+…¡¿Mis ases, vencidos por gusanos del suelo?!
+¡No… me… lo… creo!
+
+@0x299746
+>Dragón
+¡¿Nuestra… gloria… …nuestras… alas… de gloria…?!
+
+@0x299792
+Arrancamos las alas a los Caballeros Dragón.
+Aun así… nosotros… los rebeldes… ¿eh?
+Si un capricho es destino, quizá deba seguirlo.
+De pronto, lo pensé…
+
+@0x299894
+>{ff28}
+¿Hay alguien? ¿Un viajero o un bardo?
+
+@0x2998f6
+>{ff1f}
+Increíble. Lo contiene, pero qué poder mágico…
+
+@0x29994a
+>Robun
+Esta energía… afilada como una espada…
+
+@0x2999b4
+>Fausto
+¿Queríais algo de mí?
+
+@0x299a08
+>Fausto
+¿Vosotros también queréis que me una a vosotros?
+
+@0x299a4a
+>Fausto
+Temo mi poder. No quiero usarlo. Marchaos…
+Es mi único modo de huir de mi destino…
+
+@0x299b0a
+>Fausto
+Ya veo. Entonces, dejadme solo, por favor.
+
+@0x299b60
+>Fausto
+Ya lo sé. ¿También queréis que me una?
+
+@0x299bbc
+>Fausto
+Temo mi poder. No quiero usarlo…
+Pero ayudaré a acabar la guerra. Lleváis una lira.
+Quien ama la música no es mala persona…
+Responded a mis preguntas.
+
+@0x299d14
+>Fausto
+¿Qué piensas de la vida humana?
+!Vale más que todo
+!Es pequeña y frágil
+!{ff14}2{ff00}
+
+@0x299d8a
+>Fausto
+¿Cómo se separan el bien y el mal?
+!Por la posición
+!Por las creencias
+!{ff14}2{ff00}
+
+@0x299dec
+>Fausto
+¿Qué es para ti la justicia?
+!Seguir a los dioses
+!Seguir mi conciencia
+!{ff14}2{ff00}
+
+@0x299e66
+>Fausto
+Para el ser humano, el sufrimiento…
+!Es necesario
+!Mejor que no exista
+!{ff14}2{ff00}
+
+@0x299eda
+>Fausto
+Y por último…
+¿Crees en el destino?
+!Sí, creo
+!No, no creo
+!{ff14}2{ff00}
+
+@0x299f54
+>Fausto
+Entendido… Conocerte también era mi destino.
+Usaré mi poder por vosotros…
+Soy Fausto, el mago de la negrura suprema.
+
+@0x29a046
+>Fausto
+Lo siento, pero no parece mi destino ir contigo…
+Marchaos, por favor.
+
+@0x29a11c
+>Fausto
+Quiero huir de mi destino. Marchaos…
+
+@0x29a17c
+Al oeste de Rheinmetal, cruzando el mar: Highland.
+Tierra de monstruos y bárbaros que nadie pisa.
+Tras ver a los sabios, llegamos allí…
+
+@0x29a266
+La lucha contra la sombra
+
+@0x29a276
+>{ff28}
+¡Allí a lo lejos hay una cabaña, <NAME>!
+
+@0x29a2b4
+>{ff1f}
+Bien… vamos a ver.
+
+@0x29a2d4
+>Magno
+Te esperaba, elegido. O mejor, <NAME>.
+Has reunido todos los anillos de los dioses.
+…Pero, según el mandato, te espera una prueba.
+Sin superarla no serás el verdadero elegido…
+
+@0x29a46e
+>{ff1f}
+¿Una última… prueba?
+
+@0x29a48a
+>Magno
+¡Así es!
+
+@0x29a4aa
+>{ff1f}
+¡¿Esto es…?!
+
+@0x29a4c4
+>{ff28}
+…¡¿P-pero qué…?! ¡¿Otro <NAME>?!
+
+@0x29a504
+>Magno
+Quien no se vence no es digno del poder divino.
+¡Lucha, <NAME>! ¡Contra tu propia sombra!
+
+@0x29a5aa
+>{ff28}
+¡No pierdas, <NAME>!
+
+@0x29a5d2
+>{ff1f}
+Quién iba a decir que lucharía contra mí mismo…
+
+@0x29a60c
+>{ff1f}
+…¡Ugh! Perder contra mí mismo…
+
+@0x29a638
+>Magno
+Perder contra ti mismo es dudar.
+Corta tus dudas. Cree en tu espada y tu corazón.
+Conocerse es vencerse a uno mismo.
+Lucha otra vez y demuestra que eres el elegido.
+
+@0x29a790
+>{ff1f}
+La batalla más desagradable hasta ahora…
+
+@0x29a7c8
+>Magno
+Has superado la prueba. Eres el elegido.
+Te otorgo la espada recompensa: la Bounty Sword.
+
+@0x29a890
+>{ff1f}
+La espada de los dioses: la Bounty Sword…
+
+@0x29a8cc
+>Magno
+Así es…
+Contra los doce poderes oscuros…
+los doce dioses crearon un arma de luz estelar.
+Es la Bounty Sword que tienes en la mano…
+
+@0x29a9e4
+>{ff1f}
+Un arma de luz creada por los doce dioses…
+
+@0x29aa1a
+>Magno
+Date prisa, <NAME>.
+Sella el poder oscuro que destruyó a mis padres…
+
+@0x29aa9e
+El sino
+
+@0x29aaa8
+>Magno
+Ve a la Federación de Ordoba.
+Con esa espada cortarás la barrera de la capital.
+Equípala y ve a la Grieta del Dragón…
+¡Y vence a Elisio y al dios destructor!
+
+@0x29ac08
+>{ff1f}
+…Pero antes parece que hay que recibir a unas visitas…
+
+@0x29ac5c
+>Magno
+…Digno del elegido. Te habías dado cuenta.
+
+@0x29acaa
+>Rune
+Creía que era una leyenda absurda…
+El emperador me mandó explorar Highland, y…
+¡¿De verdad tenéis la Bounty Sword?!
+
+@0x29ada0
+>{ff1f}
+Parece que habéis llegado un poco tarde…
+
+@0x29addc
+>Rune
+…Tengo que reconocerlo, rebeldes.
+
+@0x29ae4e
+>Atenea
+¡Lucharemos! ¡Y yo acabaré contigo, Rune!
+
+@0x29aebe
+>Rune
+¡Como si pudieras, llorona!
+
+@0x29af0a
+>Atenea
+¡Puedo!
+
+@0x29af28
+>Rune
+¡Moriréis aquí con vuestra leyenda divina!
+¡Primero, mi unidad!
+
+@0x29afc4
+>{ff28}
+…¡¿T-tres… titanes?!
+
+@0x29afe8
+>Roger
+Esto se pone duro…
+
+@0x29b01a
+>Steyr
+¡¿Justo tres?!
+
+@0x29b048
+>Mauser
+…¡¿Esto es una broma o qué?!
+
+@0x29b07e
+>Atenea
+¡Ugh! ¡¿Hasta ahí llegas?!
+
+@0x29b0ae
+>Rune
+¡Estos tres titanes arrasan ejércitos enteros!
+¡Sentíos honrados! ¡Adelante, Titanes 5, 9 y 11!
+
+@0x29b182
+>{ff28}
+¡Cuidado! ¡Si os rodean, seréis cenizas!
+
+@0x29b1e2
+>{ff1f}
+¡Así ya no podrán usar ese ataque combinado!
+
+@0x29b214
+>{ff1f}
+¡Ni los titanes son ya rivales para nosotros!
+
+@0x29b24a
+>Rune
+…Te has hecho fuerte, Atenea. Tú, la llorona…
+
+@0x29b2ba
+>Atenea
+Luchar por los míos me ha hecho fuerte…
+Ya no te guardo rencor. Odio esta guerra.
+Que borra a países pequeños como el nuestro…
+
+@0x29b3e0
+>Rune
+Atenea…
+…Creía que el dinero y el poder dan la felicidad.
+Pero no perderé lo que más quiero por ellos…
+Si me dejáis, iré con vosotros a acabar la guerra.
+
+@0x29b518
+>Atenea
+Esperaba oírlo. Vamos, hermana, acabemos la guerra…
+Que no haya más almas perdidas. ¿Vale, <NAME>?
+
+@0x29b5e2
+>{ff1f}
+Quien lucha a nuestro lado es de los nuestros.
+
+@0x29b63a
+>Rune
+Gracias…
+
+@0x29b65a
+>Rune
+¡¿Uh… ooh…?! ¡Si tuviera más poder…!
+
+@0x29b6ba
+>{ff28}
+¡Vencimos a todo el ejército de esta tierra!
+
+@0x29b6ee
+La espada del elegido: Bounty Sword.
+…Me pregunto: dioses, ¿quiénes sois?
+
+@0x29b782
+>Rune
+¡¡I-imposible!! ¡¿Ese es su poder?!
+¡¡No retrocederé! ¡Por la diosa de la guerra…!!
+
+@0x29b818
+Rota la barrera, fuimos hacia Ordoba.
+Desde aquí, todo lo que veamos será enemigo…
+
+@0x29b8dc
+El camino a la Federación
+
+@0x29b8ec
+>{ff28}
+¡El enemigo! Es su corazón; es normal.
+Tiradores de largo alcance. ¡¿Y un titán?!
+
+@0x29b9a0
+>Roger
+¡La capital está ahí! ¡Ni un paso atrás!
+
+@0x29b9f4
+>Rune
+¿Novatos de ataque pesado…? ¿Atacar o disparar?
+Una de dos…
+
+@0x29ba80
+>Atenea
+¿Tienes miedo, hermana?
+
+@0x29baaa
+>Rune
+Bah, qué tontería…
+
+@0x29bad4
+>Atenea
+¡Así me gusta, hermana! ¡Abramos camino!
+
+@0x29bb42
+>Rune
+¡Sí!
+
+@0x29bb5e
+>Robun
+Hmm… Parece del modelo del 1. ¿Qué poder tendrá?
+
+@0x29bbc8
+>Steyr
+¡Sin dudas! ¡A barrer al enemigo!
+
+@0x29bc1a
+>{ff1f}
+¡Todos, al ataque!
+
+@0x29bc34
+>Guarda
+¡No pasaréis! ¡No pisaréis la tierra sagrada!
+¡Necios rebeldes! ¡Esta será vuestra tumba!
+
+@0x29bd08
+>Guarda
+¡¿Ataca a los nuestros?! ¡Este titán está loco!
+¡¿Confiáis en esto, señor Elisio?!
+
+@0x29bdda
+>Guarda
+¡Mi emperador, señor Elisio! ¡Perdóne… me…!
+
+@0x29be2a
+>{ff28}
+¡Aniquilamos a la defensa, <NAME>!
+
+@0x29be6a
+La capital ya estaba muy cerca.
+Avanzamos con fuerza hacia el interior.
+
+@0x29bee4
+>Civil
+¡¿Rebeldes aquí?! ¡No os lo perdonaremos!
+
+@0x29bf4a
+>Civil
+¡¿Otra vez rebeldes?! ¡Moriréis aquí!
+
+@0x29bfb2
+>Civil
+¡¿Rebeldes?! ¡No mancillaréis la tierra sagrada!
+
+@0x29c01e
+…Fue un camino muy, muy largo.
+Tras el bosque, el castillo de Ordoba toca el cielo…
+Allí me esperaba aquel hombre… y un duelo.
+
+@0x29c10c
+El duelo
+
+@0x29c116
+>{ff28}
+¡Es Dark Lord, <NAME>!
+
+@0x29c140
+>{ff1f}
+Sabía que aparecería…
+
+@0x29c160
+>D.Lord
+Has llegado lejos, <NAME>.
+Hace diez años supe que llegaría este día…
+
+@0x29c1f8
+>Ajax
+¿Verdad, <NAME>…?
+
+@0x29c224
+>{ff1f}
+Así que eras tú…
+
+@0x29c248
+>{ff28}
+¡¿T-tú eres Ajax?!
+¡¿El que luchó con <NAME> hace diez años?!
+
+@0x29c2dc
+>Ajax
+Tetis también… Cuánto tiempo.
+Bueno, <NAME>.
+¿Diez años han sido mucho o poco para nosotros?
+
+@0x29c384
+>{ff1f}
+…Ajax, déjame pasar.
+
+@0x29c3ba
+>Ajax
+Igual que entonces… ¿También es el destino?
+Entonces lo diré como aquel día.
+¡Tendrás que vencerme para pasar!
+¡Que decida la espada, Maestro de la Espada!
+
+@0x29c4da
+>{ff1f}
+Muy bien… ¡Para decidir nuestros caminos!
+
+@0x29c514
+>Ajax
+¡Patético! ¡Antes no eras tan débil!
+
+@0x29c584
+>Ajax
+¡¿Esto es todo, quien me dejó tuerto?!
+
+@0x29c5f6
+>Ajax
+¡Eso es! ¡Lucha conmigo, <NAME>!
+¡Viví diez años para saldar esta cuenta!

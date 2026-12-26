@@ -1,0 +1,447 @@
+@0x1e38ba
+>{ff28}
+¡Es la única salida de Rheinmetal al continente!
+…Pero, en plena guerra, ¿saldrán barcos…?
+
+@0x1e3964
+>{ff28}
+¡Hay que darse prisa, <NAME>!
+¡El supertitán va hacia la capital de Rheinmetal!
+¡No hay tiempo!
+Rheinmetal… ¡No, el supertitán destruirá el mundo!
+
+@0x1e3a5a
+>{ff28}
+¡Este es el puerto de Rheinmetal!
+¡A la entrada luchamos contra federales!
+…Solo cuento batallitas. Parezco una abuela.
+Ay… En tantos años de hada pasan muchas cosas…
+…¡Así sí que parezco una abuela!
+
+@0x1e3b8e
+>{ff28}
+¡Esta es la ciudad de Cherbourg!
+¡Hay taberna, armería y tienda de objetos!
+>{ff28}
+¡Esta es la ciudad de Cherbourg!
+¡Hay taberna, armería y tienda de objetos!
+
+@0x1e3c86
+>{ff28}
+¡Esta es la ciudad de Midgard!
+Es el escondite rebelde; sin ellos no se entra…
+
+@0x1e3d1c
+>{ff28}
+Esta es la ciudad de Midgard.
+¡Hay taberna, armería y tienda de objetos!
+
+@0x1e3d98
+>{ff28}
+¡Esta es la ciudad de Messina!
+Cerca de la Federación, ¡pero aman la música!
+
+@0x1e3e1c
+>{ff28}
+¡Esta es la ciudad de Messina!
+¡Hay taberna, armería y tienda de objetos!
+
+@0x1e3e98
+>{ff28}
+La ciudad en ruinas. Aún sin completar.
+Ciudad solo de nombre: un montón de escombros.
+
+@0x1e3f32
+>{ff28}
+¡Esta es la ciudad en ruinas!
+Si no recuerdo mal, aquí luchamos contra un espectro.
+
+@0x1e3f88
+>{ff28}
+¡Esta es la ciudad de Accra!
+Aquí estaba la legión valquiria de Rune. ¡Cuidado!
+
+@0x1e3ffe
+>{ff28}
+¡Esta es la ciudad de Accra!
+¡Hay taberna, armería y tienda de objetos!
+
+@0x1e4076
+El espectro dijo que no viniéramos.
+Ruinas de un reino próspero del sur.
+
+@0x1e40fe
+La ciudad caída
+
+@0x1e410c
+>{ff28}
+¡<NAME>! ¡Es él! ¿El espectro que vimos la otra vez?
+
+@0x1e4152
+>Ánima
+…¿Por qué… has venido…? ¿O es que… quieres morir?
+
+@0x1e419e
+>{ff1f}
+Busco algo. Aún no puedo morir.
+
+@0x1e41dc
+>Ánima
+…¿Por qué… vivir? Morir… es un viaje… hermoso…
+Sin dolor… sin hambre… sin guerra… ¿Ves?
+Podrías… acabar… con el mundo… tú mismo…
+
+@0x1e431e
+>{ff1f}
+Aún me queda mucho por hacer en este mundo.
+
+@0x1e435e
+>Ánima
+…Necio… No te dejaré escapar.
+
+@0x1e438e
+>{ff28}
+No era gran cosa.
+
+@0x1e43b6
+>{ff1f}
+…Ese espectro esconde algo.
+
+@0x1e43e4
+>{ff28}
+Investiguemos un poco más.
+
+@0x1e4408
+>{ff28}
+Aquí hay algo grabado, como letras, <NAME>.
+
+@0x1e444a
+>{ff1f}
+Yo no sé leerlo…
+
+@0x1e446c
+>Fausto
+Escritura sagrada antigua. Creo que podré leerla…
+
+@0x1e44c8
+>Fausto
+=Oh Dios nuestro: el sello se rompió. Llega la tiniebla.
+=Oh Dios oscuro: arde la ciudad. Rojo cielo, mar más rojo.
+=Oh dioses estelares: vuestro poder llegó tarde.
+!{ff04}{ff00}
+
+@0x1e45f8
+>Fausto
+A partir de aquí… está borroso y no se puede leer.
+
+@0x1e463c
+>Fausto
+=Las armas divinas llegaron pronto. Lo vimos tarde.
+=Hijos, no repitáis el error: os confío los doce anillos.
+=Hijos, selladlos en estatuas por vuestros hijos.
+!{ff04}{ff00}
+
+@0x1e4774
+>Fausto
+=¿Por qué lo crearon los dioses? ¿Amaban la guerra?
+=Su arma quema el cielo, hierve el mar y hace un infierno…
+=Doce hijos: os confío el futuro. Vuestros nombres…
+=Ordoba… Romulus… Rheinmetal… Iberia… Atlas… Rifeos…
+!{ff04}{ff00}
+
+@0x1e4914
+>Ánima
+…El legado… de mi padre… no será… vuestro…
+Esta tierra… es mía… Yo… jamás… me iré… de aquí…
+Yo… no soy… como… los otros… hijos… ¡No… lo soy…!
+
+@0x1e49ec
+>{ff28}
+¿De qué está hablando?
+
+@0x1e4a0c
+>Ánima
+…¡Muere… muere ya…!
+
+@0x1e4a3c
+>{ff1f}
+Yo… pienso vivir.
+
+@0x1e4a5a
+>Ánima
+…Todo… se va… Dios… ¿por qué… las armas…?
+
+@0x1e4ac0
+>{ff1f}
+Tu mundo no está aquí. Vuelve pronto al tuyo…
+
+@0x1e4b1c
+>{ff28}
+…<NAME>, es igualita a los doce dioses del zodiaco.
+
+@0x1e4b64
+>{ff1f}
+…¿Los doce dioses del zodiaco?
+
+@0x1e4b80
+>{ff28}
+Dioses olvidados que regían las estrellas.
+Distintos de la reliquia federal…
+Un libro antiguo dice así:
+=Oscura la tierra, maligno el cielo. Huyó el sol.
+=¡Mas mirad! Sin sol, ¡aún nos quedan las estrellas!
+=Oyeron los ruegos y bajaron como doce estatuas…
+=Son los doce dioses del zodiaco.
+!{ff04}{ff00}
+
+@0x1e4ddc
+>{ff1f}
+¿Tetis? ¿Qué te pasa?
+
+@0x1e4dfe
+>{ff28}
+No sé qué me pasa… De pronto recuerdo muchas cosas…
+
+@0x1e4e48
+>Dioses
+Tú, ante mi estatua, ¿disiparás las tinieblas?
+
+@0x1e4e9e
+>{ff1f}
+¿Qué? ¿La estatua habla?
+
+@0x1e4eca
+>{ff28}
+¡No es una voz! ¿Me llega directa a la mente?
+
+@0x1e4f0a
+>Dioses
+Soy uno de los doce dioses que rigen el destino.
+Te confío mi poder. Corrige el rumbo del mundo.
+
+@0x1e4fe4
+>{ff1f}
+Lo siento, pero yo no creo en los dioses.
+
+@0x1e501c
+>Dioses
+No te resistas. La armonía exige dos fuerzas.
+
+@0x1e5084
+>{ff1f}
+¿Dos… fuerzas?
+
+@0x1e509e
+>Dioses
+Busca las estatuas de los doce dioses del mundo.
+Y te otorgaremos el verdadero poder…
+
+@0x1e5150
+>{ff28}
+¡Mira, <NAME>! ¡Otra estatua de los doce dioses!
+
+@0x1e5190
+>Dioses
+Eres el representante de los dioses.
+Une los doce anillos y te daremos el poder…
+Los anillos que posees son…
+={ff2f}Anillo de Ares
+={ff2f}Anillo de Venus
+={ff2f}Anillo de Hermes
+={ff2f}Anillo de Selene
+={ff2f}Anillo de Apolo
+={ff2f}Anillo de Mercurio
+={ff2f}Anillo de Afrodita
+={ff2f}Anillo de Plutón
+={ff2f}Anillo de Zeus
+={ff2f}Anillo de Cronos
+={ff2f}Anillo de Urano
+={ff2f}Anillo de Poseidón
+Los anillos que faltan son…
+={ff30}Anillo de Ares
+={ff30}Anillo de Venus
+={ff30}Anillo de Hermes
+={ff30}Anillo de Selene
+={ff30}Anillo de Apolo
+={ff30}Anillo de Mercurio
+={ff30}Anillo de Afrodita
+={ff30}Anillo de Plutón
+={ff30}Anillo de Zeus
+={ff30}Anillo de Cronos
+={ff30}Anillo de Urano
+={ff30}Anillo de Poseidón
+Reúne mi poder y corrige el rumbo del mundo.
+
+@0x1e5506
+Tierra maldita, ruina de un reino antiguo.
+El tiempo lo borra y entierra todo…
+Viviré lo que me queda como me dé la gana…
+
+@0x1e5618
+Las valquirias llevan las almas al Valhalla.
+Valquirias… diosas que galopan por la guerra…
+
+@0x1e56d6
+La cabalgata de las valquirias
+
+@0x1e56ee
+>{ff28}
+¡<NAME>, federales! ¿Una unidad de mujeres?
+
+@0x1e572e
+>{ff1f}
+¿Perseguidores aquí también…?
+
+@0x1e5750
+>Mauser
+¡Uooh! ¡Nunca había visto tantas chicas juntas!
+
+@0x1e57ba
+>Ryubi
+No quisiera… tener que herir a una mujer…
+
+@0x1e57ec
+>Steyr
+¿Las diosas federales…? Bellas, pero temibles.
+
+@0x1e584e
+>Atenea
+…¡¿Esa es…?!
+¡Por fin te encuentro! ¡Rune, hermana mía!
+
+@0x1e58ae
+>Rune
+…¡¿Mi hermana Atenea?!
+¿Con los rebeldes? Siempre me das problemas…
+
+@0x1e593e
+>Atenea
+¡Ugh! ¡¿Y tú con la Federación que arrasó la patria?!
+
+@0x1e59ae
+>Rune
+¡Nuestro país, por pequeño, fue siempre presa fácil!
+¿Recuerdas a las chicas vendidas entre llantos?
+¡Poder! ¡Dinero! ¡Por eso elegí la Federación!
+
+@0x1e5af0
+>Atenea
+¡Eso… son tonterías!
+
+@0x1e5b1a
+>Rune
+…¿Vaya? No lo hacéis mal para ser rebeldes.
+¡Pero yo solo debía entreteneros! ¡Basta!
+Habéis perdido el tiempo aquí. ¡Eso es todo!
+¡Hasta que resucite el poder de las tinieblas!
+
+@0x1e5c84
+>{ff28}
+¡Eh, es pequeño, pero es un titán!
+
+@0x1e5cae
+>Rune
+¡Vamos, Titán 8! ¡Juega con ellos, sin matarlos!
+Aún tengo cosas que hacer. Me retiro.
+
+@0x1e5d5a
+>Atenea
+¡¿Huyes, Rune?! ¡¿Das la espalda al enemigo?!
+
+@0x1e5da6
+>Rune
+Las guerras no se ganan a lo loco, Atenea…
+
+@0x1e5e0e
+>Atenea
+¡Ugh… espera!
+
+@0x1e5e32
+>{ff28}
+¡Ahí viene, <NAME>!
+
+@0x1e5e54
+>{ff1f}
+Ese titán es pequeño, pero rápido. ¡Cuidado!
+
+@0x1e5e8e
+>{ff28}
+¡Lo hemos derrotado!
+
+@0x1e5eae
+>Atenea
+¡Rune! ¡Ya no eres mi hermana! ¡Lo juro!
+
+@0x1e5f1e
+>{ff1f}
+Ganaban tiempo… La Federación sabe lo que hace…
+
+@0x1e5f56
+>{ff28}
+Un poder oscuro peor que los titanes… ¿Qué será?
+
+@0x1e5f98
+Sin tiempo… ¿qué pretende hacer la Federación con {ff31}?
+Cuanto más nos apresuramos, más se espesa el misterio.
+
+@0x1e6020
+>{ff28}
+<NAME>, no hay noticias de la Federación…
+Pero un dragón de fuego aflige a la isla volcánica.
+Quisiera ayudar, pero también tenemos prisa…
+
+@0x1e60fe
+>Marino
+¡Hola! ¡El jefe del pueblo ya me lo ha contado!
+Bueno, ¿zarpamos?
+
+@0x1e615e
+>Marino
+¡Muy bien, pongámonos en marcha!
+
+@0x1e6192
+>Marino
+¡Venid cuando queráis! ¡Zarparé!
+Cerca de la Isla Cerrada hay monstruos marinos.
+Por si acaso, acampad y guardad la partida.
+
+@0x1e62a0
+>Soplón
+¡Oh! ¡Rebeldes! ¡Tengo un favor que pediros!
+Un dragón de fuego del islote viene a comer aquí…
+Muchos aldeanos han muerto intentando matarlo…
+¡Os lo ruego! ¡Acabad con esa bestia!
+
+@0x1e641a
+>Soplón
+¡Oh! ¡Ooooh! ¡Muchísimas gracias!
+¡A la isla vecina se va sin barco! ¡Mira el mapa!
+¡Elegid la Isla Aldabra para ir!
+
+@0x1e64fe
+>Soplón
+¡Os lo encargo!
+
+@0x1e652e
+>Soplón
+Ya veo… Pero si cambiáis de idea, volved, por favor…
+
+@0x1e6592
+>Soplón
+¡Rebeldes! ¿Mataréis al dragón de fuego?
+
+@0x1e65fc
+>Soplón
+Somos un pueblo olvidado. No sé nada más…
+
+@0x1e6664
+>Soplón
+¡Gracias! Es lo poco que reunió el pueblo. Tomadlo.
+
+@0x1e66d6
+>Soplón
+Somos un pueblo olvidado. No sé nada más…
+
+@0x1e673e
+>{ff28}
+¡El jefe del pueblo quiere darte las gracias, <NAME>!

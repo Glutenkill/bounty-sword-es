@@ -1,0 +1,727 @@
+@0x291fbc
+>Soplón
+¡Impecable, <NAME>! ¡Ya llegó el dinero del reino!
+
+@0x292026
+>Soplón
+¡Lo siento, no hay encargos!
+Entre tú y yo, esto pinta mal.
+La Federación reúne su flota para invadir.
+Los caballeros vencidos vienen a ahogar sus penas.
+No hay adónde huir. Negociaremos con la Federación.
+Aunque en Romulus no tuvieron piedad con nadie…
+
+@0x29224a
+>Soplón
+¡Lo siento, no hay encargos!
+Hasta que me maten, seguiré sirviendo bebidas.
+
+@0x2922e4
+Seguí a los bandidos a Blackburn.
+Pero el pueblo del pie estaba arrasado. Bandidos… terror…
+Así es Rheinmetal hoy: tierra bella, gente aterrada…
+
+@0x292428
+La persecución
+
+@0x292434
+>{ff28}
+¡Ahí están! ¡Un grupo de bandidos al norte!
+
+@0x29245a
+>Colts
+Bah, bandidos. No son rivales.
+
+@0x2924a2
+>Hammer
+Jijí, rateros. ¿Acabaremos en tres… no, dos minutos?
+
+@0x2924fe
+>Colts
+Rivales menores. No hay trabajo más fácil.
+
+@0x292572
+>{ff1f}
+No os confiéis. Una bestia herida es peligrosa.
+
+@0x2925b6
+>Hammer
+¿Bestias? ¿Y entonces qué somos nosotros?
+
+@0x29260e
+>{ff1f}
+Que nos llamen como quieran.
+
+@0x292638
+>Colts
+¡Bien, vamos!
+
+@0x29265e
+>Líder
+¡¿T-tú eres… <NAME>?! ¡¿Nos has seguido?!
+
+@0x2926ba
+>{ff28}
+¡Ríndete, malhechor!
+
+@0x2926e2
+>Líder
+Soy un malhechor. ¡¿Y vosotros, que matáis por dinero?!
+
+@0x292754
+>{ff1f}
+Llámanos como quieras.
+
+@0x292774
+>Líder
+¡T… tú… asqueroso asesino!
+
+@0x2927ba
+>{ff1f}
+Lo mismo digo.
+
+@0x2927d2
+>Líder
+¡…Duele! ¡Maldita sea! …¡¿Es mi sangre?!
+¡Si somos basura, sois sus moscas!
+
+@0x2928ac
+>{ff1f}
+Para la gente, los dos somos igual de sucios…
+
+@0x2928ea
+>Líder
+¡Muere! ¡Igual que yo! …¡Uguegegah!
+
+@0x292938
+Sus últimas palabras no me conmovieron.
+Lo sabía desde mucho antes. Ya lo sabía.
+
+@0x2929ea
+>Moza
+Con agua espiritual verás dentro del bosque.
+Pero su efecto se debilita con el tiempo.
+
+@0x292a98
+>Moza
+Un compañero que va a un objetivo no ataca.
+Y su oficio cambia cómo actúa en libertad.
+
+@0x292b6e
+…El puesto fronterizo, muro contra bárbaros.
+Con la Federación, llegaron monstruos al norte.
+¿Se repite la historia?
+De camino, supe que los soldados ya habían muerto.
+
+@0x292cc4
+El reino en su ocaso
+
+@0x292cd4
+>{ff1f}
+La puerta está destrozada.
+
+@0x292cf8
+>{ff28}
+¿Estarán bien los soldados del reino?
+
+@0x292d22
+>{ff1f}
+…Ojalá.
+
+@0x292d3e
+>Colts
+No son bandidos. Para robar no destrozarían tanto.
+
+@0x292dae
+>Hammer
+Siento oscuridad en el pantano… Nunca sentí algo así…
+
+@0x292e14
+>{ff28}
+¡<NAME>! ¡Hay un soldado tirado!
+
+@0x292e42
+>Fugado
+El reino está acabado… Vuelve la era de pesadilla…
+La oscuridad, los no muertos del infierno…
+¡¿Guaaargh?!
+
+@0x292f10
+>{ff28}
+¡¿Un zombi?! ¡Este soldado es un no muerto!
+
+@0x292f5e
+>{ff1f}
+Peor que los bandidos…
+
+@0x292f84
+>Hammer
+¡Sin piedad, <NAME>! ¡Matarlo es salvarlo!
+
+@0x292ff6
+>{ff1f}
+Parece que por esto el puesto dejó de comunicarse…
+
+@0x293044
+>Hammer
+No muertos en el reino… Hacía cincuenta años…
+¡Cuidado, habrá más!
+
+@0x2930be
+>{ff28}
+¡¿<NAME>, mira, una horda de no muertos?!
+
+@0x2930f8
+>{ff1f}
+Son muchísimos, desde luego.
+
+@0x293118
+>Colts
+¿Salen de ese pantano? Esto pinta mal.
+
+@0x29316e
+>Hammer
+¡No muertos! ¡Expulsar muertos, de un golpe!
+
+@0x2931ce
+>{ff28}
+¡Hay muchísimos y son más duros de lo que parecen!
+¡Los matas y se vuelven a levantar!
+
+@0x293268
+>{ff1f}
+…¿Más enemigos?
+
+@0x293280
+>{ff28}
+Tranquilo, ese soldado no es un no muerto.
+
+@0x2932d0
+>Fugado
+…Por favor… sellad la guarida… de no muertos… del norte…
+O el reino… será… de no muertos… ¡guh… gah!
+
+@0x2933ae
+>{ff1f}
+La guarida de los no muertos…
+
+@0x2933d4
+Donde hay gente nace la luz y huye la oscuridad.
+¿Los no muertos anuncian el fin del reino…?
+Ni muertos descansan: envidian a los vivos…
+Ya no hay sol. Es un reino en su ocaso…
+
+@0x29352e
+Los soldados habían muerto. Mi trabajo acababa ahí…
+Pero fui al norte, al nido de no muertos.
+No por los soldados ni por el país. Algo me empujaba.
+
+@0x293646
+El poder oscuro…
+
+@0x293658
+>{ff28}
+¡Mira, <NAME>, hay tumbas!
+
+@0x293686
+>{ff1f}
+Tumbas antiguas, de antes de Rheinmetal.
+
+@0x2936f0
+>{ff28}
+¡Allí, <NAME>! ¡Una oscuridad enorme!
+¡Mira! ¡Los no muertos salen de las tumbas!
+
+@0x293790
+>{ff1f}
+De todos modos, solo hay que aniquilarlos.
+
+@0x2937b8
+>Colts
+¡Si es así, no queda otra!
+
+@0x2937ec
+>Hammer
+¡Vale, vale, ya lo hago!
+
+@0x29381e
+>{ff1f}
+Con esto, aniquilados…
+
+@0x293840
+>{ff28}
+No sirve. Los no muertos vuelven a brotar.
+
+@0x2938a6
+>{ff1f}
+¿Por qué?
+
+@0x2938ba
+>{ff28}
+Una oscuridad lejana los alimenta.
+
+@0x29392c
+>{ff1f}
+Sin cortar su origen, es inútil. Viaje en balde…
+
+@0x29398a
+La oscuridad parece espesarse cada día…
+La oscuridad lo oculta todo con dulzura.
+Quizá yo deseaba un mundo oculto en la oscuridad…
+
+@0x293abe
+Decidí volver a esta tierra…
+Los no muertos volverán a cubrirla, los aniquile o no.
+Pero me viene bien. Mi espada recupera su filo.
+Sí, el filo de hace diez años…
+
+@0x293c0a
+El poder oscuro… otra vez
+
+@0x293c20
+>{ff28}
+Lo de siempre. No se pueden sellar.
+
+@0x293db4
+El Bosque del Lobo, al suroeste: oscuro, húmedo y maldito.
+¿Federales de verdad o fruto del miedo…?
+Todo es un misterio. Pronto se desvelará.
+
+@0x293eda
+La amenaza se acerca
+
+@0x293eee
+>{ff28}
+Qué silencio… ¿No habrá nadie, <NAME>?
+
+@0x293f32
+>{ff1f}
+No, siento sed de sangre. Silenciosa, pero afilada…
+
+@0x293f6e
+>Colts
+Es un profesional. Oculta bien su intención asesina.
+
+@0x293fda
+>Hammer
+Bosque espeso. Cuidado con las trampas.
+
+@0x29402c
+>{ff28}
+¡Mira, <NAME>! ¡Ese uniforme… son federales!
+
+@0x29408a
+>Cabo
+Tsk, no son del reino… Mercenarios de pacotilla.
+Tenemos una misión. ¡Eliminadlos sin dejar rastro!
+
+@0x294142
+>{ff1f}
+…Interesante.
+¿Y quién va a eliminar a quién?
+
+@0x294182
+>Cabo
+¡¿Ugh?! ¡¿Esa guardia…?! …¡¿N-no será…?!
+¡¿Eres el legendario Maestro de la Espada?!
+
+@0x29423c
+>{ff1f}
+Dejé ese nombre. Soy <NAME>, cazarrecompensas.
+
+@0x294282
+>Hammer
+Militares contra cazadores. Rivales dignos, ¿no?
+
+@0x2942f6
+>Cabo
+…¡Imposible! ¡¿Un caballero así de mercenario?!
+¡Me he confundido! ¡Eliminadlos rápido!
+
+@0x2943b6
+>Cabo
+…¡Demasiado fuerte! ¡Sí eres <NAME>! ¡Interesante!
+Quería luchar contigo desde hace diez años.
+¡Lucha, <NAME>! ¡Uno contra uno!
+
+@0x2944c6
+>Cabo
+¡Me alegra! ¡Soy Taurus, jefe de pelotón!
+
+@0x29453c
+>{ff1f}
+¡<NAME>, cazarrecompensas!
+
+@0x29456a
+>Cabo
+Si eres <NAME>, no rehúyes un duelo… y eres fuerte.
+¡Retirada! ¡La misión es lo primero!
+
+@0x294648
+>{ff28}
+¡Anda! ¡Se han ido! ¡Qué rápidos huyendo!
+
+@0x294694
+>Cabo
+¡Demasiado fuerte! ¡Eres el Maestro de la Espada!
+P-pero… ¿por qué… te hiciste… mercenario…?
+
+@0x29475a
+>{ff1f}
+Eso también me gustaría saberlo a mí.
+
+@0x294780
+>{ff28}
+Pero parece que los federales buscaban algo. ¿Qué será?
+
+@0x2947f0
+El Maestro de la Espada… Ese nombre me estremeció.
+Pero más me inquietaban los federales.
+¿Qué buscaban en este bosque? No había respuesta.
+
+@0x2948e4
+>Niño
+¡Oye! ¡¿Sabías esto?!
+¡Si eliges a un compañero como objetivo, te sigue!
+¡Pero es difícil y no lo entiendo! ¡Jejeje!
+
+@0x2949b2
+>Niño
+¡Oye! ¡¿Sabías esto?!
+¡Si te retiras, pierdes el dinero pero no la EXP!
+¡Repitiendo, te haces fuerte poco a poco!
+¡Pero es difícil y no lo entiendo! ¡Jejeje!
+
+@0x294ac0
+>{ff28}
+<NAME>, la Orden volvió de la fortaleza del sur.
+Todos tenían mala cara. Quizá esta guerra…
+
+@0x294b52
+>{ff1f}
+Sí, parece una guerra perdida.
+
+@0x294b76
+>Colts
+¡Bah! ¿Todos los caballeros son cobardes?
+¡Pronto la Federación caerá como un maremoto!
+
+@0x294c34
+>Hammer
+Pánico en la ciudad. Si no hay adónde huir…
+
+@0x294ca2
+>{ff28}
+¿Qué te pasa, <NAME>?
+
+@0x294cc8
+>{ff1f}
+No, nada…
+
+@0x294cea
+>{ff28}
+¡<NAME>! ¡Despierta, <NAME>!
+¡Levántate! ¡El ministro Macbeth ha venido a verte!
+
+@0x294d80
+>{ff1f}
+¿Macbeth en persona?
+
+@0x294d9e
+>Macbet
+Así es, <NAME>. Cuánto tiempo.
+
+@0x294de8
+>{ff1f}
+Vaya… El ministro en persona, qué honor.
+
+@0x294e38
+>Macbet
+Buen trabajo en el bosque. Tengo otro encargo.
+
+@0x294ea2
+>{ff1f}
+…¿Cuál?
+
+@0x294eba
+>Macbet
+Hay federales en la Cala de Cristal. Ve.
+Averigua qué buscan y, si puedes, consíguelo antes.
+
+@0x294f96
+>{ff1f}
+Manda a la Orden.
+
+@0x294fb8
+>Macbet
+La Orden solo da abasto para defender. Pero tú…
+
+@0x295030
+>{ff1f}
+No pronuncies ese nombre. ¿Y la recompensa?
+
+@0x29506a
+>Macbet
+500. Te pago aquí mismo.
+
+@0x295098
+>{ff1f}
+…Buen dinero. Si pagan bien, acepto lo que sea.
+
+@0x2950f6
+>Macbet
+Ya veo… Gracias…
+
+@0x295122
+>{ff1f}
+Somos viejos conocidos, no te preocupes.
+
+@0x295148
+>Macbet
+Te espera un caballero en la taberna.
+
+@0x2951b0
+>Deton.
+Oye, ¿tú eres <NAME>?
+
+@0x2951e6
+>{ff1f}
+¿Qué quieres, joven caballero?
+
+@0x29520a
+>Deton.
+Soy Detonics, de la Orden.
+Me han ordenado colaborar contigo.
+Oí los rumores, pero órdenes son órdenes.
+Veré la destreza de <NAME>, el asesino de aliados.
+
+@0x295370
+>{ff1f}
+Te aviso… En batalla, el que más habla cae primero.
+
+@0x2953ce
+>{ff28}
+¡Qué tipo más creído!
+
+@0x2953fa
+>Hammer
+Un caballero joven y ambicioso. ¡Qué mono!
+
+@0x295456
+>Colts
+Cuando vea tu espada, se alegrará de seguir entero.
+
+@0x2954d0
+>{ff28}
+No parece haber nadie para unirse a nosotros.
+
+@0x295500
+>Colts
+¿Qué pasa, <NAME>? ¿Necesitas ayuda?
+Somos viejos amigos. Te echo una mano.
+
+@0x295602
+>Colts
+¡Qué cosas dices! ¿No dicen que el tacaño muere joven?
+
+@0x295650
+>{ff1f}
+Vivir tanto como tú tampoco parece que traiga nada bueno.
+
+@0x295734
+>Hammer
+Jijí, el gran <NAME> lo está pasando mal.
+Con mi magia curativa todo será más fácil, ¿eh?
+
+@0x295888
+>Hammer
+Te espero aquí. Avísame si cambias de idea.
+
+@0x29591a
+El río Erídano cruza tranquilo el Bosque de Arden.
+Aquí vagan no muertos que atacan a la gente…
+
+@0x2959ba
+El vengador
+
+@0x2959c6
+>{ff28}
+…¡<NAME>! ¡Siento algo siniestro!
+¡Cuidado! ¡En esta tierra se esconde un monstruo poderoso!
+
+@0x295a48
+>Mirand
+Esta aura… de no muertos…
+
+@0x295a98
+>Fausto
+Sí, lo siento… Parece un fuerte poder oscuro.
+
+@0x295ade
+>Atenea
+¡Os mostraré ahora el destello plateado de mi técnica!
+
+@0x295b2a
+>Steyr
+¡Con un tiro en la cabeza no se levantará!
+
+@0x295b8a
+>{ff1f}
+Calma, Steyr. Quien se ofusca muere primero.
+
+@0x295bea
+>Steyr
+Tranquilo. ¡No moriré sin aplastar a la Federación!
+
+@0x295c74
+>Raggad
+¡Qué alegría, Maestro de la Espada! ¿Diez años?
+
+@0x295cdc
+>{ff1f}
+¿Tú?
+
+@0x295cf0
+>Raggad
+Te acuerdas. Diez años soñando con vengarme.
+Valió la pena rezar al dios maligno…
+¡Muere, <NAME>, abrazado a tu gloria!
+
+@0x295dec
+>Raggad
+¡I-im-posible…! ¡¿Cómo puede ser…?! ¡¿Derrotarme a mí?!
+
+@0x295e4c
+>{ff1f}
+Hace diez años, creo que dije esto…
+"¡Vuelve a tu tumba, monstruo de magia negra!"
+¿Qué tal morir dos veces con las mismas palabras?
+
+@0x295f04
+>Raggad
+…¡¿Guoaah?! ¡¿Eres distinto?! ¡¿Qué te ha pasado?!
+Antes… eras… solo… un caballero… ¡Ahora…!
+El… ver… da… dero…
+
+@0x295ff4
+Creía haberlo olvidado… pero el pasado me persigue.
+¿Tampoco se escapa de uno mismo, como del destino?
+
+@0x2960b4
+>Vecino
+Menos mal. Ya no temeremos a los zombis.
+¿Conoces la leyenda de la Fortaleza Carmesí?
+
+@0x296160
+>Vecino
+¡Sabes mucho! Pero seguro que yo sé más. ¿Te lo cuento?
+
+@0x2961c6
+>Vecino
+La crearon los dioses para probar a los hombres.
+Quien supera la prueba obtiene su poder.
+Nadie lo logró. Los que fallan se ahogan…
+Por eso es roja como la sangre. ¿Te atreves?
+
+@0x29631e
+>Vecino
+No te cortes.
+
+@0x296346
+>Vecino
+¿Te has atrevido? Como sigues vivo, parece que no.
+
+@0x2963bc
+>Vecino
+¡¿Lo lograste?! ¡Qué pasada! ¡Firma aquí!
+
+@0x296430
+>Robun
+Disculpe…
+
+@0x296458
+>{ff1f}
+¿Me hablas a mí?
+
+@0x296472
+>Robun
+¿Podría unirme a vosotros?
+
+@0x2964b8
+>{ff1f}
+…¿Por qué quieres unirte?
+
+@0x2964de
+>Robun
+Geomancia. La energía del mundo fluye hacia usted.
+
+@0x296546
+>{ff28}
+…La geomancia, arte adivinatorio de oriente.
+
+@0x29658e
+>Robun
+Seguro que usted encontrará lo que yo busco…
+
+@0x2965ec
+>{ff1f}
+Qué tipo más raro.
+
+@0x296608
+>Roger
+…Señor <NAME>, este señor me da mala espina.
+
+@0x29665e
+>Fausto
+Yo tampoco lo veo… Si este encuentro es el destino o no…
+
+@0x2966c6
+>{ff28}
+Pero no siento malicia. Al menos no parece un enemigo.
+
+@0x296710
+>{ff1f}
+Sí… Este hombre guarda un poder temible…
+
+@0x296772
+>Robun
+¿Me aceptáis entre vosotros?
+
+@0x2967cc
+>Robun
+Ya veo. Entonces me retiro. Suerte en la batalla…
+
+@0x29682a
+>{ff31}
+¿Por qué no lo aceptaste?
+
+@0x29685a
+>{ff1f}
+No quiero cargar con peligros.
+
+@0x296880
+>{ff28}
+Si fuera un asesino, qué miedo. <NAME> te protege.
+
+@0x2968e6
+>{ff31}
+…Hmm, qué tontería.
+
+@0x296914
+>{ff28}
+¡Qué antipática!
+
+@0x296930
+La región de Padua, guarida de monstruos feroces…
+Buen sitio para probar a los jóvenes rebeldes.
+
+@0x2969c8
+La guarida de las bestias
+
+@0x2969d8
+>{ff28}
+¡Increíble! ¡Monstruos por todas partes!
+
+@0x296a34
+>Roger
+Me pica el brazo…
