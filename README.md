@@ -15,7 +15,7 @@ Traducción no oficial al castellano de **Bounty Sword** (Super Famicom, Pioneer
 ## Cómo aplicar el parche
 
 1. Consigue tu propia copia del juego japonés: `Bounty Sword (Japan).sfc` (3 MB, sin cabecera).
-2. Aplica `parche/Bounty Sword (ES) beta2.ips` con Lunar IPS, Floating IPS o similar.
+2. Aplica `parche/Bounty Sword (ES) beta3.ips` con Lunar IPS, Floating IPS o similar.
 3. La ROM resultante ocupa 4 MB; cárgala en el emulador o en tu consola.
 
 Este repositorio no incluye ninguna ROM ni imagen del juego.

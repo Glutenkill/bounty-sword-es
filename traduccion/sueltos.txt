@@ -1,0 +1,277 @@
+# Textos sueltos (direcciones del inventario de la traducción inglesa de mtlgames, MIT)
+05E8A2|「¿Qué hacemos?|」
+05E8CA| Informante| Reclutar| Salir
+0073AB|「¡Ugh! Ya no me|quedan curas!」
+0073E1|¿A defensa?
+0073F9| Atacar| Defender
+007645|「¡El talismán funcionó!」
+0BF8C2|%10:Hada
+0BF8D6|%10:Cazador
+0BF8EA|%10:Comandante
+0BF8FE|%10:Espadachín
+0BF912|%10:Señor
+0BF926|%10:Ninja
+0BF93A|%10:Gran ninja
+0BF94E|%10:Amo sombra
+0BF962|%10:Samurái
+0BF976|%10:Kengo
+0BF98A|%10:Pistolero
+0BF99E|%10:Tirador
+0BF9B2|%10:Guerrero
+0BF9C6|%10:Caballero
+0BF9DA|%10:Paladín
+0BF9EE|%10:Cab. oscuro
+0BFA02|%10:Cab. dragón
+0BFA16|%10:Geomante
+0BFA2A|%10:Onmyoji
+0BFA3E|%10:Inmortal
+0BFA52|%10:Amazona
+0BFA66|%10:Valquiria
+0BFA7A|%10:Mago
+0BFA8E|%10:Hechicero
+0BFAA2|%10:Archimago
+0BFAB6|%10:Maestro mag
+0BFACA|%10:Sabio
+0BFADE|%10:Arquero
+0BFAF2|%10:Flechero
+0BFB06|%10:Maestro arc
+0BFB1A|%10:Nigromante
+0BFB2E|%10:Sabio
+0BFB42|%10:Clérigo
+0BFB56|%10:Sacerdote
+0BFB6A|%10:Obispo
+0BFB7E|%10:Sabio
+0BFB92|%10:Luchador
+0BFBA6|%10:Maestro luc
+0BFBBA|%10:Cab. dragón
+0BFBCE|%10:Zombi
+0BFBE2|%10:Gul
+0BFBF6|%10:Lagoon
+0BFC0A|%10:Ogro
+0BFC1E|%10:Esqueleto
+0BFC32|%10:Gólem óseo
+0BFC46|%10:Cab. calavera
+0BFC5A|%10:Perro guerra
+0BFC6E|%10:Cerbero
+0BFC82|%10:Can infernal
+0BFC96|%10:Señor oscuro
+0BFCAA|%10:Dragón
+0BFCBE|%10:Dragón negro
+0BFCD2|%10:Dragón caos
+0BFCE6|%10:Dragón zombi
+0BFCFA|%10:Cab. pesado
+0BFD0E|%10:Fantasma
+0BFD22|%10:Alma oscura
+0BFD36|%10:Bandido
+0BFD4A|%10:Asesino
+0BFD5E|%10:Sicario
+0BFD72|%10:Mímico
+0BFD86|%10:Trampa viva
+0BFD9A|%10:Gigante
+0BFDAE|%10:Cíclope
+0BFDC2|%10:Goliat
+0BFDD6|%10:Estatua
+0BFDEA|%10:Guiverno
+0BFDFE|%10:Grifo
+0BFE12|%10:Roc
+0BFE26|%10:Buitre
+0BFE3A|%10:Domador
+0BFE4E|%10:Hidra
+0BFE62|%10:Salamandra
+0BFE76|%10:Dragón caos
+0BFE8A|%10:Dragón zombi
+0BFE9E|%10:Furis
+0BFEB2|%10:Arma antigua
+0BFEC6|%10:Arma antigua
+0BFEDA|%10:Arma antigua
+0BFEEE|%10:Arma antigua
+0BFF02|%10:Supertitán
+0BFF16|%10:Supertitán
+0BFF2A|%10:Supertitán
+0BFF3E|%10:Supertitán
+0BFF52|%10:Emperador
+0BFF66|%10:Doce dioses
+022FDC|「Enemigo perdido.」
+04174C|「¡Cubo de hielo nuevo!」
+041774|「¡Agujero gravitatorio!」
+04179E|「¡Gigaaplastador nuevo!」
+0417C8|「¡Anillo mortal nuevo!」
+0417F0|「¡Otra dimensión nueva!」
+04181E|「¡Sónico gemelo nuevo!」
+00CD7B|%10:Rheinmetal
+00CD8F|%10:East End
+00CDA3|%10:Blackburn
+00CDB7|%10:Puesto front.
+00CDCB|%10:Nido muertos
+00CDDF|%10:Bosque Lobo
+00CDF3|%10:Cala Cristal
+00CE07|%10:Puerto
+00CE1B|%10:Tumba Sellada
+00CE2F|%10:Highland
+00CE43|%10:Bosque Arden
+00CE57|%10:Aldea ruinas
+00CE6B|%10:Tierra Helada
+00CE7F|%10:Llanura Erz
+00CE93|%10:Montes Rifeos
+00CEA7|%10:Aldea Sabios
+00CEBB|%10:Cabo Iberia
+00CECF|%10:Río Erídano
+00CEE3|%10:Padua
+00CEF7|%10:Isla volcán
+00CF0B|%10:Lago Carmesí
+00CF1F|%10:Llanura oeste
+00CF33|%10:Meseta Spania
+00CF47|%10:Romulus
+00CF5B|%10:Cabo Espada
+00CF6F|%10:P. Tartessos
+00CF83|%10:Cherbourg
+00CF97|%10:Midgard
+00CFBF|%10:Gibraltar
+00CFD3|%10:Desierto Atlas
+00CFE7|%10:Desierto oeste
+00CFFB|%10:Desierto sur
+00D00F|%10:Río Abadán
+00D023|%10:Cord. Atlas
+00D037|%10:Atlas este
+00D04B|%10:Isla Cerrada
+00D05F|%10:Atlas sur
+00D073|%10:Grieta Dragón
+00D087|%10:Tierra Gris
+00D09B|%10:Islote oeste
+00D0AF|%10:Lago Desesp.
+00D0C3|%10:L. Desesp. sur
+00D0D7|%10:P. Maldita
+00D0EB|%10:Aldabra
+00D0FF|%10:Ordoba
+00D113|%10:Messina
+00D127|%10:Ciudad ruinas
+00D13B|%10:Accra
+0419DC|¿Adónde moverse?
+18FD06|Vence a todos
+18FD1E|Llega al borde este
+18FD42|Vence a todos
+18FD5A|Entra en la ciudad
+18FD78|Vence a Raggadol
+18FD8A|Vence al jefe
+18FD9C|Al general
+18FDAC|Al Titán 1
+18FDBC|Al jefe mago
+18FDCE|Al Titán 6
+18FDDE|Al Titán 4
+18FDEE|Vence a Salamandra
+18FE02|Vence a tu sombra
+18FE16|Al Titán 7
+18FE26|Vence al jefe con la Bounty
+18FE4A|Vence a Raggadol
+18FE5C|Vence a Ajax
+18FEE8|Vence a todos
+18FF00|Al sargento
+18FF12|Al jefe marine
+18FF26|Vence a Daniel
+18FF36|Al cab. calavera
+1AF53F|:|ahora.
+1AF569|¿Qué deseas?
+1AF585|「¡Bienvenidos!
+1AF5A7|!Comp|!Vend|Salir
+1AF5D5|¿Quién compra?
+1AF5F3|¿Quién vende?
+1AF640|「¿Qué vas a comprar?」
+1AF66C|「¿Qué vas a vender?」
+1AF6A0|「|:|G.|¿De acuerdo?」|Sí|No
+1AF738|「|: no|:|equiparlo. ¿Seguro?」|Sí|No
+1AF7BA|「¡Gracias!」
+1AF7D4|「Ya veo.|Así|」
+1AF7FC|「¿Lo equipas ya?」|Sí|No
+1AF84C|「No hay sitio, así|que va al almacén.」
+1AF890|「¡Almacén lleno!|Mejor lo dejamos.」
+1AF8E4|「¡Bolsas y almacén llenos!」
+1AF91A|「¿Qué hacemos?」
+1AF93E|「|: no| llevar más.」
+1AF972|「¿Qué hacemos?」
+1AF996|「¡Lo lleváis todo lleno!」
+1AF9C6|「¿Qué hacemos?」
+1AF9EA|「¿Algo más que comprar?」|Sí|No
+1AFA48|「¿Tu viejo|:|G, te lo compro?」|Sí|No
+1AFAB4|「No te llega el dinero.」
+1AFAF4|「Ya veo.|Vuelve cuando quieras.」
+1AFB44|「Va a tu bolsa.」
+1AFB6E|「Eso no lo compro.」
+1AFBAC|「|:|G.| Te lo compro. ¿Vale?」|Sí|No
+1AFC20|「¿Algo más que vender?」
+1AFC4A|Sí|No
+1AFC7E|¡Almacén lleno!
+1AFCA4|「Bolsa llena; irá|al almacén.」
+1AFCDC|「¿Tu viejo |:|lo cambias?」
+1AFD1A|「A cambio:|G.|¿De acuerdo?」
+1AFD5A|「|G de cambio.|¿De acuerdo?」
+1AFD9C|「Eso no lo acepto.」
+041373|「¡Enemigo a la vista!」
+041393|「¿Combatimos?」
+0413AD|「Para luchar, usa la orden de combate.」
+041865|「¡No, |!| No puedes huir| de esta batalla!」
+0418B9|「¡Quedan enemigos en el bosque!」
+05A52E|Elige el objetivo.
+05A54A|Elige el área.
+05A568|¿Adónde te mueves?
+0396BC|%5:Armería
+0396C6|%5:Tienda
+0396D0|%5:Taberna
+0396DA|%5:Mapa
+0396E4|%5:Salir
+0396EE|%5:Info
+0396F8|%5:Grupo
+039702|%5:Bolsa
+06E3B7|%6:Roger
+06E3C3|%6:Mirand
+06E3CF|%6:Mauser
+06E3DB|%6:Robun
+06E3E7|%6:Atenea
+06E3F3|%6:Steyr
+06E3FF|%6:Fausto
+06E40B|%6:Tsuki
+06E417|%6:Ryubi
+06E423|%6:Rune
+06E42F|%6:Ajax
+06E43B|%6:Tetis
+06E447|%6:Colts
+06E453|%6:Hammer
+06E45F|%6:Deton.
+06E46B|%6:Maia
+06E477|%6:Boris
+06E483|%6:Sina
+06E48F|%6:Zool
+06E49B|%6:Dorn
+06E4A7|%6:Rena
+06E4B3|%6:Jean
+06E4BF|%6:Mika
+06E4CB|%6:Bean
+06E4D7|%6:Ben
+06E4E3|%6:Norn
+06E4EF|%6:Daniel
+06E4FB|%6:Macbet
+06E507|%6:Caball
+06E513|%6:Raggad
+06E51F|%6:D.Lord
+06E52B|%6:Cab.óseo
+06E537|%6:Trampa
+06E543|%6:Érebo
+06E54F|%6:Nix
+06E55B|%6:Cab.osc
+06E567|%6:Gauche
+06E573|%6:Leopar
+06E57F|%6:Nigrom
+06E58B|%6:Lucha.
+06E597|%6:Onmyo
+06E5A3|%6:Palad.
+06E5AF|%6:N.Amo
+06E5BB|%6:Elisio
+06E5C7|%6:Tío
+06E5D3|%6:Abuelo
+06E5DF|%6:Viejo
+06E5EB|%6:Abuela
+06E5F7|%6:Abuela
+06E603|%6:Vieja
+06E60F|%6:Chica
+06E61B|%6:Furis
+01D15E|Sal con "Fin config".
+01D17C|Configurado.

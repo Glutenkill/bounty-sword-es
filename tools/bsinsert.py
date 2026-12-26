@@ -71,6 +71,7 @@ def build(src, script, dst, only=None):
     import bsguard; bsguard.patch(d)
     import bschapter; bschapter.patch(d)
     import bsepisode; bsepisode.patch(d)
+    import bslevelup; bslevelup.patch(d)
     import bsmenu, json as _j
     _e, _n = bsmenu.apply(d, '/home/claude/bs/es/menus.txt', encode, _j.load(open('/home/claude/bs/narrow_pool.json')))
     print('menus', _n, 'pares', _e)
