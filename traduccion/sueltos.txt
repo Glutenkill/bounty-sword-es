@@ -232,7 +232,7 @@
 06E417|%6:Ryubi
 06E423|%6:Rune
 06E42F|%6:Ajax
-06E43B|%6:Tetis
+06E43B|%6:Thetis
 06E447|%6:Colts
 06E453|%6:Hammer
 06E45F|%6:Deton.

@@ -121,7 +121,7 @@ Ahí se cortó mi sueño…
 Aquel día glorioso vencimos a muchos por la patria.
 Pero al final solo hubo oscuridad y la nada.
 ¿Cuánto tiempo habrá pasado…?
-La voz de Tetis me despertó: llegábamos a puerto…
+La voz de Thetis me despertó: llegábamos a puerto…
 Este sueño siempre me deja fatal. Peor que la resaca.
 
 @0x24eb92
@@ -253,13 +253,13 @@ Diez años vacíos fueron la cuna que curó mi alma…
 ^La invasión estaba a punto de alcanzar también a este reino, en el extremo norte del continente.
 
 @0x24fabe
->Tetis
+>Thetis
 ¡<NAME>!
 ¡Oye, <NAME>!
 ¡Venga! ¡No es momento de beber!
 
 @0x24fb5e
->Tetis
+>Thetis
 ¡Por fin trabajo! ¿Te pica el gusanillo?
 
 @0x24fba8
@@ -267,7 +267,7 @@ Diez años vacíos fueron la cuna que curó mi alma…
 …¿Un trabajo?
 
 @0x24fbc2
->Tetis
+>Thetis
 ¡Vino un mensajero de la Orden de Rheinmetal!
 
 @0x24fc0e
@@ -275,7 +275,7 @@ Diez años vacíos fueron la cuna que curó mi alma…
 …¿Ah, sí?
 
 @0x24fc24
->Tetis
+>Thetis
 ¡Quieren que echemos a los de East End!
 
 @0x24fc96
@@ -284,7 +284,7 @@ Diez años vacíos fueron la cuna que curó mi alma…
 ¿Tan bajo ha caído que no puede con bandidos?
 
 @0x24fd4a
->Tetis
+>Thetis
 ¿Y qué? Es el trabajo de un cazarrecompensas.
 ¡Ya nos han dado 100G por adelantado!
 ¡Gracias al ministro Macbeth por el trabajo!

@@ -2,7 +2,7 @@
 
 Volcado (dump) y archivo de traducción usan bloques:
 @0x24fabe
->Tetis            (cambio de hablante: <SPK> + nombre a 6 caracteres; >{ff1f} etc. para códigos)
+>Thetis            (cambio de hablante: <SPK> + nombre a 6 caracteres; >{ff1f} etc. para códigos)
 ¡<NAME>!          (cada línea = un cuadro de diálogo 「...」; se corta solo a 20 columnas y 3 líneas)
 =Texto            (narración sin 「」)
 !<NEXT>           (línea cruda: se copia tal cual + salto)

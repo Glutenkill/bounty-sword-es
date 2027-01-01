@@ -3,7 +3,7 @@ import sys, struct
 sys.path.insert(0, '/home/claude/tools')
 from bstable import dec_word
 U = {'連邦兵':'Federal','竜騎士団':'Cab. dragón','降下新兵':'Paracaidista','悪霊':'Espectro','黄道十二神':'Doce dioses',
-'テティス':'Tetis','盗賊のボス':'Jefe bandido','少年':'Chico','村人':'Aldeano','盗賊':'Bandido','ジジイ':'Viejo',
+'テティス':'Thetis','盗賊のボス':'Jefe bandido','少年':'Chico','村人':'Aldeano','盗賊':'Bandido','ジジイ':'Viejo',
 '村むすめ':'Aldeana','老人':'Anciano','大賢者':'Gran sabio','ナイト':'Caballero','使い':'Enviado','守備隊長':'Jefe guardia',
 'バアさん':'Abuela','ミランダ':'Miranda','むすめ':'Chica','小隊長':'Sargento','分隊長':'Cabo','中隊長':'Capitán',
 'ダニエル':'Daniel','重葬騎士':'Cab. pesado','空挺部隊長':'Jefe aéreo','ラグガドル':'Raggadol','エレボス':'Érebo',

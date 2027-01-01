@@ -196,7 +196,7 @@ Un libro antiguo dice así:
 
 @0x1e4ddc
 >{ff1f}
-¿Tetis? ¿Qué te pasa?
+¿Thetis? ¿Qué te pasa?
 
 @0x1e4dfe
 >{ff28}

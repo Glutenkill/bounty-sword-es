@@ -583,7 +583,7 @@ Ugh… Digno de <NAME>, el asesino de aliados…
 
 @0x290ffa
 >{ff1f}
-Tranquila, Tetis.
+Tranquila, Thetis.
 Soy <NAME>, el asesino de aliados…
 
 @0x29107e

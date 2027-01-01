@@ -446,7 +446,7 @@ Me… retiro…
 
 @0x2a9d66
 {ff12}¡El anillo no es de tu constelación!
->Tetis
+>Thetis
 ¡Cada anillo, una vez por combate!
 
 @0x2a9dea
@@ -876,7 +876,7 @@ Solo podemos confiar en esta flautita.
 
 @0x2ad1a8
 >{ff1f}
-¡Bien, Tetis, adelante!
+¡Bien, Thetis, adelante!
 
 @0x2ad1ca
 >Guarda

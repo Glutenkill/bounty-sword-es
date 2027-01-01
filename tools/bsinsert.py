@@ -116,7 +116,7 @@ SPEAKERS = {
  'ソ―ド':'Sword','ロジャ―':'Roger','ミランダ':'Mirand','ロブン':'Robun','マウザ―':'Mauser','シュタイア':'Steyr',
  'ファウスト':'Fausto','アテナ':'Atenea','リュウビ':'Ryubi','ツキカゲ':'Tsuki','ル―ネ':'Rune','アジャックス':'Ajax',
  '賢者':'Sabio','ヘンメリ―':'Hammer','コルツ':'Colts','ハリス':'Harris','ダニエル':'Daniel','ノルン':'Norn',
- 'マクベス':'Macbet','テティス':'Tetis','デトニクス':'Deton.','大賢者':'Magno','商人':'Merca.','情報屋':'Soplón',
+ 'マクベス':'Macbet','テティス':'Thetis','デトニクス':'Deton.','大賢者':'Magno','商人':'Merca.','情報屋':'Soplón',
  '男':'Hombre','店主':'Dueño','連邦兵':'Tropa','船乗り':'Marino','声':'Voz','村長':'Jefe','少女':'Chica',
  '黄道十二神':'Dioses',
 }

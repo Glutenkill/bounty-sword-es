@@ -301,18 +301,18 @@ Malditos rebeldes…
 ¡Id! ¡No he visto nada! Quizá vosotros podáis…
 
 @0x279adc
->Tetis
+>Thetis
 ¡Trabajo hecho! ¡A la ciudad a por otro!
 En el mapa, elige la capital de Rheinmetal.
 ¡En la taberna, el informante te dará trabajo!
 
 @0x279bf0
->Tetis
+>Thetis
 …Si vuelves a sitios completados, sabrás más.
 ¿Por qué no vuelves a East End?
 
 @0x279ca6
->Tetis
+>Thetis
 …Por cierto, <NAME>…
 ¡Con información nueva, se abren sitios nuevos!
 ¡Los lugares que brillan en el mapa son accesibles!

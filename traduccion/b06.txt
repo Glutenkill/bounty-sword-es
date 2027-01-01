@@ -33,7 +33,7 @@ Sobrevivir en este mundo es otra batalla…
 Vamos. Aunque el camino esté lleno de dolor.
 
 @0x25c888
->Tetis
+>Thetis
 ¡No, <NAME>! ¡No es momento para eso!
 ¡Hay que ir cuanto antes a la capital de Rheinmetal!
 
@@ -358,7 +358,7 @@ Todos, prestadme vuestra fuerza un poco más.
 
 @0x25ebf8
 >{ff1f}
-…Claro, Tetis. ¡Voy a ganar!
+…Claro, Thetis. ¡Voy a ganar!
 
 @0x25ec38
 >Macbet
