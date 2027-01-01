@@ -22,6 +22,7 @@ def runs(jp):
             cur[1] += 1; pos += 1
     if cur: out.append(cur)
     return out
+LEARN = {'04174C','041774','04179E','0417C8','0417F0','04181E'}
 def patch(d, encode, packer, jsonpath, tpath):
     J = json.load(open(jsonpath, encoding='utf-8'))
     errs = []; n = 0
@@ -29,6 +30,16 @@ def patch(d, encode, packer, jsonpath, tpath):
         line = line.rstrip('\n')
         if not line or line.startswith('#'): continue
         parts = line.split('|'); idd = parts[0]; es = parts[1:]
+        if idd in LEARN:   # mensajes 'X aprendida': FF26 + 3 argumentos, luego 0036 [texto] 0037
+            ws0 = [struct.unpack_from('<H', d, int(idd, 16)+2*i)[0] for i in range(60)]
+            assert ws0[0] == 0xff26 and ws0[4] == 0x36, idd
+            e = ws0.index(0x37); L = e - 5; t = es[0]
+            s2 = t + (' ' if len(t) % 2 else '')
+            if len(s2)//2 > L: errs.append((idd, 'largo', t, L)); continue
+            ws = [0 if s2[i:i+2] == '  ' else packer.pair(s2[i], s2[i+1]) for i in range(0, len(s2), 2)]
+            ws += [0]*(L - len(ws))
+            for i, w in enumerate(ws): struct.pack_into('<H', d, int(idd, 16) + 2*(5+i), w)
+            n += 1; continue
         r = runs(J[idd])
         if r is None or len(r) != len(es): errs.append((idd, 'tramos', None if r is None else len(r), len(es))); continue
         base = int(idd, 16)

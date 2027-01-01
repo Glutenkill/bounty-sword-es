@@ -92,12 +92,12 @@
 0BFF52|%10:Emperador
 0BFF66|%10:Doce dioses
 022FDC|「Enemigo perdido.」
-04174C|「¡Cubo de hielo nuevo!」
-041774|「¡Agujero gravitatorio!」
-04179E|「¡Gigaaplastador nuevo!」
-0417C8|「¡Anillo mortal nuevo!」
-0417F0|「¡Otra dimensión nueva!」
-04181E|「¡Sónico gemelo nuevo!」
+04174C|¡Cubo de hielo nuevo!
+041774|¡Agujero gravit. nuevo!
+04179E|¡Gigaaplastador nuevo!
+0417C8|¡Anillo mortal nuevo!
+0417F0|¡Otra dimensión nueva!
+04181E|¡Sónico gemelo nuevo!
 00CD7B|%10:Rheinmetal
 00CD8F|%10:East End
 00CDA3|%10:Blackburn

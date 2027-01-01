@@ -80,5 +80,6 @@ def apply(d, path, encode, pool):
             o += 2 * n
         last = o
     import bsunits; print('unidades', bsunits.patch(d, encode, pk))
+    import bscells; print('celdas', bscells.patch(d, pk, '/home/claude/bs/es/celdas.txt'))
     import bsjp; print('sueltos', bsjp.patch(d, encode, pk, '/home/claude/bs/jp_runs.json', '/home/claude/bs/es/sueltos.txt'))
     return errs, len(pk.cache)

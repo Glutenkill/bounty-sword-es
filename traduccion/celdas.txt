@@ -1,0 +1,11 @@
+# ficha de personaje (2 celdas por etiqueta)
+01C6EE 1:Atq. | 3:Vel. | 5:Ment | 7:AS | 9:Sexo | 11:Def. | 13:Mag. | 16:Suer | 18:Elem | 20:Sig. | 22:/ | 23:  
+# caja de retirada: celdas 21-23 salen primero, luego 2-13
+01C578 0:    | 11:          | 16:Sí | 18:No | 21:¿Retir| 2:arse del combate?
+# menú de órdenes de combate
+01CAAB 1:Órdenes | 5:Estado | 10:Situación | 16:Huida
+# ventana Situación y su botón Objetivo
+01CAF0 0:Situación | 6:Ver mapa | 12:Objetivo
+01CB49 1:Objetivo
+# menú del mapa de batalla (la palabra Huida va en las celdas 23-25)
+01C535 23:Huida

@@ -15,3 +15,9 @@
 - Traducidos clases, lugares del mapa, objetivos, tiendas, menú del pueblo, nombres de unidades y avisos de combate.
 - Rótulos de combate: LEVEL UP → NIVEL ▲, UP/DOWN → flechas.
 - Inventario de textos de apoyo: traducción inglesa de mtlgames (MIT).
+
+## Beta 4
+- Thetis (con H) en todo el juego.
+- Mensajes de técnica aprendida al subir de nivel: ya no se cortan (pisaban un puntero).
+- Ficha de personaje, menú de órdenes, «Huida», ventana Situación/Objetivo reescritos celda a celda (bscells.py), con los parches de ventanas de mtlgames (MIT).
+- Sexo en la ficha: H / M.
