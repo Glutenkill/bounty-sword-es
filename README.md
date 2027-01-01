@@ -3,7 +3,7 @@
 Traducción no oficial al castellano de **Bounty Sword** (Super Famicom, Pioneer LDC 1995).
 
 - Traducción al español: **Glutenkill**
-- Versión: **beta 2**
+- Versión: **beta 4**
 - Traducida directamente desde la ROM japonesa.
 
 
@@ -15,14 +15,14 @@ Traducción no oficial al castellano de **Bounty Sword** (Super Famicom, Pioneer
 ## Cómo aplicar el parche
 
 1. Consigue tu propia copia del juego japonés: `Bounty Sword (Japan).sfc` (3 MB, sin cabecera).
-2. Aplica `parche/Bounty Sword (ES) beta4.ips` con Lunar IPS, Floating IPS o similar.
+2. Aplica `parche/Bounty Sword (ES) beta4.xdelta` (xdelta UI, Delta Patcher) o `parche/Bounty Sword (ES) beta4.ips` (Lunar IPS, Floating IPS).
 3. La ROM resultante ocupa 4 MB; cárgala en el emulador o en tu consola.
 
 Este repositorio no incluye ninguna ROM ni imagen del juego.
 
 ## Pendiente
 
-- Cartel "LEVEL UP!" del combate (gráfico).
+- Rótulos gráficos LV/EX/HP/SP de la ficha.
 - Textos de la intro animada y "PRESENTS" (gráficos).
 - "Borrar" en la pantalla de archivos sale como "Bor." (solo caben 2 caracteres).
 - Partida completa de prueba.
